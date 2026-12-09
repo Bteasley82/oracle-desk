@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T07:39:00-05:00",
-  "updated": "2026-12-09T07:39:00-05:00",
+  "generated_at": "2026-12-09T07:41:00-05:00",
+  "updated": "2026-12-09T07:41:00-05:00",
   "status": {
     "state": "idle",
-    "last_scan": "2026-12-09T07:39:00-05:00",
+    "last_scan": "2026-12-09T07:41:00-05:00",
     "next_scan": "2026-12-10T07:30:00-05:00",
     "alerts_used_today": 0,
     "alert_cap": 3,
@@ -429,7 +429,7 @@
         "https://x.com/Official_Upbit/status/2130574447421936099",
         "https://x.com/verona_dev/status/2130627544072458257"
       ],
-      "notes": "Existing token (ex-XION). Fermi v32 (Oct 28) added ML-DSA-65 and SLH-DSA-128s account signing; added to CoinGecko and CoinMarketCap Quantum-Resistant categories (CMC per @verona_dev Oct 30). Validators still classical. Nov 2: official account retweeted an interview mentioning a new Verona stablecoin (not yet verified from verona.dev). Nov 3: the stablecoin in yesterday's retweet is verUSD (Brale-issued, launched Sep 29, The Paypers), not a new launch. Bybit (Nov 3) supports the v33.0.1 upgrade on Nov 4 04:20 UTC (Tue Nov 3 ~11:20 PM ET); trading unaffected. Nov 3: official thread pairs Verona's ML-DSA (NIST PQ) signing with Abelian (@PQabelian) for private value transfer; messaging, no token change. Nov 4 afternoon: Pulsar MoneyApp cashback promo for Verona community (code VRONA, first 500); partner marketing, not a token change. Nov 6: no material change. Nov 6: marketing teaser that Nov/Dec will be busier for $VERONA; no dated milestone. Score 65 unchanged. Nov 10: official X teased a verUSD/VERONA pair; no details yet. Nov 11: launched a verona.dev/founder page; verUSD/VERONA pair still without details. Nov 12: no new official posts. Nov 13: no new official posts. Nov 14: one image-only post; nothing material. Nov 15: one video-teaser post; nothing material. Nov 16: official post says 19.6M Verified Data Points (85% in the last eight weeks); usage metric only, no score change. Nov 17: official post: VDPs 12.5M to 19.6M in under a month (~309K/day) and 'the next launch is bigger news' (no details). ~$0.0869. Nov 18: verUSD 'get paid for attention' demo at Day Zero 08 (Nov 17); no details on the teased next launch. CoinGecko venues unchanged (Bybit, Bithumb, Bitget, KuCoin, Kraken legacy XION pairs). ~$0.0856. Nov 19: teaser 'verUSD is growing fast. The next step is the biggest one yet' (no details or date). Venues unchanged. ~$0.0906. Nov 20: retweets only (Seoul community meetup; Flywheel says its Verona mainnet integration is complete). verUSD 'next step' still undisclosed. ~$0.0904. Nov 21: official teaser 'verUSD is on its way. Our biggest launch yet is next.' (Nov 20 10:39 AM ET), no date or terms; retweet of Flywheel's mainnet integration. ~$0.088. Nov 22: no new official posts; verUSD still undated. VERONA ~$0.0884. Nov 23: no new official posts; verUSD still undated. VERONA ~$0.0888. CoinGecko no longer lists a Bithumb KRW pair (no Bithumb notice found; not material). Nov 24: another verUSD teaser (Nov 23, 'verUSD is at the door'); still no date. VERONA ~$0.0867. Nov 25: no new official posts; verUSD still undated. VERONA ~$0.0861 (flat). Nov 26: no new official posts; VERONA ~$0.0851 (-1% 24h). verUSD undated. Nov 27: no new official posts; VERONA ~$0.0863 (+2% 24h). verUSD undated. Nov 28: no new official posts; VERONA ~$0.0856 (-1% 24h). verUSD undated. Nov 29: no new official posts (community November recaps only, not used). VERONA ~$0.0847. verUSD undated. Nov 30: only BBW event posts (Nov 29). VERONA ~$0.0863. verUSD undated. Dec 1: no official posts. VERONA ~$0.091. verUSD undated. Dec 2: no official posts. VERONA ~$0.0873. Dec 3: no official posts. VERONA ~$0.0858; did not join the PQ rally. Dec 4: official (Thu Dec 3 9:30 AM ET): VERONA pool live on PancakeSwap (BNB Chain), 'verUSD came first' on BNB Chain, 'more is coming'. Pool not yet in CoinGecko tickers; total 24h volume ~$0.18M, so liquidity score unchanged. Also posted 'Verona is safu' re quantum. VERONA ~$0.0831. Dec 5: official (Thu Dec 4 11:19 AM ET): 'expanding to BNB Chain', aligning with BNB Chain's ML-DSA-44 plan (BEP-713). No new venue beyond the Dec 3 PancakeSwap pool. VERONA ~$0.0786 (~-6% 24h). Dec 6: official (Sat Dec 5 9:30 AM ET): X-Agent (Personal Agents; 1M+ users claimed) is bringing Personal Agents to Verona, using Verona proofs for single facts (warranty checks first). No venue/tokenomics change. VERONA ~$0.0782 (flat). Dec 7: no new official posts. VERONA ~$0.0804 (~+3%). Dec 8: no new official posts. VERONA ~$0.0811 (~+1%). Dec 9: UPBIT LISTING. Upbit notice (Wed Dec 9 2:55 AM ET) added VERONA BTC and USDT markets (no KRW market); trading opened 6:00 AM ET (20:00 KST); confirmed by @Official_Upbit and @verona_dev (6:36 AM ET) and Upbit's public market list. Upbit pairs not yet in CoinGecko tickers; total 24h volume ~$0.96M (from ~$0.17M). Liquidity 7->8: score 65->66, WATCH. Also Tue Dec 8 10:00 AM ET 'new gate' teaser (after BNB Chain), no details. VERONA ~$0.0851 (~+5% 24h). No fake claim links seen around the listing; Verona has no airdrop.",
+      "notes": "Existing token (ex-XION). Fermi v32 (Oct 28) added ML-DSA-65 and SLH-DSA-128s account signing; added to CoinGecko and CoinMarketCap Quantum-Resistant categories (CMC per @verona_dev Oct 30). Validators still classical. Nov 2: official account retweeted an interview mentioning a new Verona stablecoin (not yet verified from verona.dev). Nov 3: the stablecoin in yesterday's retweet is verUSD (Brale-issued, launched Sep 29, The Paypers), not a new launch. Bybit (Nov 3) supports the v33.0.1 upgrade on Nov 4 04:20 UTC (Tue Nov 3 ~11:20 PM ET); trading unaffected. Nov 3: official thread pairs Verona's ML-DSA (NIST PQ) signing with Abelian (@PQabelian) for private value transfer; messaging, no token change. Nov 4 afternoon: Pulsar MoneyApp cashback promo for Verona community (code VRONA, first 500); partner marketing, not a token change. Nov 6: no material change. Nov 6: marketing teaser that Nov/Dec will be busier for $VERONA; no dated milestone. Score 65 unchanged. Nov 10: official X teased a verUSD/VERONA pair; no details yet. Nov 11: launched a verona.dev/founder page; verUSD/VERONA pair still without details. Nov 12: no new official posts. Nov 13: no new official posts. Nov 14: one image-only post; nothing material. Nov 15: one video-teaser post; nothing material. Nov 16: official post says 19.6M Verified Data Points (85% in the last eight weeks); usage metric only, no score change. Nov 17: official post: VDPs 12.5M to 19.6M in under a month (~309K/day) and 'the next launch is bigger news' (no details). ~$0.0869. Nov 18: verUSD 'get paid for attention' demo at Day Zero 08 (Nov 17); no details on the teased next launch. CoinGecko venues unchanged (Bybit, Bithumb, Bitget, KuCoin, Kraken legacy XION pairs). ~$0.0856. Nov 19: teaser 'verUSD is growing fast. The next step is the biggest one yet' (no details or date). Venues unchanged. ~$0.0906. Nov 20: retweets only (Seoul community meetup; Flywheel says its Verona mainnet integration is complete). verUSD 'next step' still undisclosed. ~$0.0904. Nov 21: official teaser 'verUSD is on its way. Our biggest launch yet is next.' (Nov 20 10:39 AM ET), no date or terms; retweet of Flywheel's mainnet integration. ~$0.088. Nov 22: no new official posts; verUSD still undated. VERONA ~$0.0884. Nov 23: no new official posts; verUSD still undated. VERONA ~$0.0888. CoinGecko no longer lists a Bithumb KRW pair (no Bithumb notice found; not material). Nov 24: another verUSD teaser (Nov 23, 'verUSD is at the door'); still no date. VERONA ~$0.0867. Nov 25: no new official posts; verUSD still undated. VERONA ~$0.0861 (flat). Nov 26: no new official posts; VERONA ~$0.0851 (-1% 24h). verUSD undated. Nov 27: no new official posts; VERONA ~$0.0863 (+2% 24h). verUSD undated. Nov 28: no new official posts; VERONA ~$0.0856 (-1% 24h). verUSD undated. Nov 29: no new official posts (community November recaps only, not used). VERONA ~$0.0847. verUSD undated. Nov 30: only BBW event posts (Nov 29). VERONA ~$0.0863. verUSD undated. Dec 1: no official posts. VERONA ~$0.091. verUSD undated. Dec 2: no official posts. VERONA ~$0.0873. Dec 3: no official posts. VERONA ~$0.0858; did not join the PQ rally. Dec 4: official (Thu Dec 3 9:30 AM ET): VERONA pool live on PancakeSwap (BNB Chain), 'verUSD came first' on BNB Chain, 'more is coming'. Pool not yet in CoinGecko tickers; total 24h volume ~$0.18M, so liquidity score unchanged. Also posted 'Verona is safu' re quantum. VERONA ~$0.0831. Dec 5: official (Thu Dec 4 11:19 AM ET): 'expanding to BNB Chain', aligning with BNB Chain's ML-DSA-44 plan (BEP-713). No new venue beyond the Dec 3 PancakeSwap pool. VERONA ~$0.0786 (~-6% 24h). Dec 6: official (Sat Dec 5 9:30 AM ET): X-Agent (Personal Agents; 1M+ users claimed) is bringing Personal Agents to Verona, using Verona proofs for single facts (warranty checks first). No venue/tokenomics change. VERONA ~$0.0782 (flat). Dec 7: no new official posts. VERONA ~$0.0804 (~+3%). Dec 8: no new official posts. VERONA ~$0.0811 (~+1%). Dec 9: UPBIT LISTING. Upbit notice (Wed Dec 9 2:55 AM ET) added VERONA BTC and USDT markets (no KRW market); trading opened 6:00 AM ET (20:00 KST); confirmed by @Official_Upbit and @verona_dev (6:36 AM ET) and Upbit's public market list. Upbit pairs not yet in CoinGecko tickers; total 24h volume ~$0.96M (from ~$0.17M). Liquidity 7->8: score 65->66, WATCH. Also Tue Dec 8 10:00 AM ET 'new gate' teaser (after BNB Chain), no details. VERONA ~$0.0851 (~+5% 24h). No fake claim links seen around the listing; no airdrop announced.",
       "upgrade_if": "Upbit/KRW volume holds and deepens, validator-key migration ships, or a public audit of the v32 PQ code",
       "downgrade_if": "Volume fades back to ~$0.2M/day after the listing pop, upgrade bugs, or the classical-key path stays the default",
       "provisional": false,
@@ -960,7 +960,7 @@
       "volume_24h": null,
       "price_updated": null,
       "cg_id": null,
-      "last_update": "2026-12-09T07:39:00-05:00",
+      "last_update": "2026-12-09T07:41:00-05:00",
       "niche": "Quantum",
       "official_links": [
         "https://quip.network",
@@ -1207,7 +1207,7 @@
       "market_cap": null,
       "volume_24h": null,
       "price_updated": null,
-      "last_update": "2026-12-09T07:39:00-05:00",
+      "last_update": "2026-12-09T07:41:00-05:00",
       "niche": "AI",
       "official_links": [
         "https://www.genlayer.com",
@@ -1912,7 +1912,7 @@
       "volume_24h": null,
       "price_updated": null,
       "cg_id": null,
-      "last_update": "2026-12-09T07:39:00-05:00",
+      "last_update": "2026-12-09T07:41:00-05:00",
       "niche": "AI",
       "official_links": [
         "https://fractionai.xyz",
@@ -2140,7 +2140,7 @@
       "volume_24h": null,
       "price_updated": null,
       "cg_id": null,
-      "last_update": "2026-12-09T07:39:00-05:00",
+      "last_update": "2026-12-09T07:41:00-05:00",
       "niche": "AI",
       "official_links": [
         "https://www.dataline.xyz",
@@ -2378,7 +2378,7 @@
       "volume_24h": null,
       "price_updated": null,
       "cg_id": null,
-      "last_update": "2026-12-09T07:39:00-05:00",
+      "last_update": "2026-12-09T07:41:00-05:00",
       "niche": "AI",
       "official_links": [
         "https://www.agent.family",
@@ -2956,7 +2956,7 @@
     "top3": [
       {
         "name": "Verona (VERONA)",
-        "why": "WATCH 65->66. Upbit BTC and USDT markets opened Wed 6:00 AM ET (official Upbit notice + @verona_dev). ~$0.0851; 24h volume ~$0.96M (from ~$0.17M). No airdrop: ignore any 'claim' links.",
+        "why": "WATCH 65->66. Upbit BTC and USDT markets opened Wed 6:00 AM ET (official Upbit notice + @verona_dev). ~$0.0851; 24h volume ~$0.96M (from ~$0.17M). No airdrop announced: ignore any 'claim' links.",
         "url": "https://verona.dev",
         "logo": "logos/verona-ex-xion.png"
       },
@@ -2985,7 +2985,7 @@
     ]
   },
   "report": {
-    "updated": "2026-12-09T07:39:00-05:00",
+    "updated": "2026-12-09T07:41:00-05:00",
     "intro": "Morning sweep for Wed Dec 9, 2026 (ET): watchlist re-checked for listings, audits, tokenomics, unlocks and red flags; new AI and quantum/PQ candidates screened. Verona listed on Upbit (65->66); Ritual -22% with no non-price red flag (78 holds); Quip AI-agent audit report noted.",
     "snapshots": "Prices: CoinGecko, refreshed hourly by the desk (each row shows its own Updated time). Research: official sites and X accounts, exchange notices, TGE Index, The Block, Crypto Briefing.",
     "disclaimer": "The Oracle never connects wallets, signs, or trades. Scores measure disclosure and evidence, not price.",
@@ -3354,7 +3354,7 @@
       {
         "project": "Verona (Dec 9)",
         "theme": "Quantum",
-        "fakes": "Upbit listing posts circulating; no fake claim/airdrop links seen. Verona has no airdrop tied to the listing: any 'claim VERONA' link is fake.",
+        "fakes": "Upbit listing posts circulating; no fake claim/airdrop links seen. No airdrop announced with the listing: treat any 'claim VERONA' link as fake.",
         "official": "https://verona.dev, @verona_dev, Upbit notice via @Official_Upbit"
       },
       {
