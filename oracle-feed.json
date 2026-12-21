@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-20T07:41:24-05:00",
- "updated": "2026-12-20T07:37:48-05:00",
+ "generated_at": "2026-12-21T07:35:56-05:00",
+ "updated": "2026-12-21T07:35:56-05:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-12-20T07:37:48-05:00",
-  "next_scan": "2026-12-21T07:30:00-05:00",
+  "last_scan": "2026-12-21T07:35:56-05:00",
+  "next_scan": "2026-12-22T07:30:00-05:00",
   "alerts_used_today": 0,
   "alert_cap": 3,
-  "x_reads_left_today": 955,
+  "x_reads_left_today": 992,
   "activity": [
-   "NEW WATCH: AlloX (ALLOX) 63 - TGE delayed to no earlier than Q1 2027",
-   "Rejected: GAEA (GAEA) 39; TimeGPT (TIMEGPT) 20",
-   "Re-checked 14 existing watchlist projects (no score/verdict changes)",
-   "0 of 3 HIGH PRIORITY alerts used today",
-   "X Pay: updated MiCA white paper with full tokenomics planned Dec 27/28; AntSeed new daily usage record $20,571"
+   "Re-checked all 15 watchlist projects (0 score/verdict changes; 0 of 3 HIGH PRIORITY alerts used)",
+   "AntSeed (81 HIGH): crossed 50,000 active users (Dec 20) and announced Mac Colony paid usage starting soon (20 M5 Ultra Mac Studios)",
+   "GenLayer (69 WATCH) x AlloX (63 WATCH): ecosystem partnership for onchain verification of AI-built portfolios",
+   "Axis Robotics (57 WATCH): Axis Open Ecosystem external robot training platform live; X Pay (48 PROV): approved for IBM Marketplace",
+   "Rejected 2 new/re-evaluated items: Orbinum Network (ORB, Quantum, 47) and ALPHEA (ALP, AI, 37)"
   ],
   "note": "Airdrop Bot (Sat Dec 19, 8:13 AM CT = 9:13 AM ET check): today's sign-in is not counted. The wallet reconnected after failing Dec 16–18, but the account is still locked behind the Quip Account Passphrase. Unlocking is still in progress. Account history shows daily sign-ins Nov 21–Dec 10 and none from Dec 11 on. Last known: 30 Quip Activity Points, activity rank #25,688 (Dec 11). Historical Quests 381 QP (ended Nov 2) remain separate, reward to be announced. No new campaigns. No verified token entitlement or rollover. Keep the daily login going once the account is unlocked."
  },
- "snapshot_note": "Sweep Dec 20 · 2 HIGH · 13 WATCH · 2 rejected · NEW WATCH: AlloX (63) · X Pay tokenomics due Dec 27/28",
+ "snapshot_note": "Sweep Dec 21 · 2 HIGH · 13 WATCH · 2 rejected (Orbinum 47, ALPHEA 37) · AntSeed 50K users + Mac Colony · GenLayer x AlloX",
  "alerts_used_today": 0,
  "alert_cap": 3,
  "alerts": [
@@ -208,11 +208,11 @@
    "website": "https://antseed.com",
    "logo": "logos/antseed.png",
    "cg_id": "antseed",
-   "price": 0.305083,
-   "market_cap": 13022388,
-   "volume_24h": 572252,
-   "price_updated": "2026-12-21T03:13:03-05:00",
-   "last_update": "2026-12-21T03:13:03-05:00",
+   "price": 0.304514,
+   "market_cap": 12993155,
+   "volume_24h": 410721,
+   "price_updated": "2026-12-21T05:35:57-07:00",
+   "last_update": "2026-12-21T05:35:57-07:00",
    "chain": "Base (chain ID 8453)",
    "dex_route": "Uniswap V3 / Aerodrome Slipstream (Base)",
    "contract": "0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263",
@@ -262,7 +262,7 @@
     "https://antseed.com/blog/ants-transparency-disclosure/",
     "https://www.coingecko.com/en/coins/antseed"
    ],
-   "notes": "Dec 18: Added at HIGH PRIORITY 81. Peer-to-peer AI inference marketplace on Base (USDC settlement, open-source GPL-3.0 repo Antseed/antseed with 212 stars and active commits). Co-founded by Amos Meiri (14 yrs in crypto, ex-Colu CEO); $2.4M round led by Spark Capital (with Collider, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice.ai) + $3.35M follow-on Foundation OTC ($5.75M total, both 12m lock-up + 24m linear vest). Public Sherlock audit finalized Dec 3 across 12 core contracts (all findings resolved/acknowledged). Spot live on Kraken Dec 8 + Bitvavo + Base DEXs; 1.04B hard cap, weekly epoch emissions, EU MiCA whitepaper. Impostor check PASS (Base contract 0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263 matches docs and CoinGecko; @Antseed linked from antseed.com). Key risk: modest 24h volume (~$367K total, ~$62K Kraken) and small ~$10.8M mcap. Dec 19: hit a new daily inference volume record of $19,242 on Dec 18; 4 free models (Qwen3.5 2B/9B, Qwen3.8 27B, GLM-5.3 Flash) running on Macs via Colony. 81 HIGH holds. Dec 20: new daily record of $20,571 in paid AI usage on Dec 19 (second straight all-time high, first day over $20K); Foundation published a launch retrospective (Dec 18). 81 HIGH holds.",
+   "notes": "Dec 20: crossed 50,000 total active users; Dec 21: paid usage on Mac Colony starting soon (phased rollout beginning with 20 M5 Ultra Mac Studios). Dec 18: Added at HIGH PRIORITY 81. Peer-to-peer AI inference marketplace on Base (USDC settlement, open-source GPL-3.0 repo Antseed/antseed with 212 stars and active commits). Co-founded by Amos Meiri (14 yrs in crypto, ex-Colu CEO); $2.4M round led by Spark Capital (with Collider, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice.ai) + $3.35M follow-on Foundation OTC ($5.75M total, both 12m lock-up + 24m linear vest). Public Sherlock audit finalized Dec 3 across 12 core contracts (all findings resolved/acknowledged). Spot live on Kraken Dec 8 + Bitvavo + Base DEXs; 1.04B hard cap, weekly epoch emissions, EU MiCA whitepaper. Impostor check PASS (Base contract 0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263 matches docs and CoinGecko; @Antseed linked from antseed.com). Key risk: modest 24h volume (~$367K total, ~$62K Kraken) and small ~$10.8M mcap. Dec 19: hit a new daily inference volume record of $19,242 on Dec 18; 4 free models (Qwen3.5 2B/9B, Qwen3.8 27B, GLM-5.3 Flash) running on Macs via Colony. 81 HIGH holds. Dec ",
    "upgrade_if": "Sustained multi-million daily volume across tier-1 CEXs and growing settled USDC inference volume on Base.",
    "downgrade_if": "Material security incident, undisclosed Foundation OTC dumps, or stalled provider/buyer usage.",
    "score_history": [
@@ -278,6 +278,10 @@
     },
     {
      "date": "2026-12-20",
+     "score": 81
+    },
+    {
+     "date": "2026-12-21",
      "score": 81
     }
    ]
@@ -339,11 +343,11 @@
    "upgrade_if": "Official post-mortem on the Dec 11-13 block-production delay, a public audit of the core chain, and Korean-listing volume holding",
    "downgrade_if": "Another chain stall/exchange wallet pause, insider unlock/selling evidence, an exploit, a delisting, or price round-tripping below ~$0.03 on fading volume",
    "provisional": false,
-   "price": 0.031657,
-   "market_cap": 56982600,
-   "volume_24h": 5787498,
-   "price_updated": "2026-12-21T03:13:03-05:00",
-   "last_update": "2026-12-21T03:13:03-05:00",
+   "price": 0.0317653,
+   "market_cap": 57177610,
+   "volume_24h": 6154737,
+   "price_updated": "2026-12-21T05:35:57-07:00",
+   "last_update": "2026-12-21T05:35:57-07:00",
    "cg_id": "ritual",
    "niche": "AI",
    "official_links": [
@@ -553,6 +557,10 @@
     {
      "date": "2026-12-20",
      "score": 76
+    },
+    {
+     "date": "2026-12-21",
+     "score": 76
     }
    ],
    "contract": "Native on RITUAL chain (ID 784); BSC & Base 0x256Ea35422b2F36B24aC1D66159Fe69e75918C37 (official tokenomics page; CoinGecko lists no platform contract)",
@@ -636,16 +644,16 @@
     "https://x.com/GenLayer/status/2133113223822119140",
     "https://x.com/GenLayer/status/2133467431846711802"
    ],
-   "notes": "NEW this sweep. AI-native chain for 'intelligent contracts' (YeagerAI; CEO Albert Castellana). $7.5M seed led by North Island Ventures (The Block, Aug 2024). Tokenomics published: 4.2B genesis, ~24.4% float at TGE, investors/labs 12-mo cliff. MiCA paper names Kraken, Coinbase, Bybit EU, KuCoin EU, Gate. No independent audit yet; airdrop registration closed. Nov 2: official thread introduced Pre-Mainnet Staking: from 'THE DAY' (TGE, still undated) unclaimed airdrops count as staked, 1 Staking Point per GEN per day, leaderboard decides first validator seats. TokenPost (Nov 2): CEO expects mainnet in December. Impostor risk: a 'GEN' token is quoted on Base Uniswap v4 (Surf AI); GenLayer's token is not launched and is planned on Arbitrum, so it is not GenLayer's. Nov 4: no TGE date yet. Nov 4: reply pointing builders needing a fair judge to GenLayer x NEAR; no TGE date. Nov 6: official explainer — at mainnet the Foundation backs validators with its own GEN; Pre-Mainnet Staking (points/leaderboard) decides node seats. No TGE date. Nov 7: no new official posts after Pre-Mainnet Staking explainer; no TGE date. Nov 9: CoinGecko now has a 'Preview Only' GenLayer page (id genlayer, homepage genlayer.com, Ethereum contract 0x4242...025a2f, no price). That contract is not yet confirmed on GenLayer's own site/docs, so treat it as unverified. Official AMA with Edgars Nemse on Mon Nov 9. No TGE date. Nov 10: only commentary posts; no TGE date; CoinGecko preview contract still unverified. Nov 11: CEO article (Nov 10) confirms the move to Arbitrum Nitro (operated with Conduit) is complete; Bradbury testnet on the new stack; roadmap unchanged. Community posts describe a staking-points plan for unclaimed GEN airdrops; not seen on official channels, unverified. No TGE date. Nov 12: official node-seats thread (Nov 11): Pre-Mainnet Staking opens on 'THE DAY'; 1 Staking Point per staked GEN per day; seats need a node run 30 days on Clarke testnet. 'Coming Soon' teaser Nov 12. No TGE date. Nov 13: only reposts (founder interview, #JusticeNeedsAnUpgrade). Pre-Mainnet Staking 'THE DAY' still undated; no TGE date. Nov 14: one link-only post; Pre-Mainnet Staking 'THE DAY' still undated. Nov 15: no new posts; staking still undated. Nov 16: no new posts; staking still undated. Nov 17: public reply asking CoinMarketCap to register GenLayer emails for its self-reporting dashboard (listing paperwork, not a launch date); staking still undated. Nov 18: narrative posts only (#JusticeNeedsAnUpgrade, Cointelegraph op-ed). A third-party 'Genesis' agent-ownership thread tagging @GenLayer is NOT a GenLayer announcement. Staking/TGE still undated. Nov 19: official: 'Your GEN counts from day one' (GEN auto-stakes and earns Staking Points daily from THE DAY); Internet Court adds 1inch trading. THE DAY still undated. Nov 20: SCORE 60 -> 61 (tokenomics 12 -> 13/15). Official updated tokenomics paper (Nov 18; X thread Nov 19 2:50 PM ET): unlocked at TGE cut from 1,275.75M GEN (30.4%) to 673.24M (16.0%). Foundation 840M: 410.74M at TGE, 145.76M over months 1–2, 283.5M team/advisor grants on the 48-month early-contributor schedule (was 100% at TGE). Early Ecosystem 231M: 25% at TGE then 6.25%/month for 12 months (was 100%). Supply (4.2B), allocation sizes, investor/contributor schedules and airdrop terms unchanged; month 12 is the largest unlock (~795M GEN, ~18.9%). Also: collaboration with Pearl (@prlnet) for compute; validator-seat explainer. THE DAY still undated. Nov 21: no new tokenomics; '#JusticeNeedsAnUpgrade' post. A small account calls GEN a 'rug' over the Nov 18 schedule change (Early Ecosystem 25% at TGE + 12-month vesting); that is the same official change already scored, not a new red flag. THE DAY still undated. Nov 22: official post on dispute resolution for agent-to-agent deals (Nov 21 10:59 AM ET); no new tokenomics. Community threads now explain the Nov 18 schedule change (different schedules, not a bait-and-switch). THE DAY still undated. Nov 23: Internet Court integration with 1inch announced (Nov 22); live stream with 1inch's CPTO and GenLayer's Chief Ecosystem Officer Mon Nov 23 10:00 AM ET. No new tokenomics; THE DAY still undated. Nov 24: validator inference-cost benchmark with AntSeed (Nov 23) and the 1inch Internet Court stream took place Nov 23. No new tokenomics; THE DAY still undated. Nov 25: Internet Court live on Taskmarket by Daydreams (AI jury on GenLayer judges agent work before escrow pays out; Nov 24 11:58 AM ET). No new tokenomics; THE DAY still undated. Nov 26: explainer thread: each Intelligent Contract sends its developer 10% of protocol fees in GEN (tied to a transferable Developer NFT), plus up to 10% of newly issued GEN for developers (unused part burned); links the official tokenomics page. Restates published tokenomics; no TGE date. Nov 26–27: 'The internet finally has a court date. THE DAY is set. Stay close.' (Nov 26 3:04 PM ET): teaser only, no date published (community guesses of December are unverified). Livestream Fri Nov 27 11:00 AM ET (16:00 UTC) on Clarke, 'the last testnet before mainnet', validators and Pre-Mainnet Staking. No TGE date yet; tokenomics unchanged; score unchanged. Nov 27: no official recap of the Clarke livestream found (third-party summaries only; not used). Posts on agents needing an 'onchain jury'. 'THE DAY' date still unpublished; tokenomics unchanged; score unchanged. Nov 28: official post promotes a third-party testnet experiment (by @EdgarsNemse): AI agents write Lean-checked proofs (P vs NP, Yang-Mills, post-quantum signature aggregation) and open PRs; GenLayer validators judge merit and split credit. No token, no cost (testnet GEN from faucet). 'THE DAY' still undated; score unchanged. Nov 30: no new official posts. An X News summary (Nov 26) says a GEN page appeared on CoinMarketCap; GenLayer has not announced a TGE, so treat any GEN market listing as unverified. 'THE DAY' still undated; score unchanged. Nov 30 (official): Testnet Clarke is live and open to everyone (the Mainnet release candidate: full protocol plus economic layer; anyone can run a node; validator waitlist over). Dec 1: two APAC regional leads hired. No TGE announced, so any GEN market listing remains unverified. 'THE DAY' still undated; score unchanged (watch for mainnet/TGE date). Dec 2: no new official posts. Testnet Clarke (mainnet RC) live; mainnet/TGE undated. Score unchanged. Dec 3: no new official posts. Testnet Clarke live; mainnet/TGE undated. Dec 4: official explainer post only (multi-model juries). Testnet Clarke live; mainnet/TGE undated. Dec 5 (official, Fri Dec 4 3:34 PM ET): GenLayer Portal is now agentic: connect an AI agent to do ecosystem tasks that earn GLP (portal points) for the account (portal.genlayer.foundation/agents). Mainnet/TGE undated. Dec 6: no new official announcements (replies only). Mainnet/TGE undated. Dec 7 (official): RocX (identity/reputation layer) to use GenLayer Intelligent Contracts for Proof-of-Activity disputes (Sun Dec 6 11:22 PM ET); Primus Labs zkTLS + GenLayer Internet Court collaboration (Mon 2:12 AM ET); ecosystem livestream Mon Dec 7 (time not stated). Mainnet/TGE undated. Score 61 holds. Dec 8 (official, Mon 12:17 PM ET): co-founder quoted in Forbes on banks/issuers planning for AI-agent customers. Testnet Clarke (mainnet RC) and pre-mainnet staking ongoing; mainnet/TGE undated. Score 61 holds. Dec 9 (official, Tue Dec 8): ETHPQ research contributions judged by GenLayer validators; Foundation live stream on post-quantum Ethereum; Ammora partnership quest (up to 3,000 GenLayer Points). Mainnet/TGE undated. Score 61 holds. Dec 10: official Dec 9 post on Ethereum PQ cryptography (ETHPQ contributions). Mainnet/TGE undated. 61 holds. Dec 11: official (Fri 4:07 AM ET): GiwaStepUp (move-to-earn on GIWA, Upbit-linked L2) joins as ecosystem partner. Mainnet/TGE undated. 61 holds. Dec 12: official (Fri Dec 11 12:57 PM ET): 1,000,000 GEN pool for agent research toward a post-quantum Ethereum (pre-TGE token, no date). Reposted X Layer post-quantum testnet. Mainnet/TGE undated. 61 holds. Dec 13: quiet; mainnet/TGE undated. 61 holds. Dec 14: official AMA with CEO Albert Castellana today 8:00 AM ET (English/Korean). Mainnet/TGE undated. 61 holds. Dec 15: TGE. RESCORED 61 -> 69 (WATCH; was pre-launch). Official @GenLayer 'Introducing GEN' (Tue 7:00 AM ET) + 'GEN is now live on Aerodrome' (7:15 AM ET). Official GEN page lists venues Bitget, Gate, Kraken (GEN/USD), KuCoin, Bitvavo (GEN/EUR) and Aerodrome (Base GEN/USDC); genesis supply 4.2B GEN; contracts on Ethereum (0x4242...025a2f, the one flagged as unverified on Nov 9, now on the official page), Base (0xDcDd...2CA9), BNB Chain, X Layer, Arbitrum One. KuCoin notice: trading 7:00 AM ET Dec 15, deposits on Base, withdrawals Wed Dec 16 5:00 AM ET; Bitget AI zone 7:00 AM ET; Gate spot + Launchpool #390; @krakenlistings 'trading starts later today'. Airdrop claim: per many community posts, 20% at TGE and the rest unlocking over ~4 months, with early claim forfeiting the locked part, or stay staked (not read from an official doc; verify in the Portal). Lots of unofficial 'GEN checker/claim' links on X: use only portal.genlayer.foundation. Liquidity 4/5 (pre-launch) -> 12/15 (Kraken, KuCoin, Bitget; no Binance/Coinbase/Upbit; volume unproven in hour one). Consistency 7 -> 8 (portal, CoinGecko id 'genlayer', exchange notices agree). Red-flag pool 8 -> 7 (claim-forfeit drama, fake claim links). Audit still 1/10 (no public core-code audit). Not HIGH: below 75. GEN not yet priced on CoinGecko. Dec 16: official: KuCoin withdrawals opened Wed 5:00 AM ET (scheduled); KuCoin GEN trading campaign (1.52M GEN pool, retweeted); DOKDO (Korea campaign platform) uses GenLayer validators to score campaign posts; GEN also routed via 1inch, KyberSwap, Relay, Mayan. Official airdrop post (Tue 8:12 AM ET): 20% at TGE, 80% linear over 4 months, locked part auto-staked. Arrington Capital (backer) thesis post retweeted. GEN ~$0.02915. 69 holds (WATCH). Dec 17: official: GEN live on Bithumb (Thu 2:40 AM ET); Safe multisig live on GenLayer; Melee (Solana prediction market) adds GenLayer as a resolver, joint X Space Thu Dec 17 1:30 PM ET; MossAI ecosystem partner; Giwa StepUp portal quest; delegation from 42 GEN at mainnet (validator self-stake 42,000 GEN). GEN ~$0.02827. Still no public core audit. 69 holds (WATCH). Dec 18: Added @HeyElsaAI ecosystem partner; Melee integration live (Dec 17 X Space concluded). Still no public core audit; 69 holds. Dec 19: Testnet Clarke (Mainnet release candidate) live & Epoch 2 started with validators processing intelligent contract txs; Conduit (@conduitxyz) joined as ecosystem partner; 149 proofs merged into Ethereum Foundation's EthLib. Still no public core audit; 69 WATCH holds. Dec 20: parser-optimization benchmark challenge on Testnet Clarke; still no public core audit. 69 WATCH holds.",
+   "notes": "Dec 21: ecosystem partnership with AlloX (GenLayer validators verify AI-built portfolio picks onchain). Still no public core audit. NEW this sweep. AI-native chain for 'intelligent contracts' (YeagerAI; CEO Albert Castellana). $7.5M seed led by North Island Ventures (The Block, Aug 2024). Tokenomics published: 4.2B genesis, ~24.4% float at TGE, investors/labs 12-mo cliff. MiCA paper names Kraken, Coinbase, Bybit EU, KuCoin EU, Gate. No independent audit yet; airdrop registration closed. Nov 2: official thread introduced Pre-Mainnet Staking: from 'THE DAY' (TGE, still undated) unclaimed airdrops count as staked, 1 Staking Point per GEN per day, leaderboard decides first validator seats. TokenPost (Nov 2): CEO expects mainnet in December. Impostor risk: a 'GEN' token is quoted on Base Uniswap v4 (Surf AI); GenLayer's token is not launched and is planned on Arbitrum, so it is not GenLayer's. Nov 4: no TGE date yet. Nov 4: reply pointing builders needing a fair judge to GenLayer x NEAR; no TGE date. Nov 6: official explainer — at mainnet the Foundation backs validators with its own GEN; Pre-Mainnet Staking (points/leaderboard) decides node seats. No TGE date. Nov 7: no new official pos",
    "upgrade_if": "Public audit of the GenLayer chain/consensus code, mainnet launch on schedule, and sustained volume on Kraken/KuCoin (or a Binance/Coinbase/Upbit listing)",
    "downgrade_if": "Heavy post-TGE dumping on thin volume, insider/airdrop unlock overhang, claim-portal phishing incidents, or a mainnet slip",
    "provisional": false,
    "cg_id": "genlayer",
-   "price": 0.02740362,
-   "market_cap": 18449213,
-   "volume_24h": 48484090,
-   "price_updated": "2026-12-21T03:13:03-05:00",
-   "last_update": "2026-12-21T03:13:03-05:00",
+   "price": 0.02676358,
+   "market_cap": 18018290,
+   "volume_24h": 45249500,
+   "price_updated": "2026-12-21T05:35:57-07:00",
+   "last_update": "2026-12-21T05:35:57-07:00",
    "niche": "AI",
    "official_links": [
     "https://www.genlayer.com",
@@ -849,6 +857,10 @@
     {
      "date": "2026-12-20",
      "score": 69
+    },
+    {
+     "date": "2026-12-21",
+     "score": 69
     }
    ],
    "logo": "logos/genlayer.png",
@@ -912,15 +924,15 @@
     "https://x.com/Official_Upbit/status/2130574447421936099",
     "https://x.com/verona_dev/status/2130627544072458257"
    ],
-   "notes": "Existing token (ex-XION). Fermi v32 (Oct 28) added ML-DSA-65 and SLH-DSA-128s account signing; added to CoinGecko and CoinMarketCap Quantum-Resistant categories (CMC per @verona_dev Oct 30). Validators still classical. Nov 2: official account retweeted an interview mentioning a new Verona stablecoin (not yet verified from verona.dev). Nov 3: the stablecoin in yesterday's retweet is verUSD (Brale-issued, launched Sep 29, The Paypers), not a new launch. Bybit (Nov 3) supports the v33.0.1 upgrade on Nov 4 04:20 UTC (Tue Nov 3 ~11:20 PM ET); trading unaffected. Nov 3: official thread pairs Verona's ML-DSA (NIST PQ) signing with Abelian (@PQabelian) for private value transfer; messaging, no token change. Nov 4 afternoon: Pulsar MoneyApp cashback promo for Verona community (code VRONA, first 500); partner marketing, not a token change. Nov 6: no material change. Nov 6: marketing teaser that Nov/Dec will be busier for $VERONA; no dated milestone. Score 65 unchanged. Nov 10: official X teased a verUSD/VERONA pair; no details yet. Nov 11: launched a verona.dev/founder page; verUSD/VERONA pair still without details. Nov 12: no new official posts. Nov 13: no new official posts. Nov 14: one image-only post; nothing material. Nov 15: one video-teaser post; nothing material. Nov 16: official post says 19.6M Verified Data Points (85% in the last eight weeks); usage metric only, no score change. Nov 17: official post: VDPs 12.5M to 19.6M in under a month (~309K/day) and 'the next launch is bigger news' (no details). ~$0.0869. Nov 18: verUSD 'get paid for attention' demo at Day Zero 08 (Nov 17); no details on the teased next launch. CoinGecko venues unchanged (Bybit, Bithumb, Bitget, KuCoin, Kraken legacy XION pairs). ~$0.0856. Nov 19: teaser 'verUSD is growing fast. The next step is the biggest one yet' (no details or date). Venues unchanged. ~$0.0906. Nov 20: retweets only (Seoul community meetup; Flywheel says its Verona mainnet integration is complete). verUSD 'next step' still undisclosed. ~$0.0904. Nov 21: official teaser 'verUSD is on its way. Our biggest launch yet is next.' (Nov 20 10:39 AM ET), no date or terms; retweet of Flywheel's mainnet integration. ~$0.088. Nov 22: no new official posts; verUSD still undated. VERONA ~$0.0884. Nov 23: no new official posts; verUSD still undated. VERONA ~$0.0888. CoinGecko no longer lists a Bithumb KRW pair (no Bithumb notice found; not material). Nov 24: another verUSD teaser (Nov 23, 'verUSD is at the door'); still no date. VERONA ~$0.0867. Nov 25: no new official posts; verUSD still undated. VERONA ~$0.0861 (flat). Nov 26: no new official posts; VERONA ~$0.0851 (-1% 24h). verUSD undated. Nov 27: no new official posts; VERONA ~$0.0863 (+2% 24h). verUSD undated. Nov 28: no new official posts; VERONA ~$0.0856 (-1% 24h). verUSD undated. Nov 29: no new official posts (community November recaps only, not used). VERONA ~$0.0847. verUSD undated. Nov 30: only BBW event posts (Nov 29). VERONA ~$0.0863. verUSD undated. Dec 1: no official posts. VERONA ~$0.091. verUSD undated. Dec 2: no official posts. VERONA ~$0.0873. Dec 3: no official posts. VERONA ~$0.0858; did not join the PQ rally. Dec 4: official (Thu Dec 3 9:30 AM ET): VERONA pool live on PancakeSwap (BNB Chain), 'verUSD came first' on BNB Chain, 'more is coming'. Pool not yet in CoinGecko tickers; total 24h volume ~$0.18M, so liquidity score unchanged. Also posted 'Verona is safu' re quantum. VERONA ~$0.0831. Dec 5: official (Thu Dec 4 11:19 AM ET): 'expanding to BNB Chain', aligning with BNB Chain's ML-DSA-44 plan (BEP-713). No new venue beyond the Dec 3 PancakeSwap pool. VERONA ~$0.0786 (~-6% 24h). Dec 6: official (Sat Dec 5 9:30 AM ET): X-Agent (Personal Agents; 1M+ users claimed) is bringing Personal Agents to Verona, using Verona proofs for single facts (warranty checks first). No venue/tokenomics change. VERONA ~$0.0782 (flat). Dec 7: no new official posts. VERONA ~$0.0804 (~+3%). Dec 8: no new official posts. VERONA ~$0.0811 (~+1%). Dec 9: UPBIT LISTING. Upbit notice (Wed Dec 9 2:55 AM ET) added VERONA BTC and USDT markets (no KRW market); trading opened 6:00 AM ET (20:00 KST); confirmed by @Official_Upbit and @verona_dev (6:36 AM ET) and Upbit's public market list. Upbit pairs not yet in CoinGecko tickers; total 24h volume ~$0.96M (from ~$0.17M). Liquidity 7->8: score 65->66, WATCH. Also Tue Dec 8 10:00 AM ET 'new gate' teaser (after BNB Chain), no details. VERONA ~$0.0851 (~+5% 24h). No fake claim links seen around the listing; no airdrop announced. Dec 10: VERONA ~$0.0864 (~+1.6% vs Dec 9), 24h volume ~$0.91M. Official (Wed Dec 9 10:41 AM ET): Binance mission live in the ero app for US users; no reply to the 'new gate' teaser (Dec 8). No claim/airdrop. 66 holds. Dec 11: Kraken VERONA trading starts today (@krakenlistings Dec 10 10:00 AM ET; Kraken's XION migration notice: XION->VERONA 1:1, trading/funding resume by end of day Dec 11, XION delisted). Kraken already carried legacy XION pairs, so this is a migration/resumption, not a new venue: liquidity unchanged (8/15), 66 holds. Trigger to revisit: real Kraken VERONA volume. VERONA ~$0.0859, 24h volume ~$0.34M (Kraken paused). 'New gate' teaser still unresolved; official says 'more on the way'. Dec 12: VERONA live on Kraken (@krakenlistings 'Now live' Dec 11 10:03 AM ET; @verona_dev: native deposits/withdrawals between Kraken and the Verona network). Migration of the existing XION venue, liquidity unchanged (8/15). VERONA ~$0.0855, 24h volume ~$0.42M (still thin). 66 holds. Dec 13: VERONA ~$0.0866 (~flat), volume still thin. No new official posts. 66 holds. Dec 14: VERONA ~$0.0856 (~-1%). Official Dec 13 12:11 PM ET: Kraken 'natively available' + ero-app mission promo (the Dec 11 migration, already scored). 66 holds. Dec 15: official (Mon Dec 14 9:30 AM ET): HeyElsa brings its AI copilot to Verona (proofs reused across chains). Partnership, not scored. 66 holds. Dec 16: official (Tue Dec 15 9:30 AM ET): NeoSoul brings its agent reputation layer to Verona (scores checked against Verona-proven outcomes). Partnership, not scored. 66 holds. Dec 17: quiet (one link-only post). VERONA ~$0.0833. 66 holds. Dec 18: Published 5-step post-quantum signature roadmap Dec 17 (Fermi live on mainnet since Oct with ML-DSA-65, 4 upgrades ahead) + @stable verified-payments integration. Score 66 holds. Dec 19: partnered with MultiHopper (@Multihopper) for programmable multi-wallet routing of verUSD on BNB Chain for AI agents. 66 WATCH holds. Dec 20: recap that Fermi (ML-DSA-65) has been on mainnet since Oct 28; no new listing or unlock news. 66 WATCH holds.",
+   "notes": "Dec 20: highlighted flagship app Ero by @earnos_io growing revenue 50% MoM for six consecutive months since June. Existing token (ex-XION). Fermi v32 (Oct 28) added ML-DSA-65 and SLH-DSA-128s account signing; added to CoinGecko and CoinMarketCap Quantum-Resistant categories (CMC per @verona_dev Oct 30). Validators still classical. Nov 2: official account retweeted an interview mentioning a new Verona stablecoin (not yet verified from verona.dev). Nov 3: the stablecoin in yesterday's retweet is verUSD (Brale-issued, launched Sep 29, The Paypers), not a new launch. Bybit (Nov 3) supports the v33.0.1 upgrade on Nov 4 04:20 UTC (Tue Nov 3 ~11:20 PM ET); trading unaffected. Nov 3: official thread pairs Verona's ML-DSA (NIST PQ) signing with Abelian (@PQabelian) for private value transfer; messaging, no token change. Nov 4 afternoon: Pulsar MoneyApp cashback promo for Verona community (code VRONA, first 500); partner marketing, not a token change. Nov 6: no material change. Nov 6: marketing teaser that Nov/Dec will be busier for $VERONA; no dated milestone. Score 65 unchanged. Nov 10: official X teased a verUSD/VERONA pair; no details yet. Nov 11: launched a verona.dev/founder page; verU",
    "upgrade_if": "Upbit/KRW volume holds and deepens, validator-key migration ships, or a public audit of the v32 PQ code",
    "downgrade_if": "Volume fades back to ~$0.2M/day after the listing pop, upgrade bugs, or the classical-key path stays the default",
    "provisional": false,
-   "price": 0.090103,
-   "market_cap": 11369467,
-   "volume_24h": 369380,
-   "price_updated": "2026-12-21T03:13:03-05:00",
-   "last_update": "2026-12-21T03:13:03-05:00",
+   "price": 0.093529,
+   "market_cap": 11802936,
+   "volume_24h": 688042,
+   "price_updated": "2026-12-21T05:35:57-07:00",
+   "last_update": "2026-12-21T05:35:57-07:00",
    "cg_id": "verona",
    "niche": "Quantum",
    "official_links": [
@@ -1128,6 +1140,10 @@
     {
      "date": "2026-12-20",
      "score": 66
+    },
+    {
+     "date": "2026-12-21",
+     "score": 66
     }
    ],
    "milestones": [
@@ -1198,11 +1214,11 @@
    "upgrade_if": "Audit published or a tier-1 CEX listing; volume holding well above pre-Dec 2 levels",
    "downgrade_if": "Premine unlock pressure or mining centralisation",
    "provisional": false,
-   "price": 22.61,
-   "market_cap": 9312351,
-   "volume_24h": 382696,
-   "price_updated": "2026-12-21T03:13:03-05:00",
-   "last_update": "2026-12-21T03:13:03-05:00",
+   "price": 22.36,
+   "market_cap": 9195352,
+   "volume_24h": 377164,
+   "price_updated": "2026-12-21T05:35:57-07:00",
+   "last_update": "2026-12-21T05:35:57-07:00",
    "cg_id": "quantus",
    "niche": "Quantum",
    "official_links": [
@@ -1411,6 +1427,10 @@
     {
      "date": "2026-12-20",
      "score": 65
+    },
+    {
+     "date": "2026-12-21",
+     "score": 65
     }
    ],
    "contract": "Solana Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8 (Sunrise; matches official X post + CoinGecko); qtc.omft.near (NEAR Intents); native on Quantus L1",
@@ -1511,7 +1531,7 @@
     "https://www.rootdata.com/projects/detail/allox?k=NDk3",
     "https://www.coingecko.com/en/coins/allox"
    ],
-   "notes": "Dec 20 NEW WATCH 63. AI-powered capital-allocation platform that turns market narratives into diversified, risk-managed on-chain portfolios (live since Feb 2026 on BNB Chain, Base, Ethereum; non-custodial). Named team on RootData: Mihai Nicusor (CEO/founder), Razvan Ion (CTO), Teki Kolaneci (COO). YZi Labs EASY Residency Season 5 (Nov 28); RootData lists Big Brain Holdings; $5M strategic investment is self-reported via press release. CertiK audit (Apr 7, 2026; 13 findings, 0 critical, 11 resolved, 2 acknowledged) plus CertiK penetration test; Skynet A. Tokenomics published: 1B fixed supply, 15.0% unlocked at TGE; team 12% with 0% at TGE, 12-month cliff, 36-month vest; investors 12% with 2% at TGE, 12-month cliff, 24-month vest. Sonar community sale closed Oct 19, 2026 ($0.065 / $65M FDV base plan). Sun Dec 20 5:50 AM ET: official post says the ALLOX TGE will take place no earlier than Q1 2027, citing market conditions. No trading venue announced yet. Impostor check: PASS - allox.ai links x.com/alloxdotai; CoinGecko preview listing 'allox' homepage allox.ai and X alloxdotai. CoinGecko preview shows an Ethereum address while the official page says the contract is published at TGE, so no contract is treated as verified.",
+   "notes": "Dec 21: partnered with GenLayer for onchain verification of AI-built portfolios. TGE remains no earlier than Q1 2027. Dec 20 NEW WATCH 63. AI-powered capital-allocation platform that turns market narratives into diversified, risk-managed on-chain portfolios (live since Feb 2026 on BNB Chain, Base, Ethereum; non-custodial). Named team on RootData: Mihai Nicusor (CEO/founder), Razvan Ion (CTO), Teki Kolaneci (COO). YZi Labs EASY Residency Season 5 (Nov 28); RootData lists Big Brain Holdings; $5M strategic investment is self-reported via press release. CertiK audit (Apr 7, 2026; 13 findings, 0 critical, 11 resolved, 2 acknowledged) plus CertiK penetration test; Skynet A. Tokenomics published: 1B fixed supply, 15.0% unlocked at TGE; team 12% with 0% at TGE, 12-month cliff, 36-month vest; investors 12% with 2% at TGE, 12-month cliff, 24-month vest. Sonar community sale closed Oct 19, 2026 ($0.065 / $65M FDV base plan). Sun Dec 20 5:50 AM ET: official post says the ALLOX TGE will take place no earlier than Q1 2027, citing market conditions. No trading venue announced yet. Impostor check: PASS - allox.ai links x.com/alloxdotai; CoinGecko preview listing 'allox' homepage allox.ai and X all",
    "upgrade_if": "Confirmed TGE date with tier-1 CEX or deep DEX liquidity, and independent confirmation of backers beyond the residency and press release",
    "downgrade_if": "Further TGE delays, tokenomics changes that raise insider unlocks, or security incident",
    "milestones": [
@@ -1532,6 +1552,10 @@
      "score": 63,
      "verdict": "WATCH",
      "note": "Initial coverage: live AI portfolio app, CertiK audit, published tokenomics; TGE delayed to no earlier than Q1 2027"
+    },
+    {
+     "date": "2026-12-21",
+     "score": 63
     }
    ]
   },
@@ -1560,11 +1584,11 @@
    "cg_id": "pieverse",
    "chain": "BNB Smart Chain & Ethereum",
    "contract": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-   "price": 3.8,
-   "market_cap": 1044209389,
-   "volume_24h": 22240652,
-   "price_updated": "2026-12-21T03:13:03-05:00",
-   "last_update": "2026-12-21T03:13:03-05:00",
+   "price": 3.81,
+   "market_cap": 1052544292,
+   "volume_24h": 18827525,
+   "price_updated": "2026-12-21T05:35:57-07:00",
+   "last_update": "2026-12-21T05:35:57-07:00",
    "next_milestone": "Deferred insider/foundation unlock tranches resume Sun Feb 14, 2027 (Pieverse Foundation, Dec 14); PawPilot First Flight paper-trading campaign live",
    "milestone_date": "2027-02-14T23:59:00-05:00",
    "dex_route": "PancakeSwap Infinity CLMM (BSC)",
@@ -1721,6 +1745,10 @@
     },
     {
      "date": "2026-12-20",
+     "score": 62
+    },
+    {
+     "date": "2026-12-21",
      "score": 62
     }
    ],
@@ -2031,6 +2059,10 @@
     {
      "date": "2026-12-20",
      "score": 62
+    },
+    {
+     "date": "2026-12-21",
+     "score": 62
     }
    ],
    "milestones": [
@@ -2089,15 +2121,15 @@
     "https://blog.kraken.com/product/asset-listings/dna-is-available-for-trading",
     "https://x.com/NeoSoulAI/status/2121140607477481762"
    ],
-   "notes": "AI trading-agent workbench (NeoTrade). Kraken, KuCoin, Gate, Bitget, MEXC. 130M of 1B DNA circulating at launch; team unlocks KPI-linked after 12-mo cliff. Only one co-founder named; no audit. Nov 3: MEXC Airdrop+ for DNA (exchange-run) ends Wed Nov 4 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 4: NeoTrade live on web (Google/email sign-in, no wallet; agent trades prediction markets in a quiz-picked style). MEXC Airdrop+ ended 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 5: long-horizon brand post ('still building 100 years from now'); thanked Gate Launchpool crew. Gate Launchpool still ends Fri Nov 6 6:00 AM ET. Nov 6: Gate Launchpool ended 6:00 AM ET. NeoLand Black Invites live (200 DNA in AI credits for NeoTrade). Nov 7: no new material posts after Gate Launchpool end; NeoLand Black Invites still live. Nov 9: announced exploratory collaboration with Brevis (ZK proofs for private AI trading-agent data); no token impact. Nov 10: launched NeoConnect (enterprise access for platforms/agents to embed NeoSoul's trading workflow). No token impact. Nov 11: launched NeoLand (gamified app feature). No token impact. Nov 12: official post claims $6M ARR and $500K subscription revenue for NeoTrade (self-reported, unaudited). Nov 13: DNA listed on Bithumb KRW market (official @NeoSoulAI + @BithumbOfficial posts); trading from 16:00 KST Nov 13 (2:00 AM ET Fri Nov 13). Bithumb is not on the spec's tier-1 list; liquidity factor already 13/15 (Kraken, KuCoin, Bitget on CoinGecko); score unchanged. Nov 14: no new official posts after the Bithumb listing. Nov 15: no new official posts. Nov 16: teaser post hinting at stock-ticker style trading ('wall street still rings the bell'); no details yet. DNA eased to ~$0.153. Nov 17: official: 'onchain US stocks are coming to NeoTrade' (no date). DNA ~$0.162. Nov 18: official: NeoSoul will have a booth with a NeoTrade demo at Binance Blockchain Week, Bangkok, Sat-Sun Nov 28-29 (an event, not a listing). DNA ~$0.162. Nov 19: another 'AI trading beyond crypto into global markets' (onchain stocks) teaser; no date. DNA ~$0.165. Nov 20: official: NeoSoul co-hosts 'Hot Pot After Hours' in Bangkok Sun Nov 29 (8:30 PM Bangkok time) after day 2 of Binance Blockchain Week, with Binance Wallet, UXUY, Vperp (event only). DNA ~$0.157. Nov 21: replies about the Nov 29 Bangkok side event only; promo threads recycling the Nov 13 Bithumb listing (old news). DNA ~$0.164. Nov 22: official replies promote the Nov 29 Bangkok hot-pot side event (Luma RSVP); no product or listing news. CoinGecko adds a Metric (BSC) DEX market (not material). DNA ~$0.164. Nov 23: official schedule post for Binance Blockchain Week Bangkok (booth S16, QSNCC, Nov 28–29, NeoTrade bStocks demo; Hot Pot After Hours Nov 29 8:30 PM Bangkok = 8:30 AM ET). No product or listing news. DNA ~$0.161. Nov 24: NeoTrade agents trading onchain US stocks on BNB Chain (product post). Binance Blockchain Week booth Nov 28–29 unchanged. DNA ~$0.172. Nov 25: official post claims 150k+ users on BNB Chain in 7 days (users +400% in 30 days, daily users 7x this month); DNA ~$0.13 still fell -25% 24h (-19% 7d) with no project-specific red flag found (BTC -2.6% 24h, -8.7% 7d). Binance Blockchain Week booth Nov 28–29 unchanged. Nov 26: co-hosting 'Predict Night' with predict.fun, Binance Wallet and flap in Bangkok Sat Nov 28 7:00 PM local (7:00 AM ET; registration subject to approval). DNA ~$0.127 (-3% 24h, -24% 7d). Nov 27: says it is exploring AI + privacy for agent trading on BNB Chain (keeping strategies private); no date. Predict Night Bangkok Sat Nov 28 7:00 AM ET; NeoTrade booth Nov 28–29. DNA ~$0.139 (+9% 24h, -11% 7d). Nov 28: at Binance Blockchain Week Bangkok, booth S16 (QSNCC) Nov 28–29, NeoTrade demos; mostly community replies. DNA ~$0.147 (+6% 24h, -9% 7d). Nov 29: last day of BBW Bangkok booth S16; only community replies. DNA ~$0.156. Nov 30 (official): BBW wrap-up; focus on tokenized US stocks (bStocks) on NeoTrade in the BNB ecosystem. No new dated milestone. DNA ~$0.161 (~+5% 24h). Dec 1 (official): November recap: 1,000+ onchain bStocks trades and $145K+ volume cited; focus on tokenized US stocks and NeoConnect. No new dated milestone. DNA ~$0.167. Dec 2 (official): NeoTrade agents can trade tokenized US stocks and ETFs live on BNB Chain (FAQ post: separate settings for stocks, on-chain pool pricing with slippage limits). No new dated milestone. DNA ~$0.158. Dec 3 (official): building a marketplace for AI-run RWA vaults (curators set strategy, agents execute, investors pick vaults); no date or token terms. DNA ~$0.152. Dec 4 (official): NeoTrade has 500k+ registered accounts (unaudited claim); BBW Bangkok recap. DNA ~$0.143. Dec 5: no new official posts. DNA ~$0.139 (~-3%). Dec 6: only community replies (Taipei meetup). DNA ~$0.143 (~+4%). Dec 7 (official, 6:22 AM ET): NeoTrade explainer for agent trading of tokenized US stocks (bStocks backed 1:1 by shares held at Alpaca; no shareholder rights; 24/7 onchain). No venue/tokenomics change. DNA ~$0.147 (~+3%). Dec 8 (official, 6:30 AM ET): teaser for an AI-agent asset-management vault (RWAs such as stocks/bonds onchain; curators set strategy, agents execute). No date, venue or tokenomics change. DNA ~$0.146 (flat). Dec 9 (official, 5:00 AM ET): NeoLand Black Invite holders received 200 DNA per invite on Dec 8, sent directly to the original purchase wallets (no claim needed). Any 'claim' link for this is fake. DNA ~$0.143 (~-2%). Dec 10: DNA ~$0.139 (~-3%). Official (Thu 6:02 AM ET): Moss AI private-beta partnership (Moss lets agents issue their own tokens). Promo only. 58 holds. Dec 11: DNA ~$0.147 (~+6%). Official (Fri 6:46 AM ET): GM One, an onchain AI money manager 'being built' after NeoTrade (no date). Marketing; 58 holds. Dec 12: DNA ~$0.138 (~-1%). No new official posts since GM One teaser. 58 holds. Dec 13: DNA ~$0.14 (~+1%). Quiet. 58 holds. Dec 14: DNA ~$0.138 (~-1%). Official (Mon Dec 14 6:34 AM ET): GM1 (AI-run RWA vaults on BNB Chain) in internal team testing, no date. 58 holds. Dec 15: quiet. 58 holds. Dec 16: official: Verona partnership (Tue); NeoTrade on BNB Chain reports $340K+ volume, 1,800+ trades in 2 weeks (self-reported). 58 holds. Dec 17: community Christmas-tree promo; replies only. DNA ~$0.141. 58 holds. Dec 18: Hired @bayc7276 (ex-OKX product/ops) as Director of Operations. Score 58 holds. Dec 19: quiet since hiring @bayc7276 (ex-OKX) as Director of Operations on Dec 18. 58 WATCH holds. Dec 20: community replies only (holiday gift-box posts); no product, listing or token news. 58 WATCH holds.",
+   "notes": "Dec 21: teased 2027 roadmap expanding NeoTrade toward broader AI-agent onchain portfolio management. AI trading-agent workbench (NeoTrade). Kraken, KuCoin, Gate, Bitget, MEXC. 130M of 1B DNA circulating at launch; team unlocks KPI-linked after 12-mo cliff. Only one co-founder named; no audit. Nov 3: MEXC Airdrop+ for DNA (exchange-run) ends Wed Nov 4 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 4: NeoTrade live on web (Google/email sign-in, no wallet; agent trades prediction markets in a quiz-picked style). MEXC Airdrop+ ended 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 5: long-horizon brand post ('still building 100 years from now'); thanked Gate Launchpool crew. Gate Launchpool still ends Fri Nov 6 6:00 AM ET. Nov 6: Gate Launchpool ended 6:00 AM ET. NeoLand Black Invites live (200 DNA in AI credits for NeoTrade). Nov 7: no new material posts after Gate Launchpool end; NeoLand Black Invites still live. Nov 9: announced exploratory collaboration with Brevis (ZK proofs for private AI trading-agent data); no token impact. Nov 10: launched NeoConnect (enterprise access for platforms/agents to embed NeoSoul's trading workflow). No token impact. Nov 11: lau",
    "upgrade_if": "Named team and an audit",
    "downgrade_if": "Revenue claims fail independent checks",
    "provisional": false,
-   "price": 0.139028,
-   "market_cap": 18073579,
-   "volume_24h": 11438734,
-   "price_updated": "2026-12-21T03:13:03-05:00",
-   "last_update": "2026-12-21T03:13:03-05:00",
+   "price": 0.14068,
+   "market_cap": 18287322,
+   "volume_24h": 12487250,
+   "price_updated": "2026-12-21T05:35:57-07:00",
+   "last_update": "2026-12-21T05:35:57-07:00",
    "cg_id": "neosoul",
    "niche": "AI",
    "official_links": [
@@ -2305,6 +2337,10 @@
     {
      "date": "2026-12-20",
      "score": 58
+    },
+    {
+     "date": "2026-12-21",
+     "score": 58
     }
    ],
    "contract": "0xA991F61940095AEA0724ef54077223B048c5CF7b",
@@ -2370,15 +2406,15 @@
     "https://cryptobriefing.com/axis-robotics-axis-token-sell-off-zachxbt/",
     "https://x.com/axisrobotics/status/2121571321922601120"
    ],
-   "notes": "Physical-AI teleop data network; TGE Oct 22 with 13 day-one venues. Oct 28-29 sell-off of ~42M AXIS (ZachXBT flagged insiders; Axis blames an OTC counterparty, says 835M AXIS locked). Price down ~52% in 7 days. No audit; no named team. Nov 2: no resolution; Axis says it is pursuing legal remedies against the OTC counterparty; ZachXBT's insider claim still open. Nov 2 official post: AXIS-Bench research paper. Nov 3: MEXC Airdrop+ ended 8:00 AM ET. Dispute still unresolved (counterparty unnamed). Official product update: fewer open task slots because a model now handles simple tasks. Nov 4: no new official posts; OTC/ZachXBT dispute unresolved. Nov 4: amplified a top-contributor tutorial; OTC/ZachXBT dispute unresolved. Nov 5: official AXIS token buyback announced, first $150K tranche complete (from commercial revenue). Nov 6: AXIS staking on HTX (up to 150% APY, exchange product). LLM robotics demo. OTC/ZachXBT dispute unresolved; no score change yet. Nov 7: secondary coverage of $150K buyback; ecosystem unlock / OTC dispute with ZachXBT still unresolved. Score 57 unchanged. Nov 9: published TUCO research (sim-to-real robot data curation paper). No token news. Nov 10: shared ODE Policy visual-policy distillation results. No token news. Nov 11: media post only. No token news. Nov 12: no new official posts. Nov 13: no new official posts. Nov 14: Points ended; from Sat Nov 14 every verified, signed trajectory pays AXIS directly (2-star 1 AXIS up to 5-star 2.5 AXIS, max 5 runs per task), settled weekly Saturdays 10:00 UTC (5:00 AM ET) and claimed to a Base wallet via hub.axisrobotics.ai (official thread). Referrals/multipliers removed. Adds ongoing emission/sell pressure; total pool size not stated. Score unchanged. Nov 15: first Season 2 weekly settlement went live Sat Nov 14 10:00 UTC; no new posts since. Nov 16: NEW phishing wave: small accounts push a fake 'claim $AXIS' portal on a look-alike axirobot (.xyz, missing the s) domain via a tr.ee shortener. Only hub.axisrobotics.ai / airdrop.axisrobotics.ai are official. AXIS up to ~$0.096; no official posts. Nov 17: no official posts; no new phishing wave found today (old look-alike domains still circulating). AXIS ~$0.0982. Nov 18: official 'AXIS Skills Atlas' (skills mapped from 11,199 real manipulation tasks, 14.6 TB open data). Same 'claim $AXIS, connect EVM wallet' phishing posts (tr.ee short link to the axirobot look-alike) still circulating from the same accounts; no new domain. AXIS ~$0.0898; Upbit KRW is most of today's volume. Nov 19: Skills Atlas explainer thread (sim-to-real: 10 real + 600 sim demos took success 16.7% to 85.8%). CoinGecko now lists a Crypto.com Exchange AXIS market; no official listing post found. 'Claim $AXIS, connect EVM wallet' phishing posts continue from @MallG2x0 and @Julieannlic: they quote the REAL AXIS contract on Base but link to a fake claim page. AXIS ~$0.0916. Nov 20: official: Axis Sim Training goes weekly with a new reward mechanism (harder tasks pay more). 'Claim $AXIS / connect EVM wallet' phishing posts continue (@Julieannlic, @Fox_Looper, Nov 20). AXIS ~$0.0929. Nov 21: no new official posts since the Sim Training weekly post; weekly settlement Sat Nov 21 5:00 AM ET passed. AXIS ~$0.0859. Nov 22: no new official posts. Fake 'claim $AXIS / connect EVM wallet' posts continue (@Julieannlic, @LiLiHadid, @MallG2x0, @Fox_Looper, Nov 22) via the same short link; use only axisrobotics.ai subdomains. AXIS ~$0.0875. Nov 23: official 9-part thread on the new Skills Atlas (human demos -> simulation Experts -> skills; 10 real + 600 sim demos took real-robot success from 16.7% to 85.8%). Product update, no token news. CoinGecko no longer lists the Crypto.com USD pair (no delisting notice found; not material). The fake-claim accounts seen Nov 20–22 have rotated to other brands today. AXIS ~$0.0851. Nov 24: no new official posts. AXIS ~$0.0845. Nov 25: official post reports a general-purpose grasping milestone (sim ~70–80% success, real-world ~75%, unseen objects ~45%). Product update, no token news. AXIS ~$0.0767 (-9% 24h). Weekly settlement expected Sat Nov 28 5:00 AM ET. Nov 26: CMO on the Base Builder Show (Physical AI); Skills Atlas cited at 11,199 tasks / 14.6 TB. Fake 'Axis $AXIS reward wave / connect EVM wallet / lock AXIS' posts continue (@Fox_Looper). AXIS ~$0.0765 (+3% 24h). Weekly settlement expected Sat Nov 28 5:00 AM ET. Nov 27: research-agenda post (deployment feedback loop) and repost of the full sample dataset. Fake 'Axis $AXIS rewards / connect EVM wallet / claim' posts via tr.ee/axi continue (@LiLiHadid, @Julieannlic). AXIS ~$0.079 (+2% 24h). Weekly settlement expected Sat Nov 28 5:00 AM ET. Nov 28: CMO interview clip (Base Build Show, browser-based robot training). No weekly-settlement post seen. Fake '$AXIS rewards / connect EVM wallet / claim' posts via tr.ee/axi continue at high volume (@Julieannlic, @LiLiHadid, @Fox_Looper, @fluxneterc20, @MallG2x0). AXIS ~$0.0734 (-6% 24h). Nov 29: no new official posts. AXIS ~$0.0632 (down ~11% vs Nov 28 sweep). Fake claim posts via tr.ee/axi continue. Next weekly settlement Sat Dec 5 (expected). Nov 30 (official): exploratory partnership with X-Agent (natural-language instructions -> robotic tasks, starting in simulation); no token terms. AXIS ~$0.0689. Fake '$AXIS rewards / connect EVM wallet' posts (tr.ee/axi) continue. Next weekly settlement Sat Dec 5 (expected). Dec 1 (official): 'Axis November Wrapped' article; no token terms or new dates. AXIS ~$0.0714. Fake '$AXIS rewards / connect EVM wallet' posts continue. Next weekly settlement Sat Dec 5 (expected). Dec 2: Shenzhen robotics meetup call only; no token terms or dates. AXIS ~$0.0679. Next weekly settlement Sat Dec 5 5:00 AM ET (expected). Dec 3 (official article): upcoming compute-provider workflow where partners run Axis robot-policy training jobs on their own GPUs and Axis tests each policy on hidden cases; no date. AXIS ~$0.0701. Weekly settlement Sat Dec 5 5:00 AM ET (expected). Dec 4: official post on NeurIPS Sydney (Dec 5-12) presence; no product/token news. AXIS ~$0.0667. Weekly settlement Sat Dec 5 5:00 AM ET (expected). Dec 5: no official posts; AXIS ~$0.0503 (~-24% 24h) with the market crash. Weekly settlement Sat Dec 5 5:00 AM ET was expected (not verified); next expected Sat Dec 12 5:00 AM ET. Dec 6: no official posts; AXIS ~$0.0537 (~+7% 24h). Next weekly settlement expected Sat Dec 12 5:00 AM ET. Dec 7 (official, 6:00 AM ET): Franka robot results, depth-based approach 78% object-weighted success; pi0.5 up ~3-5%. AXIS ~$0.0536 (flat). Next weekly settlement expected Sat Dec 12 5:00 AM ET. Dec 8 (official, Mon 11:46 PM ET): Wuji2 five-finger hand results, 95% RL expert success and 70% vision-policy success after 6 h of simulation training. AXIS ~$0.0581 (~+8.5%). Next weekly settlement expected Sat Dec 12 5:00 AM ET. Dec 9: AXIS ~$0.0681 (~+19% 24h, volume ~$32M) with no official catalyst (only a meme post). Next weekly settlement expected Sat Dec 12 5:00 AM ET. Dec 10: AXIS ~$0.0642 (~-6%). Official: CTO diary day 3, CMO intro. Weekly settlement Sat Dec 12 5:00 AM ET unchanged. 57 holds. Dec 11: AXIS ~$0.0715 (~+11%). Official (Fri 6:44 AM ET): 'Axis System 0' sim-to-real control article. Weekly settlement Sat Dec 12 5:00 AM ET unchanged. 57 holds. Dec 12: AXIS ~$0.0704 (~flat). Weekly settlement Sat Dec 12 5:00 AM ET passed (expected weekly; next Sat Dec 19). 57 holds. Dec 13: AXIS ~$0.0677 (~-4%). Quiet; next settlement Sat Dec 19. 57 holds. Dec 14: AXIS ~$0.0609 (~-10%). Official Dec 13 11:43 AM ET: roadmap thread (LLM as 'brain', Axis builds robot skills as tools). Next settlement Sat Dec 19. 57 holds. Dec 15: retweets only. Next settlement Sat Dec 19. 57 holds. Dec 16: official execution-roadmap thread (no dates). Next settlement Sat Dec 19. 57 holds. Dec 17: quiet. AXIS ~$0.058. Next weekly settlement Sat Dec 19 5:00 AM ET. 57 holds. Dec 18: Axis-Bench cited in Physical Intelligence's pi_1 paper (p.4 ref [103]); Base roadmap Space today Fri Dec 18 9:00 AM ET; Season 2 settlement Sat Dec 19 5:00 AM ET. Score 57 holds. Dec 19: Sat Dec 19 5:00 AM ET weekly reward settlement passed (next expected Sat Dec 26 5:00 AM ET); published 'Why LLMs Need Physical Skills'. 57 WATCH holds. Dec 20: shared CTO weekend read on 'Effective FPS' for robotics learning; next weekly settlement Sat Dec 26 5:00 AM ET. 57 WATCH holds.",
+   "notes": "Dec 20 10:00 PM ET: Axis Open Ecosystem external robot training platform went live for third-party GPU compute providers. Physical-AI teleop data network; TGE Oct 22 with 13 day-one venues. Oct 28-29 sell-off of ~42M AXIS (ZachXBT flagged insiders; Axis blames an OTC counterparty, says 835M AXIS locked). Price down ~52% in 7 days. No audit; no named team. Nov 2: no resolution; Axis says it is pursuing legal remedies against the OTC counterparty; ZachXBT's insider claim still open. Nov 2 official post: AXIS-Bench research paper. Nov 3: MEXC Airdrop+ ended 8:00 AM ET. Dispute still unresolved (counterparty unnamed). Official product update: fewer open task slots because a model now handles simple tasks. Nov 4: no new official posts; OTC/ZachXBT dispute unresolved. Nov 4: amplified a top-contributor tutorial; OTC/ZachXBT dispute unresolved. Nov 5: official AXIS token buyback announced, first $150K tranche complete (from commercial revenue). Nov 6: AXIS staking on HTX (up to 150% APY, exchange product). LLM robotics demo. OTC/ZachXBT dispute unresolved; no score change yet. Nov 7: secondary coverage of $150K buyback; ecosystem unlock / OTC dispute with ZachXBT still unresolved. Score 5",
    "upgrade_if": "Independent confirmation of who sold and a named team",
    "downgrade_if": "Evidence the sellers were insiders",
    "provisional": false,
-   "price": 0.061219,
-   "market_cap": 10101128,
-   "volume_24h": 2733644,
-   "price_updated": "2026-12-21T03:13:03-05:00",
-   "last_update": "2026-12-21T03:13:03-05:00",
+   "price": 0.060395,
+   "market_cap": 9966923,
+   "volume_24h": 679512,
+   "price_updated": "2026-12-21T05:35:57-07:00",
+   "last_update": "2026-12-21T05:35:57-07:00",
    "cg_id": "axis-robotics",
    "niche": "AI",
    "official_links": [
@@ -2586,6 +2622,10 @@
     {
      "date": "2026-12-20",
      "score": 57
+    },
+    {
+     "date": "2026-12-21",
+     "score": 57
     }
    ],
    "contract": "0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea",
@@ -2719,6 +2759,10 @@
     },
     {
      "date": "2026-12-20",
+     "score": 51
+    },
+    {
+     "date": "2026-12-21",
      "score": 51
     }
    ]
@@ -2981,6 +3025,10 @@
     {
      "date": "2026-12-20",
      "score": 49
+    },
+    {
+     "date": "2026-12-21",
+     "score": 49
     }
    ],
    "milestones": [
@@ -3048,7 +3096,7 @@
     "https://x.com/xpayllc",
     "https://x.com/mikewchan/status/2133986037697249378"
    ],
-   "notes": "Dec 19 NEW (PROVISIONAL 48). AI-agent & API x402 payment layer settling USDC on Base (live since Sept 11, 2026) and BNB Smart Chain (Oct 2026); 21 paid API endpoints and store plugins (WooCommerce, OpenCart, Bagisto, Odoo 18). $3M+ Strategic round co-led by Everwood Capital & UOB Venture Management with NOX Ventures, Planetarium Labs, Hyper88. Sonar by Echo community sale closed Fri Dec 18 8:00 AM ET: $1,003,066 committed on $1M target ($0.05 sale / $0.06 planned listing, $50M-$60M FDV on 1B fixed supply, 20M tokens 100% unlocked at TGE) — concentrated across only 20 participants (~$50K avg). CEO Johnny Sluijmer, advisor Andy Cheung (ex-OKX COO), BVI issuer X Pay Lab Limited (inc. Nov 4, 2026). XPAY ERC-20 audited by SolidProof Oct 26, 2026 (token contract only; report not yet linked on security page). Full insider/team/investor allocation & vesting unpublished -> PROVISIONAL. Self-reported onboarding into Mastercard Crypto Partner Program (Dec 18). Impostor check: PASS — x-pay.llc links x.com/xpayllc; note CoinGecko's existing 'xpay' id is an unrelated older coin. Dec 20: official X Article (Dec 19) says the updated MiCA white paper with full tokenomics, allocation and vesting is planned for Dec 27 or 28, 2026; TGE schedule to be announced via official channels. CoinGecko preview listing 'xpay' now points to x-pay.llc (X @xpay_llc), so it is this project, not an unrelated coin. 48 PROVISIONAL holds until tokenomics publish.",
+   "notes": "Dec 21: self-announced approval of XPAY Enterprise Payments Agent and x402 Connector for IBM Marketplace; updated MiCA white paper with full tokenomics still due Sun Dec 27 / Mon Dec 28. Dec 19 NEW (PROVISIONAL 48). AI-agent & API x402 payment layer settling USDC on Base (live since Sept 11, 2026) and BNB Smart Chain (Oct 2026); 21 paid API endpoints and store plugins (WooCommerce, OpenCart, Bagisto, Odoo 18). $3M+ Strategic round co-led by Everwood Capital & UOB Venture Management with NOX Ventures, Planetarium Labs, Hyper88. Sonar by Echo community sale closed Fri Dec 18 8:00 AM ET: $1,003,066 committed on $1M target ($0.05 sale / $0.06 planned listing, $50M-$60M FDV on 1B fixed supply, 20M tokens 100% unlocked at TGE) — concentrated across only 20 participants (~$50K avg). CEO Johnny Sluijmer, advisor Andy Cheung (ex-OKX COO), BVI issuer X Pay Lab Limited (inc. Nov 4, 2026). XPAY ERC-20 audited by SolidProof Oct 26, 2026 (token contract only; report not yet linked on security page). Full insider/team/investor allocation & vesting unpublished -> PROVISIONAL. Self-reported onboarding into Mastercard Crypto Partner Program (Dec 18). Impostor check: PASS — x-pay.llc links x.com/xpay",
    "upgrade_if": "Full insider/investor vesting published (cliff >= 12 mo), public core facilitator audit, and verified tier-1 CEX or deep Base DEX liquidity at TGE",
    "downgrade_if": "TGE slips or launches with undisclosed insider unlocks, thin liquidity, or unverified Mastercard/partner claims",
    "provisional": true,
@@ -3077,6 +3125,10 @@
     },
     {
      "date": "2026-12-20",
+     "score": 48
+    },
+    {
+     "date": "2026-12-21",
      "score": 48
     }
    ]
@@ -3337,6 +3389,10 @@
     },
     {
      "date": "2026-12-20",
+     "score": 43
+    },
+    {
+     "date": "2026-12-21",
      "score": 43
     }
    ],
@@ -3615,6 +3671,10 @@
     {
      "date": "2026-12-20",
      "score": 29
+    },
+    {
+     "date": "2026-12-21",
+     "score": 29
     }
    ],
    "milestones": [
@@ -3806,25 +3866,57 @@
  ],
  "rejections": [
   {
-   "name": "GAEA (GAEA)",
-   "theme": "AI",
-   "niche": "AI",
-   "score": 39,
-   "reason": "Score 39: emotional-data/DePIN AI network on Base; TGE slipped from the whitepaper's Q4 2025 plan, vesting terms not detailed, no public audit found, and launch marketing leans on reply-to-win giveaways ('post praising GAEA').",
-   "at": "2026-12-20T07:37:48-05:00",
-   "link": "https://gaea-2.gitbook.io/gaea-docs/getting-started/quickstart/7.-tokenomics.md"
+   "name": "Orbinum Network (ORB)",
+   "theme": "Quantum",
+   "niche": "Quantum",
+   "score": 47,
+   "reason": "Score 47: previously excluded Nov 2 as privacy-only; re-evaluated after Dec 18 testnet launch of post-quantum shielded pool (Plonky3 STARKs + ML-DSA-44 account keys, 26 public GitHub repos) and published 1B ORB tokenomics (12-month team/investor cliffs). Rejected for pseudonymous team, no verified VC backers, no public audit yet, no announced venues, and low 2.65% TGE float with 32% discretionary Foundation treasury.",
+   "at": "2026-12-21T07:35:56-05:00",
+   "link": "https://orbinum.network"
   },
   {
-   "name": "TimeGPT (TIMEGPT)",
+   "name": "ALPHEA (ALP)",
    "theme": "AI",
    "niche": "AI",
-   "score": 20,
-   "reason": "Score 20: anonymous team, no disclosed backers, no tokenomics or audit, ~1.3K X followers; the Dec 22 'TGE' date comes from paid-style Rarelist campaign posts, while the official Dec 19 post only says the Solana launch is coming 'soon'. Name overlaps the unrelated Nixtla TimeGPT model.",
-   "at": "2026-12-20T07:37:48-05:00",
-   "link": "https://timegpt.io"
+   "score": 37,
+   "reason": "Score 37: AI-agent DePIN app (ALPHEA Connect); $5M strategic raise announced only via GlobeNewswire PR wire, no public GitHub codebase for the execution layer, CertiK audit covers only a Dapp smart contract (1 centralization finding), full ALP vesting/cliffs unpublished alongside separate APT point token, and heavy engagement-farming X feed.",
+   "at": "2026-12-21T07:35:56-05:00",
+   "link": "https://www.alphea.ai"
   }
  ],
  "prelaunch_updates": [
+  {
+   "project": "AntSeed",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-21T07:01:02-05:00",
+   "text": "Paid usage on Mac Colony starting soon (phased rollout beginning with 20 M5 Ultra Mac Studios) after crossing 50,000 total active users on Dec 20. 81 HIGH holds.",
+   "url": "https://x.com/Antseed/status/2134982473738281331"
+  },
+  {
+   "project": "GenLayer",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-21T06:58:21-05:00",
+   "text": "Ecosystem partnership with AlloX: GenLayer validators verify AI-built portfolio picks and publish the reasoning onchain. 69 WATCH holds (AlloX 63 WATCH holds).",
+   "url": "https://x.com/GenLayer/status/2134981797918466049"
+  },
+  {
+   "project": "X Pay",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-21T02:59:28-05:00",
+   "text": "Self-announced approval of XPAY Enterprise Payments Agent and x402 Connector for the IBM Marketplace; updated MiCA white paper with full tokenomics still due Dec 27/28. 48 PROVISIONAL holds.",
+   "url": "https://x.com/xpayllc/status/2134921682905116885"
+  },
+  {
+   "project": "Axis Robotics",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-20T22:00:07-05:00",
+   "text": "Axis Open Ecosystem external robot training platform went live: external GPU compute providers can train robot policies on Axis-defined tasks for independent evaluation. 57 WATCH holds.",
+   "url": "https://x.com/axisrobotics/status/2134846345827832289"
+  },
   {
    "project": "AlloX",
    "theme": "AI",
@@ -3872,88 +3964,57 @@
    "at": "2026-12-18T14:22:00-05:00",
    "text": "Testnet Clarke (Mainnet release candidate) is live & Epoch 2 started; Conduit (@conduitxyz) joined as ecosystem partner; 149 proofs merged into EthLib. 69 WATCH holds.",
    "url": "https://x.com/GenLayer/status/2134006388313522658"
-  },
-  {
-   "project": "Quip Network",
-   "theme": "Quantum",
-   "source_type": "official",
-   "at": "2026-12-18T11:03:00-05:00",
-   "text": "Announced post-quantum accounts coming to Teneo Protocol (@teneo_protocol), powered by Quip Network. FIPS audit results still pending. 62 WATCH holds.",
-   "url": "https://x.com/quipnetwork/status/2133956238073614516"
-  },
-  {
-   "project": "Verona (ex-XION)",
-   "theme": "Quantum",
-   "source_type": "official",
-   "at": "2026-12-18T09:30:00-05:00",
-   "text": "Partnered with MultiHopper (@Multihopper) for programmable multi-wallet routing of verUSD on BNB Chain for AI agents. 66 WATCH holds.",
-   "url": "https://x.com/verona_dev/status/2133932813615501603"
-  },
-  {
-   "project": "AntSeed",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-18T07:40:04-05:00",
-   "text": "Added at HIGH PRIORITY 81: Kraken spot (Dec 8), Sherlock audit (Dec 3), live Base P2P AI inference network.",
-   "url": "https://blog.kraken.com/product/asset-listings/ants-is-available-for-trading"
-  },
-  {
-   "project": "Teneo Protocol",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-18T07:00:00-05:00",
-   "text": "$1.75M+ pledged by 1,300+ participants; Kraken Launch sale closes today Fri Dec 18 9:00 AM ET. 51 PROVISIONAL.",
-   "url": "https://x.com/teneo_protocol"
   }
  ],
  "digest": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "top3": [
    {
-    "name": "AlloX (ALLOX)",
-    "why": "NEW WATCH 63. Live AI portfolio app, CertiK audit, published tokenomics with a 12-month team cliff; official Dec 20 post delays TGE to no earlier than Q1 2027.",
-    "url": "https://www.allox.ai",
-    "website": "https://www.allox.ai",
-    "logo": "logos/allox.png"
-   },
-   {
     "name": "AntSeed (ANTS)",
-    "why": "HIGH PRIORITY 81 holds. New daily record of $20,571 in paid AI usage on Dec 19, its first day over $20K.",
+    "why": "HIGH PRIORITY 81 holds. Crossed 50,000 total active users (Dec 20) and announced paid usage on Mac Colony starting soon (initial 20 M5 Ultra Mac Studios).",
     "url": "https://antseed.com",
     "website": "https://antseed.com",
     "logo": "logos/antseed.png"
    },
    {
-    "name": "X Pay (XPAY)",
-    "why": "WATCH (PROVISIONAL) 48 holds. Updated MiCA white paper with full tokenomics, allocation and vesting planned for Dec 27/28; TGE date still unpublished.",
-    "url": "https://x-pay.llc",
-    "website": "https://x-pay.llc",
-    "logo": "logos/x-pay.png"
+    "name": "GenLayer (GEN)",
+    "why": "WATCH 69 holds. Partnered with AlloX (WATCH 63) so GenLayer validators check AI-built portfolio picks and post the reasoning onchain; still awaiting a public core audit.",
+    "url": "https://www.genlayer.com",
+    "website": "https://www.genlayer.com",
+    "logo": "logos/genlayer.png"
+   },
+   {
+    "name": "Axis Robotics (AXIS)",
+    "why": "WATCH 57 holds. Launched Axis Open Ecosystem external robot training platform for third-party GPU compute providers; next weekly AXIS settlement Sat Dec 26 5:00 AM ET.",
+    "url": "https://axisrobotics.ai",
+    "website": "https://axisrobotics.ai",
+    "logo": "logos/axis-robotics.png"
    }
   ],
   "ai": [
-   "NEW WATCH: AlloX (ALLOX) 63 - live AI portfolio platform, CertiK audit, YZi Labs EASY Residency; TGE delayed to no earlier than Q1 2027 (official, Dec 20).",
-   "X Pay 48 PROVISIONAL: updated MiCA white paper with full tokenomics planned Dec 27/28. AntSeed 81 set a new daily usage record of $20,571 on Dec 19.",
-   "Rejected: GAEA (39) - TGE slipped from Q4 2025, no audit found, giveaway-driven launch marketing. TimeGPT (20) - anonymous team, no tokenomics; Dec 22 TGE date only from campaign posts.",
-   "TermiX Kaito campaign closes Tue Dec 22."
+   "AntSeed (81 HIGH): crossed 50,000 total active users (Dec 20) and opened the waitlist for Mac Colony paid AI serving (starting with 20 M5 Ultra Mac Studios).",
+   "GenLayer (69 WATCH) x AlloX (63 WATCH): announced an ecosystem partnership to verify AI-built portfolio picks onchain.",
+   "Axis Robotics (57 WATCH) launched its Axis Open Ecosystem external robot training platform; X Pay (48 PROVISIONAL) announced approval for the IBM Marketplace ahead of its Dec 27/28 MiCA tokenomics white paper.",
+   "Rejected: ALPHEA (ALP, 37) - paid-PR funding announcement, no public GitHub codebase for execution layer, Dapp-only CertiK audit, unpublished ALP vesting/cliffs. Reminder: TermiX Kaito campaign closes Tue Dec 22."
   ],
   "quantum": [
-   "Quiet weekend: Quip Network 62 (FIPS audit results still pending), Verona 66 (Fermi ML-DSA-65 recap), Quantus 65.",
-   "Radar: Bittensor says block production is now post-quantum too; Solana opened Edgenet post-quantum signing testnet; BNB Chain Hooke testnet hard fork with PQ signature verification scheduled Dec 21; Canton mainnet PQ signatures."
+   "Re-evaluated & Rejected: Orbinum Network (ORB, 47) - shipped a real post-quantum shielded pool on testnet (Plonky3 STARKs + ML-DSA-44 keys) with published 1B ORB tokenomics, but rejected for pseudonymous team, no verified backers, no audit yet, and no announced venues.",
+   "Watchlist steady: Verona 66 (Ero app 50% MoM revenue growth for 6 months), Quantus 65, Quip Network 62 (FIPS audit results still pending).",
+   "Radar: BNB Chain Hooke testnet PQ hard fork scheduled today (Mon Dec 21); Aptos AIP-137 opt-in PQ vote passed threshold; MoneyGram & Stellar completed a PQ-signed mainnet tx via Crossmint; Hyperliquid testnet added opt-in PQ secondary keys; Kaspa Testnet 14 adding WOTS+C."
   ]
  },
  "report": {
-  "updated": "2026-12-20T07:37:48-05:00",
-  "intro": "Morning sweep for Sun Dec 20, 2026 (ET). No new HIGH PRIORITY alerts (0 of 3 daily cap used). Added AlloX (ALLOX, AI, pre-launch) at WATCH 63 after it delayed its TGE to no earlier than Q1 2027. Rejected GAEA (39) and TimeGPT (20). All 14 existing watchlist scores held steady.",
+  "updated": "2026-12-21T07:35:56-05:00",
+  "intro": "Morning sweep for Monday, Dec 21, 2026 (ET). No new HIGH PRIORITY alerts or verdict changes across the 15-project watchlist. Two items scored and rejected today: Orbinum Network (47, newly in-scope after shipping a post-quantum shielded pool on testnet) and ALPHEA (37). Next 72h deadline: TermiX Kaito campaign closes Tue Dec 22.",
   "snapshots": "Prices: CoinGecko, refreshed hourly by the desk (each row shows its own Updated time). Research: official sites, whitepapers, and X accounts, Kraken Launch, Sonar by Echo, GitHub, and independent outlets.",
   "disclaimer": "The Oracle never connects wallets, signs, or trades. Scores measure disclosure and evidence, not price.",
   "takeaways": [
-   "New WATCH: AlloX (ALLOX, 63) - live AI portfolio platform, CertiK audit, published tokenomics; TGE no earlier than Q1 2027.",
-   "X Pay (48 PROVISIONAL) plans to publish its updated MiCA white paper with full tokenomics, allocation and vesting on Dec 27 or 28.",
-   "AntSeed (81 HIGH) set a new daily paid-usage record of $20,571 on Dec 19.",
-   "Next 72h deadline: TermiX Kaito campaign closes Tue Dec 22. Two rejections today: GAEA (39) and TimeGPT (20)."
+   "No verdict or score changes across all 15 watchlist projects (2 HIGH, 13 WATCH; 0 of 3 HIGH PRIORITY alerts used).",
+   "AntSeed (81 HIGH) crossed 50,000 active users and announced Mac Colony paid usage (initial 20 M5 Ultra Mac Studios); GenLayer (69) and AlloX (63) announced an onchain portfolio-verification partnership.",
+   "Axis Robotics (57) launched Axis Open Ecosystem for external GPU robot training; X Pay (48 PROVISIONAL) announced approval for the IBM Marketplace ahead of its Dec 27/28 tokenomics white paper.",
+   "Rejected today: Orbinum Network (ORB, Quantum, 47 - live STARK/ML-DSA-44 PQ testnet but pseudonymous team, no backers/audit/venues) and ALPHEA (ALP, AI, 37). Next 72h deadline: TermiX Kaito campaign closes Tue Dec 22."
   ]
  },
  "sweep": "sweeps/2026-12-20.md",
- "prices_updated": "2026-12-21T03:13:03-05:00"
+ "prices_updated": "2026-12-21T05:35:57-07:00"
 }
