@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-21T07:37:53-05:00",
- "updated": "2026-12-21T07:37:53-05:00",
+ "generated_at": "2026-12-22T07:38:49-05:00",
+ "updated": "2026-12-22T07:38:49-05:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-12-21T07:35:56-05:00",
-  "next_scan": "2026-12-22T07:30:00-05:00",
+  "last_scan": "2026-12-22T07:38:49-05:00",
+  "next_scan": "2026-12-23T07:30:00-05:00",
   "alerts_used_today": 0,
   "alert_cap": 3,
-  "x_reads_left_today": 992,
+  "x_reads_left_today": 987,
   "activity": [
    "Re-checked all 15 watchlist projects (0 score/verdict changes; 0 of 3 HIGH PRIORITY alerts used)",
-   "AntSeed (81 HIGH): crossed 50,000 active users (Dec 20) and announced Mac Colony paid usage starting soon (20 M5 Ultra Mac Studios)",
-   "GenLayer (69 WATCH) x AlloX (63 WATCH): ecosystem partnership for onchain verification of AI-built portfolios",
-   "Axis Robotics (57 WATCH): Axis Open Ecosystem external robot training platform live; X Pay (48 PROV): approved for IBM Marketplace",
-   "Rejected 2 new/re-evaluated items: Orbinum Network (ORB, Quantum, 47) and ALPHEA (ALP, AI, 37)"
+   "AntSeed (81 HIGH): published ANTS emission breakdown (5M/wk scheduled, 9% reaching circulation today; first halving Apr 6, 2028) & hosted Colony X Space",
+   "GenLayer (69 WATCH): Collective Memory migrating to GenLayer (live X Space Dec 22 10:30 AM ET); testing AI formal verification on 180 WebAssembly runtime bricks",
+   "Quantus (65 WATCH): QTC live on gmgn.ai via Sunrise/NEAR Intents; Teneo (51 PROV): >20% supply for community rewards, Epoch 1 snapshot done",
+   "Rejected 3 new items: Quadra (QUADRA, AI, 41), InterLink (ITL/ITLG, Quantum, 38), and Edgenet (Quantum, hard red flag auto-reject — pump.fun meme launchpad)"
   ],
   "note": "Airdrop Bot (Sun Dec 20, 8:12 AM CT = 9:12 AM ET check): today's sign-in is not counted. The wallet is connected, but the account is still locked behind the Quip Account Passphrase and a free wallet sign-in approval. Daily sign-ins are logged through Dec 10, and none from Dec 11 to Dec 20. 30 Quip Activity Points, activity rank #25,740 (was #25,688 on Dec 11). Weekly points, streak and cutoff aren't shown. Unlocking is still pending. Historical Quests 381 QP (ended Nov 2) remain separate, reward to be announced. No new campaigns. No verified token entitlement or rollover. Keep the daily login going once the account is unlocked."
  },
- "snapshot_note": "Sweep Dec 21 · 2 HIGH · 13 WATCH · 2 rejected (Orbinum 47, ALPHEA 37) · AntSeed 50K users + Mac Colony · GenLayer x AlloX",
+ "snapshot_note": "Sweep Dec 22 · 2 HIGH · 13 WATCH · 3 rejected (Quadra 41, InterLink 38, Edgenet auto-reject) · Quantus on gmgn.ai · GenLayer Wasm verification · TermiX Kaito closes today",
  "alerts_used_today": 0,
  "alert_cap": 3,
  "alerts": [
@@ -208,11 +208,11 @@
    "website": "https://antseed.com",
    "logo": "logos/antseed.png",
    "cg_id": "antseed",
-   "price": 0.305125,
-   "market_cap": 13017779,
-   "volume_24h": 163902,
-   "price_updated": "2026-12-22T03:17:15-05:00",
-   "last_update": "2026-12-22T03:17:15-05:00",
+   "price": 0.318395,
+   "market_cap": 13583666,
+   "volume_24h": 209418,
+   "price_updated": "2026-12-22T07:38:50-05:00",
+   "last_update": "2026-12-22T07:38:50-05:00",
    "chain": "Base (chain ID 8453)",
    "dex_route": "Uniswap V3 / Aerodrome Slipstream (Base)",
    "contract": "0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263",
@@ -283,6 +283,10 @@
     {
      "date": "2026-12-21",
      "score": 81
+    },
+    {
+     "date": "2026-12-22",
+     "score": 81
     }
    ]
   },
@@ -343,11 +347,11 @@
    "upgrade_if": "Official post-mortem on the Dec 11-13 block-production delay, a public audit of the core chain, and Korean-listing volume holding",
    "downgrade_if": "Another chain stall/exchange wallet pause, insider unlock/selling evidence, an exploit, a delisting, or price round-tripping below ~$0.03 on fading volume",
    "provisional": false,
-   "price": 0.02773162,
-   "market_cap": 49916909,
-   "volume_24h": 3808024,
-   "price_updated": "2026-12-22T03:17:15-05:00",
-   "last_update": "2026-12-22T03:17:15-05:00",
+   "price": 0.02746597,
+   "market_cap": 49438751,
+   "volume_24h": 3476106,
+   "price_updated": "2026-12-22T07:38:50-05:00",
+   "last_update": "2026-12-22T07:38:50-05:00",
    "cg_id": "ritual",
    "niche": "AI",
    "official_links": [
@@ -561,6 +565,10 @@
     {
      "date": "2026-12-21",
      "score": 76
+    },
+    {
+     "date": "2026-12-22",
+     "score": 76
     }
    ],
    "contract": "Native on RITUAL chain (ID 784); BSC & Base 0x256Ea35422b2F36B24aC1D66159Fe69e75918C37 (official tokenomics page; CoinGecko lists no platform contract)",
@@ -649,11 +657,11 @@
    "downgrade_if": "Heavy post-TGE dumping on thin volume, insider/airdrop unlock overhang, claim-portal phishing incidents, or a mainnet slip",
    "provisional": false,
    "cg_id": "genlayer",
-   "price": 0.02982565,
-   "market_cap": 20079821,
-   "volume_24h": 60601209,
-   "price_updated": "2026-12-22T03:17:15-05:00",
-   "last_update": "2026-12-22T03:17:15-05:00",
+   "price": 0.03069868,
+   "market_cap": 20667579,
+   "volume_24h": 54972471,
+   "price_updated": "2026-12-22T07:38:50-05:00",
+   "last_update": "2026-12-22T07:38:50-05:00",
    "niche": "AI",
    "official_links": [
     "https://www.genlayer.com",
@@ -861,6 +869,10 @@
     {
      "date": "2026-12-21",
      "score": 69
+    },
+    {
+     "date": "2026-12-22",
+     "score": 69
     }
    ],
    "logo": "logos/genlayer.png",
@@ -928,11 +940,11 @@
    "upgrade_if": "Upbit/KRW volume holds and deepens, validator-key migration ships, or a public audit of the v32 PQ code",
    "downgrade_if": "Volume fades back to ~$0.2M/day after the listing pop, upgrade bugs, or the classical-key path stays the default",
    "provisional": false,
-   "price": 0.09528,
-   "market_cap": 12022672,
-   "volume_24h": 778666,
-   "price_updated": "2026-12-22T03:17:15-05:00",
-   "last_update": "2026-12-22T03:17:15-05:00",
+   "price": 0.089224,
+   "market_cap": 11258545,
+   "volume_24h": 683053,
+   "price_updated": "2026-12-22T07:38:50-05:00",
+   "last_update": "2026-12-22T07:38:50-05:00",
    "cg_id": "verona",
    "niche": "Quantum",
    "official_links": [
@@ -1144,6 +1156,10 @@
     {
      "date": "2026-12-21",
      "score": 66
+    },
+    {
+     "date": "2026-12-22",
+     "score": 66
     }
    ],
    "milestones": [
@@ -1214,11 +1230,11 @@
    "upgrade_if": "Audit published or a tier-1 CEX listing; volume holding well above pre-Dec 2 levels",
    "downgrade_if": "Premine unlock pressure or mining centralisation",
    "provisional": false,
-   "price": 20.35,
-   "market_cap": 8418446,
-   "volume_24h": 467190,
-   "price_updated": "2026-12-22T03:17:15-05:00",
-   "last_update": "2026-12-22T03:17:15-05:00",
+   "price": 20.77,
+   "market_cap": 8597352,
+   "volume_24h": 499310,
+   "price_updated": "2026-12-22T07:38:50-05:00",
+   "last_update": "2026-12-22T07:38:50-05:00",
    "cg_id": "quantus",
    "niche": "Quantum",
    "official_links": [
@@ -1431,6 +1447,10 @@
     {
      "date": "2026-12-21",
      "score": 65
+    },
+    {
+     "date": "2026-12-22",
+     "score": 65
     }
    ],
    "contract": "Solana Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8 (Sunrise; matches official X post + CoinGecko); qtc.omft.near (NEAR Intents); native on Quantus L1",
@@ -1556,6 +1576,10 @@
     {
      "date": "2026-12-21",
      "score": 63
+    },
+    {
+     "date": "2026-12-22",
+     "score": 63
     }
    ]
   },
@@ -1584,11 +1608,11 @@
    "cg_id": "pieverse",
    "chain": "BNB Smart Chain & Ethereum",
    "contract": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-   "price": 3.84,
-   "market_cap": 1060826915,
-   "volume_24h": 18295531,
-   "price_updated": "2026-12-22T03:17:15-05:00",
-   "last_update": "2026-12-22T03:17:15-05:00",
+   "price": 3.83,
+   "market_cap": 1059132619,
+   "volume_24h": 21973691,
+   "price_updated": "2026-12-22T07:38:50-05:00",
+   "last_update": "2026-12-22T07:38:50-05:00",
    "next_milestone": "Deferred insider/foundation unlock tranches resume Sun Feb 14, 2027 (Pieverse Foundation, Dec 14); PawPilot First Flight paper-trading campaign live",
    "milestone_date": "2027-02-14T23:59:00-05:00",
    "dex_route": "PancakeSwap Infinity CLMM (BSC)",
@@ -1749,6 +1773,10 @@
     },
     {
      "date": "2026-12-21",
+     "score": 62
+    },
+    {
+     "date": "2026-12-22",
      "score": 62
     }
    ],
@@ -2063,6 +2091,10 @@
     {
      "date": "2026-12-21",
      "score": 62
+    },
+    {
+     "date": "2026-12-22",
+     "score": 62
     }
    ],
    "milestones": [
@@ -2125,11 +2157,11 @@
    "upgrade_if": "Named team and an audit",
    "downgrade_if": "Revenue claims fail independent checks",
    "provisional": false,
-   "price": 0.136178,
-   "market_cap": 17703134,
-   "volume_24h": 8676527,
-   "price_updated": "2026-12-22T03:17:15-05:00",
-   "last_update": "2026-12-22T03:17:15-05:00",
+   "price": 0.137209,
+   "market_cap": 17837109,
+   "volume_24h": 8722230,
+   "price_updated": "2026-12-22T07:38:50-05:00",
+   "last_update": "2026-12-22T07:38:50-05:00",
    "cg_id": "neosoul",
    "niche": "AI",
    "official_links": [
@@ -2341,6 +2373,10 @@
     {
      "date": "2026-12-21",
      "score": 58
+    },
+    {
+     "date": "2026-12-22",
+     "score": 58
     }
    ],
    "contract": "0xA991F61940095AEA0724ef54077223B048c5CF7b",
@@ -2410,11 +2446,11 @@
    "upgrade_if": "Independent confirmation of who sold and a named team",
    "downgrade_if": "Evidence the sellers were insiders",
    "provisional": false,
-   "price": 0.057434,
-   "market_cap": 9476648,
-   "volume_24h": 1094624,
-   "price_updated": "2026-12-22T03:17:15-05:00",
-   "last_update": "2026-12-22T03:17:15-05:00",
+   "price": 0.059728,
+   "market_cap": 9855077,
+   "volume_24h": 2619660,
+   "price_updated": "2026-12-22T07:38:50-05:00",
+   "last_update": "2026-12-22T07:38:50-05:00",
    "cg_id": "axis-robotics",
    "niche": "AI",
    "official_links": [
@@ -2626,6 +2662,10 @@
     {
      "date": "2026-12-21",
      "score": 57
+    },
+    {
+     "date": "2026-12-22",
+     "score": 57
     }
    ],
    "contract": "0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea",
@@ -2763,6 +2803,10 @@
     },
     {
      "date": "2026-12-21",
+     "score": 51
+    },
+    {
+     "date": "2026-12-22",
      "score": 51
     }
    ]
@@ -3029,6 +3073,10 @@
     {
      "date": "2026-12-21",
      "score": 49
+    },
+    {
+     "date": "2026-12-22",
+     "score": 49
     }
    ],
    "milestones": [
@@ -3129,6 +3177,10 @@
     },
     {
      "date": "2026-12-21",
+     "score": 48
+    },
+    {
+     "date": "2026-12-22",
      "score": 48
     }
    ]
@@ -3393,6 +3445,10 @@
     },
     {
      "date": "2026-12-21",
+     "score": 43
+    },
+    {
+     "date": "2026-12-22",
      "score": 43
     }
    ],
@@ -3675,6 +3731,10 @@
     {
      "date": "2026-12-21",
      "score": 29
+    },
+    {
+     "date": "2026-12-22",
+     "score": 29
     }
    ],
    "milestones": [
@@ -3866,25 +3926,63 @@
  ],
  "rejections": [
   {
-   "name": "Orbinum Network (ORB)",
-   "theme": "Quantum",
-   "niche": "Quantum",
-   "score": 47,
-   "reason": "Score 47: previously excluded Nov 2 as privacy-only; re-evaluated after Dec 18 testnet launch of post-quantum shielded pool (Plonky3 STARKs + ML-DSA-44 account keys, 26 public GitHub repos) and published 1B ORB tokenomics (12-month team/investor cliffs). Rejected for pseudonymous team, no verified VC backers, no public audit yet, no announced venues, and low 2.65% TGE float with 32% discretionary Foundation treasury.",
-   "at": "2026-12-21T07:35:56-05:00",
-   "link": "https://orbinum.network"
+   "name": "Quadra (QUADRA)",
+   "theme": "AI",
+   "score": 41,
+   "reason": "Score 41: live Base onchain launchpad/app with AI-agent llms.txt spec ($5M+ volume, 5.6% supply burned) and KCEX listing Dec 22, but solo pseudonymous founder (@madebyshu), no VCs, zero independent audit ('internally reviewed, not independently audited'), manual treasury buybacks, and no tier-1 CEX liquidity.",
+   "at": "2026-12-22T07:38:49-05:00",
+   "link": "https://quadracomputer.xyz/about"
   },
   {
-   "name": "ALPHEA (ALP)",
-   "theme": "AI",
-   "niche": "AI",
-   "score": 37,
-   "reason": "Score 37: AI-agent DePIN app (ALPHEA Connect); $5M strategic raise announced only via GlobeNewswire PR wire, no public GitHub codebase for the execution layer, CertiK audit covers only a Dapp smart contract (1 centralization finding), full ALP vesting/cliffs unpublished alongside separate APT point token, and heavy engagement-farming X feed.",
-   "at": "2026-12-21T07:35:56-05:00",
-   "link": "https://www.alphea.ai"
+   "name": "InterLink (ITL/ITLG)",
+   "theme": "Quantum",
+   "score": 38,
+   "reason": "Score 38: added to CertiK's Post-Quantum Migration Tracker (Dec 21), but no post-quantum signatures are live on mainnet (ECDSA/Ed25519 today; PQ Devnet planned Jan 2027), no completed PQ core audit, no verified tier-1/2 backers or public GitHub repos, and complex dual-token mobile mining model with up to 120-month vesting lockups.",
+   "at": "2026-12-22T07:38:49-05:00",
+   "link": "https://whitepaper.interlink.foundation/Core%20Blockchain/Quantum-Resistant%20Cryptography"
+  },
+  {
+   "name": "Edgenet (edgenet.fun)",
+   "theme": "Quantum",
+   "score": "unscored",
+   "reason": "Auto-REJECT (hard red flag: pump.fun/anon meme dressed as infra): launches pump.fun meme coins while claiming to inscribe artwork onto Solana Edgenet post-quantum test blocks (@edgenetdotfun created Dec 18, 2026).",
+   "at": "2026-12-22T07:38:49-05:00",
+   "link": "https://edgenet.fun/"
   }
  ],
  "prelaunch_updates": [
+  {
+   "project": "GenLayer",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-22T02:09:35-05:00",
+   "text": "Testing AI formal verification on 180 WebAssembly runtime/JIT bricks judged onchain by GenLayer validators (4 proved, 176 open); Collective Memory migrating to GenLayer (live X Space Dec 22 10:30 AM ET). 69 WATCH holds.",
+   "url": "https://x.com/GenLayer/status/2135271517676003468"
+  },
+  {
+   "project": "Teneo Protocol",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-21T14:08:00-05:00",
+   "text": "Recap confirms >20% of $TENEO supply set aside for community rewards, Epoch 1 snapshot complete, pre-TGE Epoch live, and first 500 Beacon devices allocated; full tokenomics/vesting still pending. 51 PROVISIONAL holds.",
+   "url": "https://x.com/teneo_protocol"
+  },
+  {
+   "project": "Quantus",
+   "theme": "Quantum",
+   "source_type": "official",
+   "at": "2026-12-21T11:55:00-05:00",
+   "text": "QTC live on gmgn.ai (Solana via Sunrise/NEAR Intents, then bridge to Quantus wallet for post-quantum privacy). Still awaiting tier-1 CEX or external audit. 65 WATCH holds.",
+   "url": "https://x.com/QuantusNetwork"
+  },
+  {
+   "project": "AntSeed",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-21T09:12:05-05:00",
+   "text": "Published ANTS emission breakdown: 5M ANTS/week scheduled with 9% reaching circulation today, first halving Apr 6, 2028; hosted Colony X Space. 81 HIGH holds.",
+   "url": "https://x.com/Antseed/status/2135015452380455034"
+  },
   {
    "project": "AntSeed",
    "theme": "AI",
@@ -3932,89 +4030,57 @@
    "at": "2026-12-19T04:04:58-05:00",
    "text": "Official X Article: updated MiCA white paper with updated tokenomics, allocation and vesting planned for Dec 27 or 28, 2026; final TGE schedule via official channels. 48 PROVISIONAL holds.",
    "url": "https://x.com/xpayllc/status/2134213389589328120"
-  },
-  {
-   "project": "AntSeed",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-19T08:01:04-05:00",
-   "text": "New daily record of $20,571 in paid AI usage on Dec 19, second straight all-time high and first day over $20K. 81 HIGH holds.",
-   "url": "https://x.com/Antseed/status/2134272807479709903"
-  },
-  {
-   "project": "X Pay",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-19T07:35:00-05:00",
-   "text": "Added at WATCH (PROVISIONAL) 48: Sonar by Echo sale closed Fri Dec 18 ($1.003M / 20 participants); $3M+ strategic round; live Base/BSC x402 USDC facilitator; TGE late Dec 2026.",
-   "url": "https://sales.x-pay.llc/"
-  },
-  {
-   "project": "Teneo Protocol",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-18T09:51:00-05:00",
-   "text": "Kraken Launch public sale closed oversubscribed: $3.1M+ pledged on $2.5M target. Also partnering with Quip Network for post-quantum accounts. 51 PROVISIONAL holds.",
-   "url": "https://x.com/teneo_protocol/status/2133938219079119118"
-  },
-  {
-   "project": "GenLayer",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-18T14:22:00-05:00",
-   "text": "Testnet Clarke (Mainnet release candidate) is live & Epoch 2 started; Conduit (@conduitxyz) joined as ecosystem partner; 149 proofs merged into EthLib. 69 WATCH holds.",
-   "url": "https://x.com/GenLayer/status/2134006388313522658"
   }
  ],
  "digest": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "top3": [
    {
     "name": "AntSeed (ANTS)",
-    "why": "HIGH PRIORITY 81 holds. Crossed 50,000 total active users (Dec 20) and announced paid usage on Mac Colony starting soon (initial 20 M5 Ultra Mac Studios).",
+    "why": "HIGH PRIORITY 81 holds. Published weekly ANTS emission breakdown (5M/wk scheduled, 9% reaching circulation today; first halving Apr 6, 2028) and hosted Colony X Space.",
     "url": "https://antseed.com",
     "website": "https://antseed.com",
     "logo": "logos/antseed.png"
    },
    {
     "name": "GenLayer (GEN)",
-    "why": "WATCH 69 holds. Partnered with AlloX (WATCH 63) so GenLayer validators check AI-built portfolio picks and post the reasoning onchain; still awaiting a public core audit.",
+    "why": "WATCH 69 holds. Collective Memory migrating to GenLayer (live X Space Dec 22 10:30 AM ET) and launched onchain AI formal verification test across 180 Wasm runtime bricks.",
     "url": "https://www.genlayer.com",
     "website": "https://www.genlayer.com",
     "logo": "logos/genlayer.png"
    },
    {
-    "name": "Axis Robotics (AXIS)",
-    "why": "WATCH 57 holds. Launched Axis Open Ecosystem external robot training platform for third-party GPU compute providers; next weekly AXIS settlement Sat Dec 26 5:00 AM ET.",
-    "url": "https://axisrobotics.ai",
-    "website": "https://axisrobotics.ai",
-    "logo": "logos/axis-robotics.png"
+    "name": "Quantus (QTC)",
+    "why": "WATCH 65 holds. QTC went live on gmgn.ai (Solana via Sunrise/NEAR Intents, bridging to Quantus wallet for post-quantum privacy); still awaiting a tier-1 CEX or external audit.",
+    "url": "https://www.quantus.com",
+    "website": "https://www.quantus.com",
+    "logo": "logos/quantus.png"
    }
   ],
   "ai": [
-   "AntSeed (81 HIGH): crossed 50,000 total active users (Dec 20) and opened the waitlist for Mac Colony paid AI serving (starting with 20 M5 Ultra Mac Studios).",
-   "GenLayer (69 WATCH) x AlloX (63 WATCH): announced an ecosystem partnership to verify AI-built portfolio picks onchain.",
-   "Axis Robotics (57 WATCH) launched its Axis Open Ecosystem external robot training platform; X Pay (48 PROVISIONAL) announced approval for the IBM Marketplace ahead of its Dec 27/28 MiCA tokenomics white paper.",
-   "Rejected: ALPHEA (ALP, 37) - paid-PR funding announcement, no public GitHub codebase for execution layer, Dapp-only CertiK audit, unpublished ALP vesting/cliffs. Reminder: TermiX Kaito campaign closes Tue Dec 22."
+   "AntSeed (81 HIGH): published ANTS emission breakdown (5M/wk scheduled, 9% circulating today; first halving Apr 6, 2028) and hosted Colony X Space.",
+   "GenLayer (69 WATCH): Collective Memory migrating to GenLayer (live X Space today 10:30 AM ET); testing onchain AI formal verification across 180 Wasm runtime bricks.",
+   "Teneo Protocol (51 PROVISIONAL): confirmed >20% of $TENEO set aside for community rewards, Epoch 1 snapshot done, pre-TGE Epoch live; Axis Robotics (57) testing dual-agent hardware sorting; TermiX (29 PROVISIONAL) Kaito campaign closes TODAY (Tue Dec 22).",
+   "Rejected: Quadra (QUADRA, 41) — Base onchain app/launchpad listed on KCEX Dec 22, but solo pseudonymous founder, no VCs, zero independent audit, manual treasury buybacks."
   ],
   "quantum": [
-   "Re-evaluated & Rejected: Orbinum Network (ORB, 47) - shipped a real post-quantum shielded pool on testnet (Plonky3 STARKs + ML-DSA-44 keys) with published 1B ORB tokenomics, but rejected for pseudonymous team, no verified backers, no audit yet, and no announced venues.",
-   "Watchlist steady: Verona 66 (Ero app 50% MoM revenue growth for 6 months), Quantus 65, Quip Network 62 (FIPS audit results still pending).",
-   "Radar: BNB Chain Hooke testnet PQ hard fork scheduled today (Mon Dec 21); Aptos AIP-137 opt-in PQ vote passed threshold; MoneyGram & Stellar completed a PQ-signed mainnet tx via Crossmint; Hyperliquid testnet added opt-in PQ secondary keys; Kaspa Testnet 14 adding WOTS+C."
+   "Quantus (65 WATCH): QTC live on gmgn.ai (Solana via Sunrise/NEAR Intents, bridging to Quantus wallet); Verona (66 WATCH) detailed Rasetti ML-DSA-65 signed session tokens; Quip Network (62 WATCH) FIPS audit results still pending.",
+   "Rejected: InterLink (ITL/ITLG, 38) — added to CertiK's Post-Quantum Migration Tracker (Dec 21), but no PQ signatures live on mainnet (Devnet planned Jan 2027), no PQ core audit, and dual-token mobile mining model; Edgenet (unscored, hard red flag auto-reject — pump.fun meme launchpad).",
+   "Radar: QMS Network opened public RPC testing on Testnet 2 (hybrid ML-DSA-44 + Ed25519; no token); Soqucoin released Core 2.7.0 (atomic swaps from block 131,000); Bitrue listed FHE (Mind Network) and NAORIS (Naoris remains rejected — @NaorisProtocol still suspended)."
   ]
  },
  "report": {
-  "updated": "2026-12-21T07:35:56-05:00",
-  "intro": "Morning sweep for Monday, Dec 21, 2026 (ET). No new HIGH PRIORITY alerts or verdict changes across the 15-project watchlist. Two items scored and rejected today: Orbinum Network (47, newly in-scope after shipping a post-quantum shielded pool on testnet) and ALPHEA (37). Next 72h deadline: TermiX Kaito campaign closes Tue Dec 22.",
+  "updated": "2026-12-22T07:38:49-05:00",
+  "intro": "Morning sweep for Tuesday, Dec 22, 2026 (ET). No new HIGH PRIORITY alerts or verdict changes across the 15-project watchlist. Three items evaluated and rejected today: Quadra (41, AI), InterLink (38, Quantum), and Edgenet (hard red flag auto-reject, Quantum). Next 72h deadline: TermiX Kaito campaign closes TODAY, Tue Dec 22.",
   "snapshots": "Prices: CoinGecko, refreshed hourly by the desk (each row shows its own Updated time). Research: official sites, whitepapers, and X accounts, Kraken Launch, Sonar by Echo, GitHub, and independent outlets.",
   "disclaimer": "The Oracle never connects wallets, signs, or trades. Scores measure disclosure and evidence, not price.",
   "takeaways": [
    "No verdict or score changes across all 15 watchlist projects (2 HIGH, 13 WATCH; 0 of 3 HIGH PRIORITY alerts used).",
-   "AntSeed (81 HIGH) crossed 50,000 active users and announced Mac Colony paid usage (initial 20 M5 Ultra Mac Studios); GenLayer (69) and AlloX (63) announced an onchain portfolio-verification partnership.",
-   "Axis Robotics (57) launched Axis Open Ecosystem for external GPU robot training; X Pay (48 PROVISIONAL) announced approval for the IBM Marketplace ahead of its Dec 27/28 tokenomics white paper.",
-   "Rejected today: Orbinum Network (ORB, Quantum, 47 - live STARK/ML-DSA-44 PQ testnet but pseudonymous team, no backers/audit/venues) and ALPHEA (ALP, AI, 37). Next 72h deadline: TermiX Kaito campaign closes Tue Dec 22."
+   "AntSeed (81 HIGH) detailed its weekly ANTS emission flow (9% of 5M/wk reaching circulation today); GenLayer (69) added Collective Memory migration and Wasm formal-verification benchmarks.",
+   "Quantus (65) listed on gmgn.ai via Sunrise/NEAR Intents; Teneo (51 PROVISIONAL) confirmed >20% community reward allocation and Epoch 1 snapshot completion.",
+   "Rejected today: Quadra (QUADRA, AI, 41), InterLink (ITL/ITLG, Quantum, 38), and Edgenet (Quantum, hard red flag auto-reject). Deadline today (Tue Dec 22): TermiX Kaito campaign closes."
   ]
  },
- "sweep": "sweeps/2026-12-20.md",
- "prices_updated": "2026-12-22T03:17:15-05:00"
+ "sweep": "sweeps/2026-12-22.md",
+ "prices_updated": "2026-12-22T07:38:50-05:00"
 }
