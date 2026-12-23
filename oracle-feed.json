@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-22T07:41:31-05:00",
- "updated": "2026-12-22T07:41:31-05:00",
+ "generated_at": "2026-12-23T07:45:00-05:00",
+ "updated": "2026-12-23T07:45:00-05:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-12-22T07:38:49-05:00",
-  "next_scan": "2026-12-23T07:30:00-05:00",
+  "last_scan": "2026-12-23T07:45:00-05:00",
+  "next_scan": "2026-12-24T07:30:00-05:00",
   "alerts_used_today": 0,
   "alert_cap": 3,
-  "x_reads_left_today": 987,
+  "x_reads_left_today": 993,
   "activity": [
-   "Re-checked all 15 watchlist projects (0 score/verdict changes; 0 of 3 HIGH PRIORITY alerts used)",
-   "AntSeed (81 HIGH): published ANTS emission breakdown (5M/wk scheduled, 9% reaching circulation today; first halving Apr 6, 2028) & hosted Colony X Space",
-   "GenLayer (69 WATCH): Collective Memory migrating to GenLayer (live X Space Dec 22 10:30 AM ET); testing AI formal verification on 180 WebAssembly runtime bricks",
-   "Quantus (65 WATCH): QTC live on gmgn.ai via Sunrise/NEAR Intents; Teneo (51 PROV): >20% supply for community rewards, Epoch 1 snapshot done",
-   "Rejected 3 new items: Quadra (QUADRA, AI, 41), InterLink (ITL/ITLG, Quantum, 38), and Edgenet (Quantum, hard red flag auto-reject — pump.fun meme launchpad)"
+   "Re-checked all 15 watchlist projects + added 1 new Quantum WATCH (Bitcoin Quantum, 61); 0 of 3 HIGH PRIORITY alerts used",
+   "GenLayer (69→71 WATCH) & NeoSoul (58→59 WATCH): Upbit listed both GEN and DNA (BTC & USDT markets) live today Dec 23 4:30 AM ET (18:30 KST)",
+   "NEW WATCH: Bitcoin Quantum (BTQ, 61, Quantum) — BTQ Technologies (NASDAQ: BTQ) Dilithium5 Bitcoin fork completed Quarkslab audit; targets Q1 2027 mainnet",
+   "Verona (66 WATCH): Rasetti ML-DSA-65 signed session tokens live on mainnet; AntSeed (81 HIGH): AIP-7 staking-weighted rewards live + TensorFold core contributor",
+   "Quantus (65 WATCH) published live Roadmap; X Pay (48 PROV) live in Grok Build for x402 payments ahead of Dec 27/28 MiCA tokenomics"
   ],
   "note": "Airdrop Bot (Mon Dec 21, 8:18 AM CT = 9:18 AM ET check): today's sign-in is not counted. The wallet shows connected, but the account is still locked behind the Quip Account Passphrase. Daily sign-ins are logged through Dec 10, and none from Dec 11 to Dec 21. 30 Quip Activity Points, activity rank #25,753 (was #25,740 on Dec 20). Weekly points, streak and cutoff aren't shown. Unlocking is still pending; MetaMask is still not detected by Quip. Historical Quests 381 QP (ended Nov 2) remain separate, reward to be announced. No new campaigns. No verified token entitlement or rollover. Keep the daily login going once the account is unlocked."
  },
- "snapshot_note": "Sweep Dec 22 · 2 HIGH · 13 WATCH · 3 rejected (Quadra 41, InterLink 38, Edgenet auto-reject) · Quantus on gmgn.ai · GenLayer Wasm verification · TermiX Kaito closes today",
+ "snapshot_note": "Sweep Dec 23 · 2 HIGH · 14 WATCH (NEW: Bitcoin Quantum 61) · GenLayer 69→71 & NeoSoul 58→59 on Upbit listing · Verona Rasetti live · AntSeed AIP-7",
  "alerts_used_today": 0,
  "alert_cap": 3,
  "alerts": [
@@ -208,11 +208,11 @@
    "website": "https://antseed.com",
    "logo": "logos/antseed.png",
    "cg_id": "antseed",
-   "price": 0.337044,
-   "market_cap": 14332864,
-   "volume_24h": 685442,
-   "price_updated": "2026-12-23T03:07:22-05:00",
-   "last_update": "2026-12-23T03:07:22-05:00",
+   "price": 0.333285,
+   "market_cap": 14172838,
+   "volume_24h": 396492,
+   "price_updated": "2026-12-23T07:39:13-05:00",
+   "last_update": "2026-12-23T07:39:13-05:00",
    "chain": "Base (chain ID 8453)",
    "dex_route": "Uniswap V3 / Aerodrome Slipstream (Base)",
    "contract": "0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263",
@@ -262,7 +262,7 @@
     "https://antseed.com/blog/ants-transparency-disclosure/",
     "https://www.coingecko.com/en/coins/antseed"
    ],
-   "notes": "Dec 20: crossed 50,000 total active users; Dec 21: paid usage on Mac Colony starting soon (phased rollout beginning with 20 M5 Ultra Mac Studios). Dec 18: Added at HIGH PRIORITY 81. Peer-to-peer AI inference marketplace on Base (USDC settlement, open-source GPL-3.0 repo Antseed/antseed with 212 stars and active commits). Co-founded by Amos Meiri (14 yrs in crypto, ex-Colu CEO); $2.4M round led by Spark Capital (with Collider, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice.ai) + $3.35M follow-on Foundation OTC ($5.75M total, both 12m lock-up + 24m linear vest). Public Sherlock audit finalized Dec 3 across 12 core contracts (all findings resolved/acknowledged). Spot live on Kraken Dec 8 + Bitvavo + Base DEXs; 1.04B hard cap, weekly epoch emissions, EU MiCA whitepaper. Impostor check PASS (Base contract 0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263 matches docs and CoinGecko; @Antseed linked from antseed.com). Key risk: modest 24h volume (~$367K total, ~$62K Kraken) and small ~$10.8M mcap. Dec 19: hit a new daily inference volume record of $19,242 on Dec 18; 4 free models (Qwen3.5 2B/9B, Qwen3.8 27B, GLM-5.3 Flash) running on Macs via Colony. 81 HIGH holds. Dec ",
+   "notes": "Dec 22–23: AIP-7 live on AntSeed (staking-weighted rewards fairness); @ashxhart (TensorFold) joined as core contributor with long-term sponsorship; X Space Dec 23 9:00 AM ET. Dec 20: crossed 50,000 total active users; Dec 21: paid usage on Mac Colony starting soon (phased rollout beginning with 20 M5 Ultra Mac Studios). Dec 18: Added at HIGH PRIORITY 81. Peer-to-peer AI inference marketplace on Base (USDC settlement, open-source GPL-3.0 repo Antseed/antseed with 212 stars and active commits). Co-founded by Amos Meiri (14 yrs in crypto, ex-Colu CEO); $2.4M round led by Spark Capital (with Collider, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice.ai) + $3.35M follow-on Foundation OTC ($5.75M total, both 12m lock-up + 24m linear vest). Public Sherlock audit finalized Dec 3 across 12 core contracts (all findings resolved/acknowledged). Spot live on Kraken Dec 8 + Bitvavo + Base DEXs; 1.04B hard cap, weekly epoch emissions, EU MiCA whitepaper. Impostor check PASS (Base contract 0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263 matches docs and CoinGecko; @Antseed linked from antseed.com). Key risk: modest 24h volume (~$367K total, ~$62K Kraken) and small ~$10.8M mcap. Dec 19: hit a new daily inference volume record of $19,242 on Dec 18; 4 free models (Qwen3.5 2B/9B, Qwen3.8 27B, GLM-5.3 Flash) running on Macs via Colony. 81 HIGH holds. Dec ",
    "upgrade_if": "Sustained multi-million daily volume across tier-1 CEXs and growing settled USDC inference volume on Base.",
    "downgrade_if": "Material security incident, undisclosed Foundation OTC dumps, or stalled provider/buyer usage.",
    "score_history": [
@@ -286,6 +286,10 @@
     },
     {
      "date": "2026-12-22",
+     "score": 81
+    },
+    {
+     "date": "2026-12-23",
      "score": 81
     }
    ]
@@ -347,11 +351,11 @@
    "upgrade_if": "Official post-mortem on the Dec 11-13 block-production delay, a public audit of the core chain, and Korean-listing volume holding",
    "downgrade_if": "Another chain stall/exchange wallet pause, insider unlock/selling evidence, an exploit, a delisting, or price round-tripping below ~$0.03 on fading volume",
    "provisional": false,
-   "price": 0.02753037,
-   "market_cap": 49554662,
-   "volume_24h": 3590402,
-   "price_updated": "2026-12-23T03:07:22-05:00",
-   "last_update": "2026-12-23T03:07:22-05:00",
+   "price": 0.02755671,
+   "market_cap": 49602107,
+   "volume_24h": 3656818,
+   "price_updated": "2026-12-23T07:39:13-05:00",
+   "last_update": "2026-12-23T07:39:13-05:00",
    "cg_id": "ritual",
    "niche": "AI",
    "official_links": [
@@ -569,6 +573,10 @@
     {
      "date": "2026-12-22",
      "score": 76
+    },
+    {
+     "date": "2026-12-23",
+     "score": 76
     }
    ],
    "contract": "Native on RITUAL chain (ID 784); BSC & Base 0x256Ea35422b2F36B24aC1D66159Fe69e75918C37 (official tokenomics page; CoinGecko lists no platform contract)",
@@ -596,7 +604,7 @@
    "ticker": "GEN",
    "theme": "AI",
    "stage": "live",
-   "score": 69,
+   "score": 71,
    "tier": "WATCH",
    "verdict": "WATCH",
    "breakdown": {
@@ -606,7 +614,7 @@
     "audit": 1,
     "consistency": 8,
     "tokenomics": 13,
-    "liquidity": 12,
+    "liquidity": 14,
     "red_flag_pool": 7
    },
    "website": "https://www.genlayer.com",
@@ -637,6 +645,7 @@
     }
    ],
    "sources": [
+    "https://www.upbit.com/service_center/notice?id=e9483b61-c23a-4a59-b923-5df97310aa58",
     "https://tgeindex.com/tge/genlayer/",
     "https://www.theblock.co/news/business/2024-08-20-vcs-back-ai-focused-blockchain-team-building-internet-connected-smart-contracts-312105",
     "https://portal.genlayer.foundation/assets/documents/genlayer-tokenomics-november-2026.pdf",
@@ -652,16 +661,16 @@
     "https://x.com/GenLayer/status/2133113223822119140",
     "https://x.com/GenLayer/status/2133467431846711802"
    ],
-   "notes": "Dec 21: ecosystem partnership with AlloX (GenLayer validators verify AI-built portfolio picks onchain). Still no public core audit. NEW this sweep. AI-native chain for 'intelligent contracts' (YeagerAI; CEO Albert Castellana). $7.5M seed led by North Island Ventures (The Block, Aug 2024). Tokenomics published: 4.2B genesis, ~24.4% float at TGE, investors/labs 12-mo cliff. MiCA paper names Kraken, Coinbase, Bybit EU, KuCoin EU, Gate. No independent audit yet; airdrop registration closed. Nov 2: official thread introduced Pre-Mainnet Staking: from 'THE DAY' (TGE, still undated) unclaimed airdrops count as staked, 1 Staking Point per GEN per day, leaderboard decides first validator seats. TokenPost (Nov 2): CEO expects mainnet in December. Impostor risk: a 'GEN' token is quoted on Base Uniswap v4 (Surf AI); GenLayer's token is not launched and is planned on Arbitrum, so it is not GenLayer's. Nov 4: no TGE date yet. Nov 4: reply pointing builders needing a fair judge to GenLayer x NEAR; no TGE date. Nov 6: official explainer — at mainnet the Foundation backs validators with its own GEN; Pre-Mainnet Staking (points/leaderboard) decides node seats. No TGE date. Nov 7: no new official pos",
+   "notes": "Dec 23: Upbit listed GEN (BTC & USDT markets, live 4:30 AM ET / 18:30 KST; Liquidity 12→14, score 69→71 WATCH). Still no public core audit. Dec 21: ecosystem partnership with AlloX (GenLayer validators verify AI-built portfolio picks onchain). Still no public core audit. NEW this sweep. AI-native chain for 'intelligent contracts' (YeagerAI; CEO Albert Castellana). $7.5M seed led by North Island Ventures (The Block, Aug 2024). Tokenomics published: 4.2B genesis, ~24.4% float at TGE, investors/labs 12-mo cliff. MiCA paper names Kraken, Coinbase, Bybit EU, KuCoin EU, Gate. No independent audit yet; airdrop registration closed. Nov 2: official thread introduced Pre-Mainnet Staking: from 'THE DAY' (TGE, still undated) unclaimed airdrops count as staked, 1 Staking Point per GEN per day, leaderboard decides first validator seats. TokenPost (Nov 2): CEO expects mainnet in December. Impostor risk: a 'GEN' token is quoted on Base Uniswap v4 (Surf AI); GenLayer's token is not launched and is planned on Arbitrum, so it is not GenLayer's. Nov 4: no TGE date yet. Nov 4: reply pointing builders needing a fair judge to GenLayer x NEAR; no TGE date. Nov 6: official explainer — at mainnet the Foundation backs validators with its own GEN; Pre-Mainnet Staking (points/leaderboard) decides node seats. No TGE date. Nov 7: no new official pos",
    "upgrade_if": "Public audit of the GenLayer chain/consensus code, mainnet launch on schedule, and sustained volume on Kraken/KuCoin (or a Binance/Coinbase/Upbit listing)",
    "downgrade_if": "Heavy post-TGE dumping on thin volume, insider/airdrop unlock overhang, claim-portal phishing incidents, or a mainnet slip",
    "provisional": false,
    "cg_id": "genlayer",
-   "price": 0.03081617,
-   "market_cap": 20759300,
-   "volume_24h": 40563045,
-   "price_updated": "2026-12-23T03:07:22-05:00",
-   "last_update": "2026-12-23T03:07:22-05:00",
+   "price": 0.02917907,
+   "market_cap": 19654148,
+   "volume_24h": 39360590,
+   "price_updated": "2026-12-23T07:39:13-05:00",
+   "last_update": "2026-12-23T07:39:13-05:00",
    "niche": "AI",
    "official_links": [
     "https://www.genlayer.com",
@@ -873,6 +882,11 @@
     {
      "date": "2026-12-22",
      "score": 69
+    },
+    {
+     "date": "2026-12-23",
+     "score": 71,
+     "note": "Upbit BTC & USDT spot listing live (+2 Liquidity)"
     }
    ],
    "logo": "logos/genlayer.png",
@@ -936,15 +950,15 @@
     "https://x.com/Official_Upbit/status/2130574447421936099",
     "https://x.com/verona_dev/status/2130627544072458257"
    ],
-   "notes": "Dec 20: highlighted flagship app Ero by @earnos_io growing revenue 50% MoM for six consecutive months since June. Existing token (ex-XION). Fermi v32 (Oct 28) added ML-DSA-65 and SLH-DSA-128s account signing; added to CoinGecko and CoinMarketCap Quantum-Resistant categories (CMC per @verona_dev Oct 30). Validators still classical. Nov 2: official account retweeted an interview mentioning a new Verona stablecoin (not yet verified from verona.dev). Nov 3: the stablecoin in yesterday's retweet is verUSD (Brale-issued, launched Sep 29, The Paypers), not a new launch. Bybit (Nov 3) supports the v33.0.1 upgrade on Nov 4 04:20 UTC (Tue Nov 3 ~11:20 PM ET); trading unaffected. Nov 3: official thread pairs Verona's ML-DSA (NIST PQ) signing with Abelian (@PQabelian) for private value transfer; messaging, no token change. Nov 4 afternoon: Pulsar MoneyApp cashback promo for Verona community (code VRONA, first 500); partner marketing, not a token change. Nov 6: no material change. Nov 6: marketing teaser that Nov/Dec will be busier for $VERONA; no dated milestone. Score 65 unchanged. Nov 10: official X teased a verUSD/VERONA pair; no details yet. Nov 11: launched a verona.dev/founder page; verU",
+   "notes": "Dec 22: Rasetti went live on Verona mainnet (ML-DSA-65 signed session tokens for Verona apps). Dec 20: highlighted flagship app Ero by @earnos_io growing revenue 50% MoM for six consecutive months since June. Existing token (ex-XION). Fermi v32 (Oct 28) added ML-DSA-65 and SLH-DSA-128s account signing; added to CoinGecko and CoinMarketCap Quantum-Resistant categories (CMC per @verona_dev Oct 30). Validators still classical. Nov 2: official account retweeted an interview mentioning a new Verona stablecoin (not yet verified from verona.dev). Nov 3: the stablecoin in yesterday's retweet is verUSD (Brale-issued, launched Sep 29, The Paypers), not a new launch. Bybit (Nov 3) supports the v33.0.1 upgrade on Nov 4 04:20 UTC (Tue Nov 3 ~11:20 PM ET); trading unaffected. Nov 3: official thread pairs Verona's ML-DSA (NIST PQ) signing with Abelian (@PQabelian) for private value transfer; messaging, no token change. Nov 4 afternoon: Pulsar MoneyApp cashback promo for Verona community (code VRONA, first 500); partner marketing, not a token change. Nov 6: no material change. Nov 6: marketing teaser that Nov/Dec will be busier for $VERONA; no dated milestone. Score 65 unchanged. Nov 10: official X teased a verUSD/VERONA pair; no details yet. Nov 11: launched a verona.dev/founder page; verU",
    "upgrade_if": "Upbit/KRW volume holds and deepens, validator-key migration ships, or a public audit of the v32 PQ code",
    "downgrade_if": "Volume fades back to ~$0.2M/day after the listing pop, upgrade bugs, or the classical-key path stays the default",
    "provisional": false,
-   "price": 0.085683,
-   "market_cap": 10811707,
-   "volume_24h": 469843,
-   "price_updated": "2026-12-23T03:07:22-05:00",
-   "last_update": "2026-12-23T03:07:22-05:00",
+   "price": 0.083828,
+   "market_cap": 10577402,
+   "volume_24h": 533525,
+   "price_updated": "2026-12-23T07:39:13-05:00",
+   "last_update": "2026-12-23T07:39:13-05:00",
    "cg_id": "verona",
    "niche": "Quantum",
    "official_links": [
@@ -1160,6 +1174,10 @@
     {
      "date": "2026-12-22",
      "score": 66
+    },
+    {
+     "date": "2026-12-23",
+     "score": 66
     }
    ],
    "milestones": [
@@ -1226,15 +1244,15 @@
     "https://x.com/solana/status/2128883075367174562",
     "https://x.com/QuantusNetwork/status/2129991608930283981"
    ],
-   "notes": "ML-DSA PoW L1 (mainnet Sep 9); trading via NEAR Intents since Oct 6, plus BigONE, Ourbit, SafeTrade. 27% genesis premine (insiders 1-yr lock + 36 mo linear). No audit found; FDV ~18x market cap. Nov 2: QTC swaps live inside the Quantus wallet via NEAR Intents (official post); no new venue or audit. Nov 3: teased an offline key product ('Your keys belong offline. Soon'); no date, venue or audit news. Nov 4: official post that Quantum Secure Encrypted Money is coming to @Chance_ (private-mode apps / Shadow Accounts teaser); no date, venue or audit news. Nov 5: reiterated ML-DSA-from-genesis vs ethereum migration clock. Nov 5: official post on Yuvi Lightman paper (PQ accounts on EVM without address change); Mumbai NEAR fireside. Nov 6: Bitrue lists QTC spot (deposits open, trading once liquidity met) — not a tier-1 venue, no score change. Nov 7: no new official posts since Bitrue listing note; score 64 unchanged. Nov 10: official X says QTC is now tradable on Bitrue (Nov 9). Bitrue is not a tier-1 venue, so the liquidity score is unchanged. Nov 11: official teaser video only ('headed somewhere sunny'); no new venue. Score unchanged. Nov 12: official posts on GPU mining (PoW, 21M cap, no dev tax) and a weekly quantum recap; no new venue. Nov 13: QTC now on Solana (official post Nov 12): Raydium CLMM pool, bridged via NEAR Intents (canonical bridge per @near_intents, RT'd by Quantus). Raydium is now QTC's largest venue on CoinGecko (~$0.44M/24h). Not a tier-1 CEX; score unchanged. 33,400+ accounts (official). Nov 14: education posts only (ML-DSA since genesis vs Bitcoin BIP 360/361 drafts; Devcon talk RT). No audit or tier-1 CEX; score unchanged. Nov 15: no new official posts; QTC ~$38.6 in the market-wide sell-off. Nov 16: no new official posts; QTC rebounded to ~$40.9. Nov 17: official two-month mainnet thread (400K+ blocks, 12K+ monthly active wallets, 200+ nodes) plus a privacy article; usage metrics only, no score change. QTC ~$38.8. Nov 18: only a 'last week in quantum' recap (Glassnode: 7.12M BTC / 35.4% of supply with exposed public keys); no listing or tokenomics news. QTC ~$42.2. Nov 19: official how-to on swapping in/out of QTC in the Quantus wallet; X Space on the 'Quantum Alliance' Thu Nov 19 10:00 AM ET (speakers incl. Quip co-founders). CoinGecko now also shows a Meteora (Solana DEX) pool. QTC ~$39.6, about -27% over 7 days; no listing or tokenomics news. Nov 20: Quantum Alliance X Space held Nov 19; wallet post 'swap into QTC from many chains'. CoinGecko adds an Ourbit market (not tier-1). QTC ~$36.3; no listing or tokenomics news. Nov 21: official: Quantus Cold Wallet live (Nov 20 9:03 AM ET; spare phone as offline signer, QR-code transfer). QTC ~$26.8, about -25% in 24h and -43% over 7 days with no project catalyst found (BTC/ETH about -4% the same day); venues unchanged, no listing, unlock or tokenomics news. Price only; score unchanged. Nov 22: only a retweet of Cointelegraph's IOSCO quantum-risk story; QTC ~$28 (+4.5% 24h, still -28% over 7 days); venues unchanged. Nov 23: no new official posts; QTC ~$28.1 (flat 24h, -31% 7d); venues unchanged. Nov 24: only a cold-wallet repost (Nov 23); QTC ~$32.6 (+16% 24h, -16% 7d) and on CoinGecko trending with no project catalyst found. Nov 25: education posts only (lattice signatures from genesis; hardware-wallet supply-chain risk, Nov 24). QTC ~$28.6 (-13% 24h, -33% 7d), no longer trending; no catalyst found. Nov 26: Cold Wallet anti-blind-signing post only. QTC ~$30.1 (+5% 24h, -24% 7d). No catalyst. Nov 27: official 'last call': Tue Dec 1 is the last day for Quantus testnet miners to claim the QTC airdrop; final distribution shortly after. Claim only inside the official Quantus mobile wallet (quantus.com/wallet); no web portal, no emails or DMs with claim links, nobody asks for a recovery phrase. Also reposted custody quantum-security and Bangkok PQC event items. QTC ~$29.4 (-2% 24h, -20% 7d). No listing/tokenomics change; score unchanged. Nov 28: only reposts (custody quantum-security story, The Block interview mention). Testnet-miner QTC claim still closes Tue Dec 1 (official mobile wallet only). QTC ~$28.7 (-2% 24h). Score unchanged. Nov 29: no new official posts. Testnet-miner QTC claim closes Tue Dec 1 (inside 72h; official mobile wallet only). QTC ~$27.2 (~-6% 24h). Score unchanged. Nov 30: official account only retweeted a community university talk (Bengaluru). Testnet-miner QTC claim closes Tue Dec 1 (official mobile wallet only). QTC ~$27 (~flat 24h). Score unchanged. Dec 1: no official extension or new claim notice found; testnet-miner QTC claim closes TODAY Tue Dec 1 (official mobile wallet only). Nov 30 official posts: custodian PQ-readiness grading (0 of 14 custodians support PQC) and a how-to-buy guide via NEAR Intents (swap from 180+ assets; buying QTC is not a claim). QTC ~$23.7 (~-12% vs Nov 30). 'Qubitcoin ($QTC)' posts are a different PoW chain, not Quantus. Score unchanged. Dec 2: the testnet-miner QTC claim window closed Tue Dec 1 (no extension announced). No official posts since. QTC ~$24.7 (~+4% vs Dec 1). Score unchanged. Dec 3: QTC ~$63 (~+154% 24h, from ~$25; 24h vol ~$18M vs ~$0.5M) and #2 on CoinGecko trending, after the Dec 2 NSA/CISA advisory to accelerate post-quantum migration and a joint big-tech statement backing it (QRL +61% the same day while BTC fell ~13%). No project catalyst: official account only hosted an X Space (2:34 AM ET); venues unchanged apart from a small Ourbit QUANTUS/USDT pair on CoinGecko (Raydium, Rhea, NEAR Intents, BigONE, SafeTrade). No tier-1 listing, audit or tokenomics change, so score unchanged (64). Sector-driven spike: high reversal risk. Social posts tout 'only 1.8% of supply out' (unverified). Dec 4: QTC ~$41.9 (~-33% 24h) after the Dec 3 spike; still CoinGecko trending. Official: Dec 3 'PQC: We prepared for this' X Space with NEAR / NEAR Intents / Project Eleven; retweets of NEAR Intents promoting QTC trading. No listing, audit or tokenomics news; score unchanged (64). Dec 5: QTC went native on Solana via Sunrise (official @QuantusNetwork + @solana posts, Thu Dec 4 ~11:03 AM ET); routing via Jupiter, Phantom, Raydium, 0x; Solana mint Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8 matches CoinGecko. Raydium CLMM pool is now the top-volume venue (~$2.2M/24h). Liquidity 6->7, score 64->65 (still WATCH; no tier-1 CEX, no audit). QTC ~$54.9 (~+31% 24h) against the market crash. Founder (Yuvi Lightman) X Space with Sunrise. Dec 6: official posts only repeat the Solana mint (Bn9oW3...68T8, matches CoinGecko). QTC ~$48.2 (~-13% 24h, +78% 7d). No audit or CEX news. Score 65 holds. Dec 7: QTC ~$35.6 (~-26% 24h, +28% 7d) with no project news (official account: support replies only). Several pump.fun Solana tokens named 'Quantus ($QTC)' (mints ending in 'pump') are being promoted by signal bots: NOT Quantus; only mint Bn9oW3...68T8 is official. A third-party 'Quantum Gate' SOL->QTC swap is not an official Quantus product. Score 65 holds. Dec 8: QTC ~$33.5 (~-6% 24h). Official (Mon Dec 7 12:29 PM ET): $4M+ quantus:native volume on Solana over three days (listed by Sunrise, via NEAR Intents). Only mint Bn9oW3...68T8 is official; pump.fun 'Quantus QTC' copies still a risk. Score 65 holds. Dec 9: QTC ~$32.6 (~-2% 24h). Official (Tue Dec 8 11:29 AM ET): 54,504 encrypted transfers since genesis; retweets of CEO interviews (Bitcoin quantum risk). No venue/audit news. Score 65 holds. Dec 10: QTC ~$31.1 (~-5% vs Dec 9). Official posts: Bitcoin quantum-vulnerability data (Wed 7:47 AM ET) and an explainer on Anthropic lattice-cryptography research (Thu 5:16 AM ET). No venue/audit news. 65 holds. Dec 11: QTC ~$32.2 (~+3%). Official (Thu Dec 10 10:20 AM ET): three months of mainnet (560K+ blocks, $20M peak 24h volume, 55K+ private txs). Usage stats only. 65 holds. Dec 12: QTC ~$33.2 (~flat). Official: encrypted accounts in the Quantus wallet (feature promo). 65 holds. Dec 13: QTC ~$30.5 (~-8% vs Dec 12). No new official posts. 65 holds. Dec 14: QTC ~$28.1 (~-8% vs Dec 13). No new official posts. 65 holds. Dec 15: official reposts: wallet adds opt-in encrypted (private) post-quantum transfers (via @AG_Alerts, retweeted); Anthropic lattice-crypto research explainer. 65 holds. Dec 16: official: QTC added to the SwapKit widget (NEAR Intents, Tue 9:18 AM ET); CEO on The Rollup 'Post Quantum AI Megastream'; HippoSwap listing via third-party retweet. QTC ~$23.9. No tier-1 CEX or audit yet. 65 holds. Dec 17: CEO/Rollup PQ-AI stream reposts; no new venue or audit. QTC ~$23.3. 65 holds. Dec 19: quiet. 65 WATCH holds. Dec 20: quiet (Dec 18 post: post-quantum privacy in the Quantus wallet). 65 WATCH holds.",
+   "notes": "Dec 22–23: Published live Roadmap; highlighted formally verified ZK circuits alongside Anthropic's ML-DSA security proof. Still awaiting tier-1 CEX or external audit. ML-DSA PoW L1 (mainnet Sep 9); trading via NEAR Intents since Oct 6, plus BigONE, Ourbit, SafeTrade. 27% genesis premine (insiders 1-yr lock + 36 mo linear). No audit found; FDV ~18x market cap. Nov 2: QTC swaps live inside the Quantus wallet via NEAR Intents (official post); no new venue or audit. Nov 3: teased an offline key product ('Your keys belong offline. Soon'); no date, venue or audit news. Nov 4: official post that Quantum Secure Encrypted Money is coming to @Chance_ (private-mode apps / Shadow Accounts teaser); no date, venue or audit news. Nov 5: reiterated ML-DSA-from-genesis vs ethereum migration clock. Nov 5: official post on Yuvi Lightman paper (PQ accounts on EVM without address change); Mumbai NEAR fireside. Nov 6: Bitrue lists QTC spot (deposits open, trading once liquidity met) — not a tier-1 venue, no score change. Nov 7: no new official posts since Bitrue listing note; score 64 unchanged. Nov 10: official X says QTC is now tradable on Bitrue (Nov 9). Bitrue is not a tier-1 venue, so the liquidity score is unchanged. Nov 11: official teaser video only ('headed somewhere sunny'); no new venue. Score unchanged. Nov 12: official posts on GPU mining (PoW, 21M cap, no dev tax) and a weekly quantum recap; no new venue. Nov 13: QTC now on Solana (official post Nov 12): Raydium CLMM pool, bridged via NEAR Intents (canonical bridge per @near_intents, RT'd by Quantus). Raydium is now QTC's largest venue on CoinGecko (~$0.44M/24h). Not a tier-1 CEX; score unchanged. 33,400+ accounts (official). Nov 14: education posts only (ML-DSA since genesis vs Bitcoin BIP 360/361 drafts; Devcon talk RT). No audit or tier-1 CEX; score unchanged. Nov 15: no new official posts; QTC ~$38.6 in the market-wide sell-off. Nov 16: no new official posts; QTC rebounded to ~$40.9. Nov 17: official two-month mainnet thread (400K+ blocks, 12K+ monthly active wallets, 200+ nodes) plus a privacy article; usage metrics only, no score change. QTC ~$38.8. Nov 18: only a 'last week in quantum' recap (Glassnode: 7.12M BTC / 35.4% of supply with exposed public keys); no listing or tokenomics news. QTC ~$42.2. Nov 19: official how-to on swapping in/out of QTC in the Quantus wallet; X Space on the 'Quantum Alliance' Thu Nov 19 10:00 AM ET (speakers incl. Quip co-founders). CoinGecko now also shows a Meteora (Solana DEX) pool. QTC ~$39.6, about -27% over 7 days; no listing or tokenomics news. Nov 20: Quantum Alliance X Space held Nov 19; wallet post 'swap into QTC from many chains'. CoinGecko adds an Ourbit market (not tier-1). QTC ~$36.3; no listing or tokenomics news. Nov 21: official: Quantus Cold Wallet live (Nov 20 9:03 AM ET; spare phone as offline signer, QR-code transfer). QTC ~$26.8, about -25% in 24h and -43% over 7 days with no project catalyst found (BTC/ETH about -4% the same day); venues unchanged, no listing, unlock or tokenomics news. Price only; score unchanged. Nov 22: only a retweet of Cointelegraph's IOSCO quantum-risk story; QTC ~$28 (+4.5% 24h, still -28% over 7 days); venues unchanged. Nov 23: no new official posts; QTC ~$28.1 (flat 24h, -31% 7d); venues unchanged. Nov 24: only a cold-wallet repost (Nov 23); QTC ~$32.6 (+16% 24h, -16% 7d) and on CoinGecko trending with no project catalyst found. Nov 25: education posts only (lattice signatures from genesis; hardware-wallet supply-chain risk, Nov 24). QTC ~$28.6 (-13% 24h, -33% 7d), no longer trending; no catalyst found. Nov 26: Cold Wallet anti-blind-signing post only. QTC ~$30.1 (+5% 24h, -24% 7d). No catalyst. Nov 27: official 'last call': Tue Dec 1 is the last day for Quantus testnet miners to claim the QTC airdrop; final distribution shortly after. Claim only inside the official Quantus mobile wallet (quantus.com/wallet); no web portal, no emails or DMs with claim links, nobody asks for a recovery phrase. Also reposted custody quantum-security and Bangkok PQC event items. QTC ~$29.4 (-2% 24h, -20% 7d). No listing/tokenomics change; score unchanged. Nov 28: only reposts (custody quantum-security story, The Block interview mention). Testnet-miner QTC claim still closes Tue Dec 1 (official mobile wallet only). QTC ~$28.7 (-2% 24h). Score unchanged. Nov 29: no new official posts. Testnet-miner QTC claim closes Tue Dec 1 (inside 72h; official mobile wallet only). QTC ~$27.2 (~-6% 24h). Score unchanged. Nov 30: official account only retweeted a community university talk (Bengaluru). Testnet-miner QTC claim closes Tue Dec 1 (official mobile wallet only). QTC ~$27 (~flat 24h). Score unchanged. Dec 1: no official extension or new claim notice found; testnet-miner QTC claim closes TODAY Tue Dec 1 (official mobile wallet only). Nov 30 official posts: custodian PQ-readiness grading (0 of 14 custodians support PQC) and a how-to-buy guide via NEAR Intents (swap from 180+ assets; buying QTC is not a claim). QTC ~$23.7 (~-12% vs Nov 30). 'Qubitcoin ($QTC)' posts are a different PoW chain, not Quantus. Score unchanged. Dec 2: the testnet-miner QTC claim window closed Tue Dec 1 (no extension announced). No official posts since. QTC ~$24.7 (~+4% vs Dec 1). Score unchanged. Dec 3: QTC ~$63 (~+154% 24h, from ~$25; 24h vol ~$18M vs ~$0.5M) and #2 on CoinGecko trending, after the Dec 2 NSA/CISA advisory to accelerate post-quantum migration and a joint big-tech statement backing it (QRL +61% the same day while BTC fell ~13%). No project catalyst: official account only hosted an X Space (2:34 AM ET); venues unchanged apart from a small Ourbit QUANTUS/USDT pair on CoinGecko (Raydium, Rhea, NEAR Intents, BigONE, SafeTrade). No tier-1 listing, audit or tokenomics change, so score unchanged (64). Sector-driven spike: high reversal risk. Social posts tout 'only 1.8% of supply out' (unverified). Dec 4: QTC ~$41.9 (~-33% 24h) after the Dec 3 spike; still CoinGecko trending. Official: Dec 3 'PQC: We prepared for this' X Space with NEAR / NEAR Intents / Project Eleven; retweets of NEAR Intents promoting QTC trading. No listing, audit or tokenomics news; score unchanged (64). Dec 5: QTC went native on Solana via Sunrise (official @QuantusNetwork + @solana posts, Thu Dec 4 ~11:03 AM ET); routing via Jupiter, Phantom, Raydium, 0x; Solana mint Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8 matches CoinGecko. Raydium CLMM pool is now the top-volume venue (~$2.2M/24h). Liquidity 6->7, score 64->65 (still WATCH; no tier-1 CEX, no audit). QTC ~$54.9 (~+31% 24h) against the market crash. Founder (Yuvi Lightman) X Space with Sunrise. Dec 6: official posts only repeat the Solana mint (Bn9oW3...68T8, matches CoinGecko). QTC ~$48.2 (~-13% 24h, +78% 7d). No audit or CEX news. Score 65 holds. Dec 7: QTC ~$35.6 (~-26% 24h, +28% 7d) with no project news (official account: support replies only). Several pump.fun Solana tokens named 'Quantus ($QTC)' (mints ending in 'pump') are being promoted by signal bots: NOT Quantus; only mint Bn9oW3...68T8 is official. A third-party 'Quantum Gate' SOL->QTC swap is not an official Quantus product. Score 65 holds. Dec 8: QTC ~$33.5 (~-6% 24h). Official (Mon Dec 7 12:29 PM ET): $4M+ quantus:native volume on Solana over three days (listed by Sunrise, via NEAR Intents). Only mint Bn9oW3...68T8 is official; pump.fun 'Quantus QTC' copies still a risk. Score 65 holds. Dec 9: QTC ~$32.6 (~-2% 24h). Official (Tue Dec 8 11:29 AM ET): 54,504 encrypted transfers since genesis; retweets of CEO interviews (Bitcoin quantum risk). No venue/audit news. Score 65 holds. Dec 10: QTC ~$31.1 (~-5% vs Dec 9). Official posts: Bitcoin quantum-vulnerability data (Wed 7:47 AM ET) and an explainer on Anthropic lattice-cryptography research (Thu 5:16 AM ET). No venue/audit news. 65 holds. Dec 11: QTC ~$32.2 (~+3%). Official (Thu Dec 10 10:20 AM ET): three months of mainnet (560K+ blocks, $20M peak 24h volume, 55K+ private txs). Usage stats only. 65 holds. Dec 12: QTC ~$33.2 (~flat). Official: encrypted accounts in the Quantus wallet (feature promo). 65 holds. Dec 13: QTC ~$30.5 (~-8% vs Dec 12). No new official posts. 65 holds. Dec 14: QTC ~$28.1 (~-8% vs Dec 13). No new official posts. 65 holds. Dec 15: official reposts: wallet adds opt-in encrypted (private) post-quantum transfers (via @AG_Alerts, retweeted); Anthropic lattice-crypto research explainer. 65 holds. Dec 16: official: QTC added to the SwapKit widget (NEAR Intents, Tue 9:18 AM ET); CEO on The Rollup 'Post Quantum AI Megastream'; HippoSwap listing via third-party retweet. QTC ~$23.9. No tier-1 CEX or audit yet. 65 holds. Dec 17: CEO/Rollup PQ-AI stream reposts; no new venue or audit. QTC ~$23.3. 65 holds. Dec 19: quiet. 65 WATCH holds. Dec 20: quiet (Dec 18 post: post-quantum privacy in the Quantus wallet). 65 WATCH holds.",
    "upgrade_if": "Audit published or a tier-1 CEX listing; volume holding well above pre-Dec 2 levels",
    "downgrade_if": "Premine unlock pressure or mining centralisation",
    "provisional": false,
-   "price": 20.47,
-   "market_cap": 8509304,
-   "volume_24h": 590338,
-   "price_updated": "2026-12-23T03:07:22-05:00",
-   "last_update": "2026-12-23T03:07:22-05:00",
+   "price": 20.37,
+   "market_cap": 8468707,
+   "volume_24h": 559179,
+   "price_updated": "2026-12-23T07:39:13-05:00",
+   "last_update": "2026-12-23T07:39:13-05:00",
    "cg_id": "quantus",
    "niche": "Quantum",
    "official_links": [
@@ -1451,6 +1469,10 @@
     {
      "date": "2026-12-22",
      "score": 65
+    },
+    {
+     "date": "2026-12-23",
+     "score": 65
     }
    ],
    "contract": "Solana Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8 (Sunrise; matches official X post + CoinGecko); qtc.omft.near (NEAR Intents); native on Quantus L1",
@@ -1551,7 +1573,7 @@
     "https://www.rootdata.com/projects/detail/allox?k=NDk3",
     "https://www.coingecko.com/en/coins/allox"
    ],
-   "notes": "Dec 21: partnered with GenLayer for onchain verification of AI-built portfolios. TGE remains no earlier than Q1 2027. Dec 20 NEW WATCH 63. AI-powered capital-allocation platform that turns market narratives into diversified, risk-managed on-chain portfolios (live since Feb 2026 on BNB Chain, Base, Ethereum; non-custodial). Named team on RootData: Mihai Nicusor (CEO/founder), Razvan Ion (CTO), Teki Kolaneci (COO). YZi Labs EASY Residency Season 5 (Nov 28); RootData lists Big Brain Holdings; $5M strategic investment is self-reported via press release. CertiK audit (Apr 7, 2026; 13 findings, 0 critical, 11 resolved, 2 acknowledged) plus CertiK penetration test; Skynet A. Tokenomics published: 1B fixed supply, 15.0% unlocked at TGE; team 12% with 0% at TGE, 12-month cliff, 36-month vest; investors 12% with 2% at TGE, 12-month cliff, 24-month vest. Sonar community sale closed Oct 19, 2026 ($0.065 / $65M FDV base plan). Sun Dec 20 5:50 AM ET: official post says the ALLOX TGE will take place no earlier than Q1 2027, citing market conditions. No trading venue announced yet. Impostor check: PASS - allox.ai links x.com/alloxdotai; CoinGecko preview listing 'allox' homepage allox.ai and X all",
+   "notes": "Dec 22: Partnered with Renaiss to bring onchain PSA-graded collectibles to AlloX. Dec 21: partnered with GenLayer for onchain verification of AI-built portfolios. TGE remains no earlier than Q1 2027. Dec 20 NEW WATCH 63. AI-powered capital-allocation platform that turns market narratives into diversified, risk-managed on-chain portfolios (live since Feb 2026 on BNB Chain, Base, Ethereum; non-custodial). Named team on RootData: Mihai Nicusor (CEO/founder), Razvan Ion (CTO), Teki Kolaneci (COO). YZi Labs EASY Residency Season 5 (Nov 28); RootData lists Big Brain Holdings; $5M strategic investment is self-reported via press release. CertiK audit (Apr 7, 2026; 13 findings, 0 critical, 11 resolved, 2 acknowledged) plus CertiK penetration test; Skynet A. Tokenomics published: 1B fixed supply, 15.0% unlocked at TGE; team 12% with 0% at TGE, 12-month cliff, 36-month vest; investors 12% with 2% at TGE, 12-month cliff, 24-month vest. Sonar community sale closed Oct 19, 2026 ($0.065 / $65M FDV base plan). Sun Dec 20 5:50 AM ET: official post says the ALLOX TGE will take place no earlier than Q1 2027, citing market conditions. No trading venue announced yet. Impostor check: PASS - allox.ai links x.com/alloxdotai; CoinGecko preview listing 'allox' homepage allox.ai and X all",
    "upgrade_if": "Confirmed TGE date with tier-1 CEX or deep DEX liquidity, and independent confirmation of backers beyond the residency and press release",
    "downgrade_if": "Further TGE delays, tokenomics changes that raise insider unlocks, or security incident",
    "milestones": [
@@ -1579,6 +1601,10 @@
     },
     {
      "date": "2026-12-22",
+     "score": 63
+    },
+    {
+     "date": "2026-12-23",
      "score": 63
     }
    ]
@@ -1608,11 +1634,11 @@
    "cg_id": "pieverse",
    "chain": "BNB Smart Chain & Ethereum",
    "contract": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-   "price": 4.02,
-   "market_cap": 1111243361,
-   "volume_24h": 24124761,
-   "price_updated": "2026-12-23T03:07:22-05:00",
-   "last_update": "2026-12-23T03:07:22-05:00",
+   "price": 3.96,
+   "market_cap": 1093296531,
+   "volume_24h": 26327204,
+   "price_updated": "2026-12-23T07:39:13-05:00",
+   "last_update": "2026-12-23T07:39:13-05:00",
    "next_milestone": "Deferred insider/foundation unlock tranches resume Sun Feb 14, 2027 (Pieverse Foundation, Dec 14); PawPilot First Flight paper-trading campaign live",
    "milestone_date": "2027-02-14T23:59:00-05:00",
    "dex_route": "PancakeSwap Infinity CLMM (BSC)",
@@ -1778,6 +1804,10 @@
     {
      "date": "2026-12-22",
      "score": 62
+    },
+    {
+     "date": "2026-12-23",
+     "score": 62
     }
    ],
    "milestones": [
@@ -1851,7 +1881,7 @@
     "https://www.aeon.fun/audits/quip-chain-audit-v1.1-public.pdf",
     "https://x.com/quipnetwork/status/2130395340209631713"
    ],
-   "notes": "Airdrop Bot: Quip Quests ended with 381 historical earned campaign points, rank 5000+; separate from new Quip Points; no verified rollover or token/reward entitlement; all free quests claimed (Follow X + 3 founder follows, Discord, Telegram, YouTube subscribe, daily check-ins). Quests ended Mon Nov 2, 8:00 AM ET. Project: chain audit -> mainnet -> TGE, no dates; Oak Security contract audit (Sep 24) 48 findings, 0 critical. Nov 3: no new phase, audit or TGE news; team at SiGMA Rome this week. Nov 4: no new official posts; audit, mainnet and TGE still undated. Nov 4: Quip Node Manager UI refresh (download link on official X); audit, mainnet and TGE still undated. Nov 5: QVM featured in investing.com; CTO Richard Carback on Bloccelerate panel Nov 6. Audit/mainnet/TGE still undated. Nov 6 evening: SIGMA Rome booth wrap; launched 'Have you been qwned?' PQ address-exposure checker (official). Audit/mainnet/TGE still undated. Nov 9: no new official posts. Airdrop Bot (Nov 8, 9:32 PM ET): X @mobbeezy6500 now shows linked on quest.quip.network (Completed: Connect Twitter); following @quipnetwork confirmed. Historical 381 Quip Quests points remain separate; no verified rollover or token/reward entitlement. Nov 10: official X says 28,000+ Quip Accounts created and GetBlock joined as a testnet validator; still no TGE date.  Nov 11: founders' Korea Blockchain Week talk on the quantum timeline; still no TGE date. Nov 12: unified Quip app live (Nov 11, official): accounts, order-book swaps and points in one place at app.quip.network. Still no mainnet/TGE date. Referral-link 'airdrop' posts circulating: use official links only. Airdrop Bot (Nov 12, 9:15 AM ET): daily login at account.quip.network credits +1 Quip Activity Point automatically (no button); credited Nov 11 and Nov 12 (2 activity points; account header shows 1 QP). Historical Quests 381 QP (ended Nov 2) remain separate, rank 5000+ (of ~66.4K); weekly/streak not shown. points.quip.network now redirects to app.quip.network, where Points shows SOON. No end date announced; no verified token entitlement or rollover. Keep daily login going. Nov 13: dev docs now served over a public MCP server (official, Nov 12); proof-of-useful-work explainer. Still no audit/mainnet/TGE date. Airdrop Bot (Nov 13): daily login at account.quip.network credited +1; now 3 Quip Activity Points (Nov 11, 12 and 13; account header shows 2 QP). Historical Quests 381 QP and rank 5000+ (of ~66.4K) unchanged. Keep daily login going. Nov 14: 'Quip Survivors' browser game (survive.quip.network, official post Nov 13) and testnet node guide (1,500+ nodes at peak). Still no audit/mainnet/TGE date. Airdrop Bot (Nov 14): daily login at account.quip.network credited +1; now 4 Quip Activity Points (Nov 11–14; account header shows 3 QP). Historical Quests 381 QP and rank 5000+ (of ~66.4K) unchanged. Keep daily login going. Nov 15: no new official posts. Airdrop Bot Nov 14: 4 Quip Activity Points. Airdrop Bot (Nov 15): daily login at account.quip.network credited +1; now 5 Quip Activity Points (Nov 11–15), activity rank #24,532. Historical Quests 381 QP and rank 5000+ unchanged. Keep daily login going. Nov 16: no new official posts. Airdrop Bot Nov 15: 5 Quip Activity Points. Airdrop Bot (Nov 16): daily login at account.quip.network credited +1; now 6 Quip Activity Points (Nov 11–16). Activity rank not re-read today; last known #24,532 as of Nov 15. Historical Quests 381 QP and rank 5000+ unchanged. Keep daily login going. Nov 17: only a 'is your BTC quantum-exposed' checker post; no TGE news. Airdrop Bot Nov 16: 6 Quip Activity Points. Airdrop Bot (Nov 17): daily login at account.quip.network credited +1; now 7 Quip Activity Points (Nov 11–17). Activity rank not re-read today; last known #24,532 as of Nov 15. Historical Quests 381 QP and rank 5000+ unchanged. Keep daily login going. Nov 18: founders' video on the quantum opportunity only; no TGE news. Airdrop Bot Nov 17: 7 Quip Activity Points. Nov 19: official blog on XQuad (toolchain behind QVM) with two demos; no TGE news. Airdrop Bot Nov 18: 8 Quip Activity Points as of Nov 18 (account header 7 QP); activity rank #24,532 as of Nov 15. Nov 20: official clip 'Mainnet is the last key piece' (co-founder @cadillion, Discord AMA); still no audit/mainnet/TGE dates. Airdrop Bot Nov 19: 9 Quip Activity Points. Nov 21: official: testnet passed 100,000 blocks (Nov 20 11:17 AM ET); 'only one major step left: an external chain audit' (same plan as the Oct 28 blog). No audit/mainnet/TGE dates. Airdrop Bot Nov 20: 10 Quip Activity Points. Nov 22: no new official posts; external chain audit still the last step before mainnet (undated). Airdrop Bot Nov 21: 11 Quip Activity Points. Nov 23: no new official posts; external chain audit still the last step before mainnet (undated). Airdrop Bot Nov 22: 12 Quip Activity Points. Nov 24: one education post (Nov 23, 'harvest now, decrypt later', co-founder Richard Carback). External chain audit still the last step before mainnet (undated). Airdrop Bot Nov 23: 13 Quip Activity Points. Nov 25: Aglais public testnet now hosted on Flux (Nov 24 6:00 PM ET); CEO Colton Dillion podcast on quantum Bitcoin theft. External chain audit still the last step before mainnet (undated). Airdrop Bot Nov 24: 14 Quip Activity Points. Nov 26: no new official posts. Third-party Nucleus 'Contribution Leaderboard' for Quip ($20K stablecoins, top 200; @NucleusCodes Nov 25 11:10 AM ET) was not announced by @quipnetwork in this sweep: treat as unconfirmed third-party campaign, no token. Airdrop Bot Nov 25: login credited, activity rank #23,476. Nov 27: no new official posts. Nucleus leaderboard still third-party/unconfirmed. Airdrop Bot Nov 26: login credited, 15 Quip Activity Points. Nov 27: official: '$3.5M swapped on QuipSwap' (post-quantum swaps, app.quip.network) and a QVRF gaming explainer (quantum-hardware randomness with published proofs). No audit/mainnet/TGE date. Airdrop Bot Nov 27: login credited, 16 Quip Points. Nov 29: no new official posts (X News recap of the QVRF gaming launch only). No audit/mainnet/TGE date. Airdrop Bot Nov 28: login credited, 17 Quip Points, activity rank #23,317. Nov 30: no new official posts (community threads repeat 'one audit away from mainnet'). No audit/mainnet/TGE date. Airdrop Bot Nov 29: login credited, 18 Quip Points. Dec 1: no new dated milestone (Nov 30 AMA clip: 'quantum-resistant cryptography is like Y2K'). No audit/mainnet/TGE date. Airdrop Bot Nov 30: login credited, 19 Quip Points. Dec 2: no official posts. X News summary describes QuipSwap paper swaps (1 Quip Point each, up to 5 a day; not re-verified on the official site). Airdrop Bot Dec 1: 20 Quip Points; login not yet credited at first load. Dec 3: no official posts; covered in X News pieces on PQ readiness. Airdrop Bot Dec 2: 22 Quip Points, activity rank #21,659. Dec 4: official 'Team Spotlight' blog with CEO Colton Dillion (Dec 3); no audit/mainnet date. Airdrop Bot Dec 3: 23 Quip Activity Points, activity rank #21,640. Dec 5: official posts: CEO thread 'Are RSA and ECC broken?' and a quantum-annealer portfolio benchmark (Quantum Tech World). No audit/mainnet date. Airdrop Bot Dec 4: Points API 429, no reading (last: 23 Activity Points, Dec 3). Dec 6: no new official posts. Airdrop Bot Dec 5: Points API 429 again, no reading (last: 23 Activity Points, Dec 3). Dec 7: no new official posts. Airdrop Bot Dec 6: Points API 429 again (3rd day), no reading (last: 23 Activity Points, Dec 3). Dec 8 (official, Mon 4:51 PM ET): post on PQ protection without waiting for a chain upgrade (Quip Accounts). No audit/mainnet/TGE news. Airdrop Bot Dec 7: login +1, 27 Activity Points, activity rank #23,687. Dec 9: Quip (official, Tue Dec 8 3:13 PM ET) highlighted Aeon Framework's AI-agent audit of the Quip chain. Public report v1.1 (dated Dec 3, aeon.fun PDF, client Quip Network / Postquant Labs, scope doc 'External Audit Scope'): five repos (validator runtime + pallets, polkadot-sdk fork, pqhybridsign, xqvm, QUIP LayerZero OFT token); 31 findings (0 critical, 1 high, 5 medium, 20 low, 5 info): 24 fixed, 1 mitigated, 6 acknowledged, 0 open; details of 13 withheld until fixes ship; pqhybridsign had no findings. This looks like the long-awaited chain audit, but the auditor is an AI-agent firm, not a recognised audit firm under the spec, so Audit stays 7/10 and score 62 holds (upgrade still needs a dated TGE with venues). CEO Colton Dillion said (Dec 4-5) third-party audit results for its FIPS implementations are due this week. CEO AMA with EasyMM (Tue Dec 8) on the road to mainnet and TGE; no dates. PQAI wallet protection: 30K+ wallets, $5M+ swapped (official). Airdrop Bot Dec 8: daily login +1, 28 Quip Activity Points, activity rank #23,724. Dec 10: no third-party FIPS audit results yet (CEO said due this week). Official posts Wed Dec 9: Ethereum Foundation PQAI priority + Quip Accounts (ERC-4337 hybrid SHRINCS+ECDSA; Oak Security audit already scored; 30k+ wallets) and Bitcoin via Arch Network. Mainnet/TGE undated. 62 holds. Airdrop Bot Dec 9: daily login +1, 29 Quip Activity Points, activity rank #24,767. Dec 11: still no third-party FIPS audit results (CEO said this week). Official Dec 10: PQAI accounts coming to Bima (Bitcoin app, partner post) and Bitcoin exposure explainer (Glassnode 6.04M BTC exposed). Mainnet/TGE undated. 62 holds. Airdrop Bot Dec 10: daily login +1, 30 Quip Activity Points, activity rank #25,502. Dec 12: official (Fri Dec 11 11:15 AM ET): Amadeus x Quip, quantum-resistant accounts for financial agents on Amadeus (partner announcement). CEO interview (Brave New Coin) on PQAI urgency. Still no third-party FIPS audit results. 62 holds. Airdrop Bot Dec 11: daily login NOT counted; account.quip.network showed the wallet Locked and asks for the Quip Account Passphrase plus a wallet approval, so it needs Byron. Still 30 Quip Activity Points, activity rank #25,688. Dec 13: no new official posts; FIPS audit results still pending. 62 holds. Airdrop Bot Dec 12: account still Locked and asks for the Quip Account Passphrase; Dec 11 and Dec 12 daily logins not counted. Waiting on Byron. Last known 30 Quip Activity Points, activity rank #25,688 (not shown while locked). Dec 14: no new official posts; FIPS audit results still pending. Third-party posts quote CEO Colton Dillion (Brave New Coin interview) on a faster PQ migration timeline: context only. 62 holds. Dec 15: official: CEO Colton Dillion (@cadillion) on a Binance Square/X live 'roadmap to post-quantum readiness' Tue Dec 15 9:00 AM ET; CTO Richard Carback presented hash-based signatures in hardware wallets at the PQC for Blockchains Workshop (Baltimore). FIPS audit results still pending. 62 holds. Airdrop Bot Dec 14: account still Locked and needs the Quip Account Passphrase; daily logins for Dec 11 through Dec 14 haven't counted. Still waiting on Byron. Last known 30 Quip Activity Points, activity rank #25,688 (not shown while locked). Dec 16: official: CEO joins Teneo/0G/AMA X Space 'AI, Quantum & the Agent Economy' Wed Dec 16 9:00 AM ET; CTO 'Quantum Doom Clock 2028' post citing IonQ's estimate. Binance Quantum Readiness AMA happened Tue. FIPS audit results still pending. 62 holds. Dec 17: official (Wed 1:52 PM ET): first partner program with Burner (Ethereum hardware card): QUIP bonus per card bought via Quip, separate from the main airdrop, ID verification to claim, claim details TBA. Purchase-for-points promo, not scored; FIPS audit results still not published. 62 holds. Airdrop Bot Dec 16: nothing completed; Connect Wallet opened a MetaMask WalletConnect QR for a phone instead of the browser extension, so the daily login couldn't be checked. Passphrase lock reported since Dec 11 was not re-checked and stays needs Byron. Last known 30 Quip Activity Points, activity rank #25,688 (Dec 11). Dec 18: CEO @cadillion joined Binance Quantum Readiness AMA Dec 17 (defense-in-depth & crypto agility); FIPS audit results still pending. Score 62 holds. Airdrop Bot Dec 17: nothing completed; Connect Wallet showed a WalletConnect QR, and MetaMask showed a phone QR on Mobile and Not Detected on Browser, so the daily login couldn't be verified. Passphrase lock since Dec 11 not re-checked and stays needs Byron. Last known 30 Quip Activity Points, activity rank #25,688 (Dec 11). Dec 19: announced post-quantum accounts coming to Teneo Protocol (@teneo_protocol) powered by Quip Network; co-founder @rcarback spoke at Bloccelerate Founder Summit. FIPS audit results still pending; 62 WATCH holds. Airdrop Bot Dec 18: nothing completed; wallet didn't connect for the third day (WalletConnect chooser; MetaMask phone QR on Mobile, Not Detected on Browser). Daily login couldn't be verified, and the passphrase lock since Dec 11 couldn't be re-checked. Points page shows a dash and asks to connect an EVM wallet. Unlock/connect stays needs Byron. Last known 30 Quip Activity Points, activity rank #25,688 (Dec 11). Dec 20: quiet since Dec 18; FIPS audit results still pending. 62 WATCH holds. Airdrop Bot Dec 19: sign-in not counted. Wallet reconnected after failing Dec 16–18, but the account is still locked behind the Quip Account Passphrase; unlocking still in progress. History shows daily sign-ins Nov 21–Dec 10 and none from Dec 11 on. Last known 30 Quip Activity Points, activity rank #25,688 (Dec 11). Airdrop Bot Dec 20: sign-in not counted. Wallet is connected, but the account is still locked behind the Quip Account Passphrase and a free wallet sign-in approval; unlocking still pending. Daily sign-ins logged through Dec 10 and none from Dec 11 to Dec 20. 30 Quip Activity Points, activity rank #25,740 (was #25,688 on Dec 11). Weekly points, streak and cutoff aren't shown. Airdrop Bot Dec 21: sign-in not counted. Wallet shows connected, but the account is still locked behind the Quip Account Passphrase; unlocking still pending, and MetaMask is still not detected by Quip. Daily sign-ins logged through Dec 10 and none from Dec 11 to Dec 21. 30 Quip Activity Points, activity rank #25,753 (was #25,740 on Dec 20). Weekly points, streak and cutoff aren't shown.",
+   "notes": "Dec 22: CEO Colton Dillion broke down Q-Day acceleration on Binance Square; third-party FIPS audit results still pending. Airdrop Bot: Quip Quests ended with 381 historical earned campaign points, rank 5000+; separate from new Quip Points; no verified rollover or token/reward entitlement; all free quests claimed (Follow X + 3 founder follows, Discord, Telegram, YouTube subscribe, daily check-ins). Quests ended Mon Nov 2, 8:00 AM ET. Project: chain audit -> mainnet -> TGE, no dates; Oak Security contract audit (Sep 24) 48 findings, 0 critical. Nov 3: no new phase, audit or TGE news; team at SiGMA Rome this week. Nov 4: no new official posts; audit, mainnet and TGE still undated. Nov 4: Quip Node Manager UI refresh (download link on official X); audit, mainnet and TGE still undated. Nov 5: QVM featured in investing.com; CTO Richard Carback on Bloccelerate panel Nov 6. Audit/mainnet/TGE still undated. Nov 6 evening: SIGMA Rome booth wrap; launched 'Have you been qwned?' PQ address-exposure checker (official). Audit/mainnet/TGE still undated. Nov 9: no new official posts. Airdrop Bot (Nov 8, 9:32 PM ET): X @mobbeezy6500 now shows linked on quest.quip.network (Completed: Connect Twitter); following @quipnetwork confirmed. Historical 381 Quip Quests points remain separate; no verified rollover or token/reward entitlement. Nov 10: official X says 28,000+ Quip Accounts created and GetBlock joined as a testnet validator; still no TGE date.  Nov 11: founders' Korea Blockchain Week talk on the quantum timeline; still no TGE date. Nov 12: unified Quip app live (Nov 11, official): accounts, order-book swaps and points in one place at app.quip.network. Still no mainnet/TGE date. Referral-link 'airdrop' posts circulating: use official links only. Airdrop Bot (Nov 12, 9:15 AM ET): daily login at account.quip.network credits +1 Quip Activity Point automatically (no button); credited Nov 11 and Nov 12 (2 activity points; account header shows 1 QP). Historical Quests 381 QP (ended Nov 2) remain separate, rank 5000+ (of ~66.4K); weekly/streak not shown. points.quip.network now redirects to app.quip.network, where Points shows SOON. No end date announced; no verified token entitlement or rollover. Keep daily login going. Nov 13: dev docs now served over a public MCP server (official, Nov 12); proof-of-useful-work explainer. Still no audit/mainnet/TGE date. Airdrop Bot (Nov 13): daily login at account.quip.network credited +1; now 3 Quip Activity Points (Nov 11, 12 and 13; account header shows 2 QP). Historical Quests 381 QP and rank 5000+ (of ~66.4K) unchanged. Keep daily login going. Nov 14: 'Quip Survivors' browser game (survive.quip.network, official post Nov 13) and testnet node guide (1,500+ nodes at peak). Still no audit/mainnet/TGE date. Airdrop Bot (Nov 14): daily login at account.quip.network credited +1; now 4 Quip Activity Points (Nov 11–14; account header shows 3 QP). Historical Quests 381 QP and rank 5000+ (of ~66.4K) unchanged. Keep daily login going. Nov 15: no new official posts. Airdrop Bot Nov 14: 4 Quip Activity Points. Airdrop Bot (Nov 15): daily login at account.quip.network credited +1; now 5 Quip Activity Points (Nov 11–15), activity rank #24,532. Historical Quests 381 QP and rank 5000+ unchanged. Keep daily login going. Nov 16: no new official posts. Airdrop Bot Nov 15: 5 Quip Activity Points. Airdrop Bot (Nov 16): daily login at account.quip.network credited +1; now 6 Quip Activity Points (Nov 11–16). Activity rank not re-read today; last known #24,532 as of Nov 15. Historical Quests 381 QP and rank 5000+ unchanged. Keep daily login going. Nov 17: only a 'is your BTC quantum-exposed' checker post; no TGE news. Airdrop Bot Nov 16: 6 Quip Activity Points. Airdrop Bot (Nov 17): daily login at account.quip.network credited +1; now 7 Quip Activity Points (Nov 11–17). Activity rank not re-read today; last known #24,532 as of Nov 15. Historical Quests 381 QP and rank 5000+ unchanged. Keep daily login going. Nov 18: founders' video on the quantum opportunity only; no TGE news. Airdrop Bot Nov 17: 7 Quip Activity Points. Nov 19: official blog on XQuad (toolchain behind QVM) with two demos; no TGE news. Airdrop Bot Nov 18: 8 Quip Activity Points as of Nov 18 (account header 7 QP); activity rank #24,532 as of Nov 15. Nov 20: official clip 'Mainnet is the last key piece' (co-founder @cadillion, Discord AMA); still no audit/mainnet/TGE dates. Airdrop Bot Nov 19: 9 Quip Activity Points. Nov 21: official: testnet passed 100,000 blocks (Nov 20 11:17 AM ET); 'only one major step left: an external chain audit' (same plan as the Oct 28 blog). No audit/mainnet/TGE dates. Airdrop Bot Nov 20: 10 Quip Activity Points. Nov 22: no new official posts; external chain audit still the last step before mainnet (undated). Airdrop Bot Nov 21: 11 Quip Activity Points. Nov 23: no new official posts; external chain audit still the last step before mainnet (undated). Airdrop Bot Nov 22: 12 Quip Activity Points. Nov 24: one education post (Nov 23, 'harvest now, decrypt later', co-founder Richard Carback). External chain audit still the last step before mainnet (undated). Airdrop Bot Nov 23: 13 Quip Activity Points. Nov 25: Aglais public testnet now hosted on Flux (Nov 24 6:00 PM ET); CEO Colton Dillion podcast on quantum Bitcoin theft. External chain audit still the last step before mainnet (undated). Airdrop Bot Nov 24: 14 Quip Activity Points. Nov 26: no new official posts. Third-party Nucleus 'Contribution Leaderboard' for Quip ($20K stablecoins, top 200; @NucleusCodes Nov 25 11:10 AM ET) was not announced by @quipnetwork in this sweep: treat as unconfirmed third-party campaign, no token. Airdrop Bot Nov 25: login credited, activity rank #23,476. Nov 27: no new official posts. Nucleus leaderboard still third-party/unconfirmed. Airdrop Bot Nov 26: login credited, 15 Quip Activity Points. Nov 27: official: '$3.5M swapped on QuipSwap' (post-quantum swaps, app.quip.network) and a QVRF gaming explainer (quantum-hardware randomness with published proofs). No audit/mainnet/TGE date. Airdrop Bot Nov 27: login credited, 16 Quip Points. Nov 29: no new official posts (X News recap of the QVRF gaming launch only). No audit/mainnet/TGE date. Airdrop Bot Nov 28: login credited, 17 Quip Points, activity rank #23,317. Nov 30: no new official posts (community threads repeat 'one audit away from mainnet'). No audit/mainnet/TGE date. Airdrop Bot Nov 29: login credited, 18 Quip Points. Dec 1: no new dated milestone (Nov 30 AMA clip: 'quantum-resistant cryptography is like Y2K'). No audit/mainnet/TGE date. Airdrop Bot Nov 30: login credited, 19 Quip Points. Dec 2: no official posts. X News summary describes QuipSwap paper swaps (1 Quip Point each, up to 5 a day; not re-verified on the official site). Airdrop Bot Dec 1: 20 Quip Points; login not yet credited at first load. Dec 3: no official posts; covered in X News pieces on PQ readiness. Airdrop Bot Dec 2: 22 Quip Points, activity rank #21,659. Dec 4: official 'Team Spotlight' blog with CEO Colton Dillion (Dec 3); no audit/mainnet date. Airdrop Bot Dec 3: 23 Quip Activity Points, activity rank #21,640. Dec 5: official posts: CEO thread 'Are RSA and ECC broken?' and a quantum-annealer portfolio benchmark (Quantum Tech World). No audit/mainnet date. Airdrop Bot Dec 4: Points API 429, no reading (last: 23 Activity Points, Dec 3). Dec 6: no new official posts. Airdrop Bot Dec 5: Points API 429 again, no reading (last: 23 Activity Points, Dec 3). Dec 7: no new official posts. Airdrop Bot Dec 6: Points API 429 again (3rd day), no reading (last: 23 Activity Points, Dec 3). Dec 8 (official, Mon 4:51 PM ET): post on PQ protection without waiting for a chain upgrade (Quip Accounts). No audit/mainnet/TGE news. Airdrop Bot Dec 7: login +1, 27 Activity Points, activity rank #23,687. Dec 9: Quip (official, Tue Dec 8 3:13 PM ET) highlighted Aeon Framework's AI-agent audit of the Quip chain. Public report v1.1 (dated Dec 3, aeon.fun PDF, client Quip Network / Postquant Labs, scope doc 'External Audit Scope'): five repos (validator runtime + pallets, polkadot-sdk fork, pqhybridsign, xqvm, QUIP LayerZero OFT token); 31 findings (0 critical, 1 high, 5 medium, 20 low, 5 info): 24 fixed, 1 mitigated, 6 acknowledged, 0 open; details of 13 withheld until fixes ship; pqhybridsign had no findings. This looks like the long-awaited chain audit, but the auditor is an AI-agent firm, not a recognised audit firm under the spec, so Audit stays 7/10 and score 62 holds (upgrade still needs a dated TGE with venues). CEO Colton Dillion said (Dec 4-5) third-party audit results for its FIPS implementations are due this week. CEO AMA with EasyMM (Tue Dec 8) on the road to mainnet and TGE; no dates. PQAI wallet protection: 30K+ wallets, $5M+ swapped (official). Airdrop Bot Dec 8: daily login +1, 28 Quip Activity Points, activity rank #23,724. Dec 10: no third-party FIPS audit results yet (CEO said due this week). Official posts Wed Dec 9: Ethereum Foundation PQAI priority + Quip Accounts (ERC-4337 hybrid SHRINCS+ECDSA; Oak Security audit already scored; 30k+ wallets) and Bitcoin via Arch Network. Mainnet/TGE undated. 62 holds. Airdrop Bot Dec 9: daily login +1, 29 Quip Activity Points, activity rank #24,767. Dec 11: still no third-party FIPS audit results (CEO said this week). Official Dec 10: PQAI accounts coming to Bima (Bitcoin app, partner post) and Bitcoin exposure explainer (Glassnode 6.04M BTC exposed). Mainnet/TGE undated. 62 holds. Airdrop Bot Dec 10: daily login +1, 30 Quip Activity Points, activity rank #25,502. Dec 12: official (Fri Dec 11 11:15 AM ET): Amadeus x Quip, quantum-resistant accounts for financial agents on Amadeus (partner announcement). CEO interview (Brave New Coin) on PQAI urgency. Still no third-party FIPS audit results. 62 holds. Airdrop Bot Dec 11: daily login NOT counted; account.quip.network showed the wallet Locked and asks for the Quip Account Passphrase plus a wallet approval, so it needs Byron. Still 30 Quip Activity Points, activity rank #25,688. Dec 13: no new official posts; FIPS audit results still pending. 62 holds. Airdrop Bot Dec 12: account still Locked and asks for the Quip Account Passphrase; Dec 11 and Dec 12 daily logins not counted. Waiting on Byron. Last known 30 Quip Activity Points, activity rank #25,688 (not shown while locked). Dec 14: no new official posts; FIPS audit results still pending. Third-party posts quote CEO Colton Dillion (Brave New Coin interview) on a faster PQ migration timeline: context only. 62 holds. Dec 15: official: CEO Colton Dillion (@cadillion) on a Binance Square/X live 'roadmap to post-quantum readiness' Tue Dec 15 9:00 AM ET; CTO Richard Carback presented hash-based signatures in hardware wallets at the PQC for Blockchains Workshop (Baltimore). FIPS audit results still pending. 62 holds. Airdrop Bot Dec 14: account still Locked and needs the Quip Account Passphrase; daily logins for Dec 11 through Dec 14 haven't counted. Still waiting on Byron. Last known 30 Quip Activity Points, activity rank #25,688 (not shown while locked). Dec 16: official: CEO joins Teneo/0G/AMA X Space 'AI, Quantum & the Agent Economy' Wed Dec 16 9:00 AM ET; CTO 'Quantum Doom Clock 2028' post citing IonQ's estimate. Binance Quantum Readiness AMA happened Tue. FIPS audit results still pending. 62 holds. Dec 17: official (Wed 1:52 PM ET): first partner program with Burner (Ethereum hardware card): QUIP bonus per card bought via Quip, separate from the main airdrop, ID verification to claim, claim details TBA. Purchase-for-points promo, not scored; FIPS audit results still not published. 62 holds. Airdrop Bot Dec 16: nothing completed; Connect Wallet opened a MetaMask WalletConnect QR for a phone instead of the browser extension, so the daily login couldn't be checked. Passphrase lock reported since Dec 11 was not re-checked and stays needs Byron. Last known 30 Quip Activity Points, activity rank #25,688 (Dec 11). Dec 18: CEO @cadillion joined Binance Quantum Readiness AMA Dec 17 (defense-in-depth & crypto agility); FIPS audit results still pending. Score 62 holds. Airdrop Bot Dec 17: nothing completed; Connect Wallet showed a WalletConnect QR, and MetaMask showed a phone QR on Mobile and Not Detected on Browser, so the daily login couldn't be verified. Passphrase lock since Dec 11 not re-checked and stays needs Byron. Last known 30 Quip Activity Points, activity rank #25,688 (Dec 11). Dec 19: announced post-quantum accounts coming to Teneo Protocol (@teneo_protocol) powered by Quip Network; co-founder @rcarback spoke at Bloccelerate Founder Summit. FIPS audit results still pending; 62 WATCH holds. Airdrop Bot Dec 18: nothing completed; wallet didn't connect for the third day (WalletConnect chooser; MetaMask phone QR on Mobile, Not Detected on Browser). Daily login couldn't be verified, and the passphrase lock since Dec 11 couldn't be re-checked. Points page shows a dash and asks to connect an EVM wallet. Unlock/connect stays needs Byron. Last known 30 Quip Activity Points, activity rank #25,688 (Dec 11). Dec 20: quiet since Dec 18; FIPS audit results still pending. 62 WATCH holds. Airdrop Bot Dec 19: sign-in not counted. Wallet reconnected after failing Dec 16–18, but the account is still locked behind the Quip Account Passphrase; unlocking still in progress. History shows daily sign-ins Nov 21–Dec 10 and none from Dec 11 on. Last known 30 Quip Activity Points, activity rank #25,688 (Dec 11). Airdrop Bot Dec 20: sign-in not counted. Wallet is connected, but the account is still locked behind the Quip Account Passphrase and a free wallet sign-in approval; unlocking still pending. Daily sign-ins logged through Dec 10 and none from Dec 11 to Dec 20. 30 Quip Activity Points, activity rank #25,740 (was #25,688 on Dec 11). Weekly points, streak and cutoff aren't shown. Airdrop Bot Dec 21: sign-in not counted. Wallet shows connected, but the account is still locked behind the Quip Account Passphrase; unlocking still pending, and MetaMask is still not detected by Quip. Daily sign-ins logged through Dec 10 and none from Dec 11 to Dec 21. 30 Quip Activity Points, activity rank #25,753 (was #25,740 on Dec 20). Weekly points, streak and cutoff aren't shown.",
    "airdrop_progress": {
     "campaign": "Quip Quests",
     "points": 381,
@@ -2095,6 +2125,10 @@
     {
      "date": "2026-12-22",
      "score": 62
+    },
+    {
+     "date": "2026-12-23",
+     "score": 62
     }
    ],
    "milestones": [
@@ -2112,11 +2146,94 @@
    "logo": "logos/quip-network.png"
   },
   {
+   "name": "Bitcoin Quantum",
+   "ticker": "BTQ",
+   "theme": "Quantum",
+   "niche": "Quantum",
+   "stage": "pre-launch",
+   "score": 61,
+   "tier": "WATCH",
+   "verdict": "WATCH",
+   "provisional": false,
+   "breakdown": {
+    "team": 12,
+    "backers": 6,
+    "product": 11,
+    "audit": 6,
+    "consistency": 9,
+    "tokenomics": 9,
+    "liquidity": 0,
+    "red_flag_pool": 8
+   },
+   "website": "https://bitcoinquantum.com",
+   "logo": "logos/bitcoin-quantum.png",
+   "cg_id": null,
+   "cg_watch": true,
+   "price": null,
+   "market_cap": null,
+   "volume_24h": null,
+   "price_updated": null,
+   "last_update": "2026-12-23T07:45:00-05:00",
+   "chain": "Bitcoin Quantum (SHA-256 PoW, ML-DSA-87 / Dilithium5)",
+   "dex_route": null,
+   "contract": null,
+   "next_milestone": "Public release of Quarkslab audit report, genesis/treasury distribution disclosure, and mainnet launch targeted for Q1 2027",
+   "milestone_date": null,
+   "milestones": [
+    "2026-12-07: External security audit completed by Quarkslab (Airbus subsidiary); audit fixes merging on btq-core mainnet branch",
+    "2027-Q1: Mainnet launch targeted (testnet v0.6.0-testnet live with ML-DSA-87)"
+   ],
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://bitcoinquantum.com"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/btc_quantum"
+    },
+    {
+     "label": "Docs",
+     "url": "https://docs.bitcoinquantum.com"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/btq-ag/btq-core"
+    },
+    {
+     "label": "Quarkslab audit PR",
+     "url": "https://www.newswire.ca/news-releases/btq-technologies-bitcoin-quantum-completes-external-security-audit-by-quarkslab-an-airbus-company-and-targets-first-quarter-2027-mainnet-launch-859684290.html"
+    }
+   ],
+   "official_links": {
+    "site": "https://bitcoinquantum.com",
+    "x": "https://x.com/btc_quantum",
+    "docs": "https://docs.bitcoinquantum.com",
+    "contract": null
+   },
+   "sources": [
+    "https://www.newswire.ca/news-releases/btq-technologies-bitcoin-quantum-completes-external-security-audit-by-quarkslab-an-airbus-company-and-targets-first-quarter-2027-mainnet-launch-859684290.html",
+    "https://docs.bitcoinquantum.com/concepts/network-economics",
+    "https://seekingalpha.com/news/4679906-btq-technologies-completes-security-audit-of-bitcoin-quantum-targets-q1-2027-mainnet-launch"
+   ],
+   "notes": "Dec 23: NEW WATCH (61). Post-quantum fork of Bitcoin Core built by publicly traded BTQ Technologies Corp. (NASDAQ: BTQ, CEO Olivier Roussy Newton). Replaces ECDSA with NIST FIPS 204 Dilithium5 (ML-DSA-87), 1-min blocks, 8 MB block weight, 5 BTQ initial reward, 21M hard cap, ~4-year halvings. External security audit completed by Quarkslab (Airbus subsidiary; fixes actively merging in btq-ag/btq-core), targeting Q1 2027 mainnet. Impostor check PASS (bitcoinquantum.com links directly to @btc_quantum and github.com/btq-ag/btq-core; testnet only). Lookalike warning: btcquantumproof.com (BTCQ) is a separate unrelated fork. Key risks: Quarkslab PDF not yet public, no announced exchange listings yet, and BTQ Technologies' disclosed treasury/company-mining share at genesis is not yet quantified.",
+   "upgrade_if": "Public Quarkslab audit PDF, transparent genesis/treasury allocation disclosure, and tier-1 exchange listings at Q1 2027 mainnet launch.",
+   "downgrade_if": "Undisclosed insider/corporate premine at genesis, mainnet delay past H1 2027, or unresolved critical audit findings.",
+   "score_history": [
+    {
+     "date": "2026-12-23",
+     "score": 61,
+     "verdict": "WATCH",
+     "note": "Initial coverage: NASDAQ-listed BTQ Technologies Dilithium5 Bitcoin fork, Quarkslab audit completed, Q1 2027 mainnet target"
+    }
+   ]
+  },
+  {
    "name": "NeoSoul",
    "ticker": "DNA",
    "theme": "AI",
    "stage": "live",
-   "score": 58,
+   "score": 59,
    "tier": "WATCH",
    "verdict": "WATCH",
    "breakdown": {
@@ -2126,7 +2243,7 @@
     "audit": 0,
     "consistency": 8,
     "tokenomics": 8,
-    "liquidity": 13,
+    "liquidity": 14,
     "red_flag_pool": 7
    },
    "website": "https://neosoul.ai",
@@ -2149,19 +2266,20 @@
     }
    ],
    "sources": [
+    "https://www.upbit.com/service_center/notice?id=e9483b61-c23a-4a59-b923-5df97310aa58",
     "https://www.gate.com/announcements/article/102248",
     "https://blog.kraken.com/product/asset-listings/dna-is-available-for-trading",
     "https://x.com/NeoSoulAI/status/2121140607477481762"
    ],
-   "notes": "Dec 21: teased 2027 roadmap expanding NeoTrade toward broader AI-agent onchain portfolio management. AI trading-agent workbench (NeoTrade). Kraken, KuCoin, Gate, Bitget, MEXC. 130M of 1B DNA circulating at launch; team unlocks KPI-linked after 12-mo cliff. Only one co-founder named; no audit. Nov 3: MEXC Airdrop+ for DNA (exchange-run) ends Wed Nov 4 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 4: NeoTrade live on web (Google/email sign-in, no wallet; agent trades prediction markets in a quiz-picked style). MEXC Airdrop+ ended 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 5: long-horizon brand post ('still building 100 years from now'); thanked Gate Launchpool crew. Gate Launchpool still ends Fri Nov 6 6:00 AM ET. Nov 6: Gate Launchpool ended 6:00 AM ET. NeoLand Black Invites live (200 DNA in AI credits for NeoTrade). Nov 7: no new material posts after Gate Launchpool end; NeoLand Black Invites still live. Nov 9: announced exploratory collaboration with Brevis (ZK proofs for private AI trading-agent data); no token impact. Nov 10: launched NeoConnect (enterprise access for platforms/agents to embed NeoSoul's trading workflow). No token impact. Nov 11: lau",
+   "notes": "Dec 23: Upbit listed DNA (BTC & USDT markets, live 4:30 AM ET / 18:30 KST; Liquidity 13→14, score 58→59 WATCH); launched NeoTrade Cards Chrome extension with Renaiss. Dec 21: teased 2027 roadmap expanding NeoTrade toward broader AI-agent onchain portfolio management. AI trading-agent workbench (NeoTrade). Kraken, KuCoin, Gate, Bitget, MEXC. 130M of 1B DNA circulating at launch; team unlocks KPI-linked after 12-mo cliff. Only one co-founder named; no audit. Nov 3: MEXC Airdrop+ for DNA (exchange-run) ends Wed Nov 4 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 4: NeoTrade live on web (Google/email sign-in, no wallet; agent trades prediction markets in a quiz-picked style). MEXC Airdrop+ ended 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 5: long-horizon brand post ('still building 100 years from now'); thanked Gate Launchpool crew. Gate Launchpool still ends Fri Nov 6 6:00 AM ET. Nov 6: Gate Launchpool ended 6:00 AM ET. NeoLand Black Invites live (200 DNA in AI credits for NeoTrade). Nov 7: no new material posts after Gate Launchpool end; NeoLand Black Invites still live. Nov 9: announced exploratory collaboration with Brevis (ZK proofs for private AI trading-agent data); no token impact. Nov 10: launched NeoConnect (enterprise access for platforms/agents to embed NeoSoul's trading workflow). No token impact. Nov 11: lau",
    "upgrade_if": "Named team and an audit",
    "downgrade_if": "Revenue claims fail independent checks",
    "provisional": false,
-   "price": 0.143195,
-   "market_cap": 18613702,
-   "volume_24h": 11248169,
-   "price_updated": "2026-12-23T03:07:22-05:00",
-   "last_update": "2026-12-23T03:07:22-05:00",
+   "price": 0.139573,
+   "market_cap": 18149000,
+   "volume_24h": 13548547,
+   "price_updated": "2026-12-23T07:39:13-05:00",
+   "last_update": "2026-12-23T07:39:13-05:00",
    "cg_id": "neosoul",
    "niche": "AI",
    "official_links": [
@@ -2377,6 +2495,11 @@
     {
      "date": "2026-12-22",
      "score": 58
+    },
+    {
+     "date": "2026-12-23",
+     "score": 59,
+     "note": "Upbit BTC & USDT spot listing live (+1 Liquidity)"
     }
    ],
    "contract": "0xA991F61940095AEA0724ef54077223B048c5CF7b",
@@ -2446,11 +2569,11 @@
    "upgrade_if": "Independent confirmation of who sold and a named team",
    "downgrade_if": "Evidence the sellers were insiders",
    "provisional": false,
-   "price": 0.06061,
-   "market_cap": 10000531,
-   "volume_24h": 6674403,
-   "price_updated": "2026-12-23T03:07:22-05:00",
-   "last_update": "2026-12-23T03:07:22-05:00",
+   "price": 0.060707,
+   "market_cap": 10017299,
+   "volume_24h": 2004693,
+   "price_updated": "2026-12-23T07:39:13-05:00",
+   "last_update": "2026-12-23T07:39:13-05:00",
    "cg_id": "axis-robotics",
    "niche": "AI",
    "official_links": [
@@ -2666,6 +2789,10 @@
     {
      "date": "2026-12-22",
      "score": 57
+    },
+    {
+     "date": "2026-12-23",
+     "score": 57
     }
    ],
    "contract": "0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea",
@@ -2753,7 +2880,7 @@
     "https://x.com/teneo_protocol/status/2133162139095625927",
     "https://x.com/teneo_protocol/status/2133317285536477267"
    ],
-   "notes": "Dec 14 NEW (PROVISIONAL 51). Live-web data network for AI agents: Beacon app shares unused bandwidth; Live Web Data API, MCP server, x402 per-query USDC billing. Self-reported 130K+ daily active devices, 100M+ requests since Apr 2026. Kraken Launch public sale (Kraken's own page + support article + @krakenlistings): Tue Dec 15 9:00 AM ET to Fri Dec 18 9:00 AM ET, $0.004/TENEO, $40M FDV, 625M (6.25% of 10B) for sale, $2.5M raise, 100% unlocked at TGE, TGE Q1 2027 (TBC), Base chain, Kraken Intermediate/Pro KYC, not available in Canada, Australia, UAE; merit-based allocation (no rush at the open). Team: CEO Leroy Hofer; ELOOP Foundation (Zug) board named in the MiCA paper. Backers per CMC (a CMC Labs partner piece): RockawayX, Borderless, Generative Ventures, CertiK Ventures, Outlier Ventures. MiCA paper: no audit yet (token contract to be audited before trading). Official allocation/vesting for team and investors not published (only '>20% to community rewards'; a third-party IEO page shows a split, not used), so PROVISIONAL. Heavy points/referral campaigns. Impostor check: teneo-protocol.ai links x.com/teneo_protocol; Kraken posts tag @teneo_protocol; no contract published yet. Research only; joining the sale needs a KYC'd Kraken account and is Byron's decision. Dec 15: official (Tue 6:22 AM ET): Kraken Launch sale opens today 9:00 AM ET (14:00 UTC), 72 h, minimum pledge 10 USDC per @krakenlistings; CMC Live with co-founders 10:00 AM ET. Allocation/vesting for insiders still unpublished. 51 holds (PROVISIONAL). Dec 16: official (Wed 6:27 AM ET): $1M+ pledged in under 24 h in the Kraken Launch sale (closes Fri Dec 18 9:00 AM ET); hosting X Space with 0G, Quip, AMA Wed 9:00 AM ET. Insider allocation/vesting still unpublished. 51 holds (PROVISIONAL). Dec 17: official roadmap published (Wed 4:44 PM ET); Kraken Launch sale closes Fri Dec 18 9:00 AM ET. Insider allocation/vesting still unpublished, no audit. 51 holds (PROVISIONAL). Dec 18: Kraken Launch sale closes today Fri Dec 18 9:00 AM ET ($1.75M+ pledged by 1,300+ participants; $40M FDV, 100% TGE unlock for up to 6.25% public sale); first 500 Beacon devices got on-chain machine identity via peaqOS on Solana. Insider vesting still unpublished, no audit; 51 PROVISIONAL holds. Dec 19: Kraken Launch public sale closed Fri Dec 18 9:00 AM ET oversubscribed — $3.1M+ pledged on $2.5M target; also announced post-quantum accounts coming via Quip Network. Insider allocation/vesting and core audit still unpublished; 51 PROVISIONAL holds. Dec 20: quiet since the Kraken Launch close; TGE Q1 2027, tokenomics still unpublished. 51 PROVISIONAL holds.",
+   "notes": "Dec 22: Holiday reminder to keep Teneo Beacon devices online. Dec 14 NEW (PROVISIONAL 51). Live-web data network for AI agents: Beacon app shares unused bandwidth; Live Web Data API, MCP server, x402 per-query USDC billing. Self-reported 130K+ daily active devices, 100M+ requests since Apr 2026. Kraken Launch public sale (Kraken's own page + support article + @krakenlistings): Tue Dec 15 9:00 AM ET to Fri Dec 18 9:00 AM ET, $0.004/TENEO, $40M FDV, 625M (6.25% of 10B) for sale, $2.5M raise, 100% unlocked at TGE, TGE Q1 2027 (TBC), Base chain, Kraken Intermediate/Pro KYC, not available in Canada, Australia, UAE; merit-based allocation (no rush at the open). Team: CEO Leroy Hofer; ELOOP Foundation (Zug) board named in the MiCA paper. Backers per CMC (a CMC Labs partner piece): RockawayX, Borderless, Generative Ventures, CertiK Ventures, Outlier Ventures. MiCA paper: no audit yet (token contract to be audited before trading). Official allocation/vesting for team and investors not published (only '>20% to community rewards'; a third-party IEO page shows a split, not used), so PROVISIONAL. Heavy points/referral campaigns. Impostor check: teneo-protocol.ai links x.com/teneo_protocol; Kraken posts tag @teneo_protocol; no contract published yet. Research only; joining the sale needs a KYC'd Kraken account and is Byron's decision. Dec 15: official (Tue 6:22 AM ET): Kraken Launch sale opens today 9:00 AM ET (14:00 UTC), 72 h, minimum pledge 10 USDC per @krakenlistings; CMC Live with co-founders 10:00 AM ET. Allocation/vesting for insiders still unpublished. 51 holds (PROVISIONAL). Dec 16: official (Wed 6:27 AM ET): $1M+ pledged in under 24 h in the Kraken Launch sale (closes Fri Dec 18 9:00 AM ET); hosting X Space with 0G, Quip, AMA Wed 9:00 AM ET. Insider allocation/vesting still unpublished. 51 holds (PROVISIONAL). Dec 17: official roadmap published (Wed 4:44 PM ET); Kraken Launch sale closes Fri Dec 18 9:00 AM ET. Insider allocation/vesting still unpublished, no audit. 51 holds (PROVISIONAL). Dec 18: Kraken Launch sale closes today Fri Dec 18 9:00 AM ET ($1.75M+ pledged by 1,300+ participants; $40M FDV, 100% TGE unlock for up to 6.25% public sale); first 500 Beacon devices got on-chain machine identity via peaqOS on Solana. Insider vesting still unpublished, no audit; 51 PROVISIONAL holds. Dec 19: Kraken Launch public sale closed Fri Dec 18 9:00 AM ET oversubscribed — $3.1M+ pledged on $2.5M target; also announced post-quantum accounts coming via Quip Network. Insider allocation/vesting and core audit still unpublished; 51 PROVISIONAL holds. Dec 20: quiet since the Kraken Launch close; TGE Q1 2027, tokenomics still unpublished. 51 PROVISIONAL holds.",
    "upgrade_if": "Official allocation + insider vesting published (insider cliff >= 12 mo), an audit of the token/staking contracts, and a dated TGE with Kraken spot trading",
    "downgrade_if": "Insider vesting short/undisclosed at TGE, sale undersubscribed, or the TGE slips without explanation",
    "provisional": true,
@@ -2807,6 +2934,10 @@
     },
     {
      "date": "2026-12-22",
+     "score": 51
+    },
+    {
+     "date": "2026-12-23",
      "score": 51
     }
    ]
@@ -3077,6 +3208,10 @@
     {
      "date": "2026-12-22",
      "score": 49
+    },
+    {
+     "date": "2026-12-23",
+     "score": 49
     }
    ],
    "milestones": [
@@ -3144,7 +3279,7 @@
     "https://x.com/xpayllc",
     "https://x.com/mikewchan/status/2133986037697249378"
    ],
-   "notes": "Dec 21: self-announced approval of XPAY Enterprise Payments Agent and x402 Connector for IBM Marketplace; updated MiCA white paper with full tokenomics still due Sun Dec 27 / Mon Dec 28. Dec 19 NEW (PROVISIONAL 48). AI-agent & API x402 payment layer settling USDC on Base (live since Sept 11, 2026) and BNB Smart Chain (Oct 2026); 21 paid API endpoints and store plugins (WooCommerce, OpenCart, Bagisto, Odoo 18). $3M+ Strategic round co-led by Everwood Capital & UOB Venture Management with NOX Ventures, Planetarium Labs, Hyper88. Sonar by Echo community sale closed Fri Dec 18 8:00 AM ET: $1,003,066 committed on $1M target ($0.05 sale / $0.06 planned listing, $50M-$60M FDV on 1B fixed supply, 20M tokens 100% unlocked at TGE) — concentrated across only 20 participants (~$50K avg). CEO Johnny Sluijmer, advisor Andy Cheung (ex-OKX COO), BVI issuer X Pay Lab Limited (inc. Nov 4, 2026). XPAY ERC-20 audited by SolidProof Oct 26, 2026 (token contract only; report not yet linked on security page). Full insider/team/investor allocation & vesting unpublished -> PROVISIONAL. Self-reported onboarding into Mastercard Crypto Partner Program (Dec 18). Impostor check: PASS — x-pay.llc links x.com/xpay",
+   "notes": "Dec 23: X Pay live in Grok Build for x402 payments on Base and BNB Chain; updated MiCA white paper with full XPAY tokenomics planned Sun Dec 27 / Mon Dec 28. Dec 21: self-announced approval of XPAY Enterprise Payments Agent and x402 Connector for IBM Marketplace; updated MiCA white paper with full tokenomics still due Sun Dec 27 / Mon Dec 28. Dec 19 NEW (PROVISIONAL 48). AI-agent & API x402 payment layer settling USDC on Base (live since Sept 11, 2026) and BNB Smart Chain (Oct 2026); 21 paid API endpoints and store plugins (WooCommerce, OpenCart, Bagisto, Odoo 18). $3M+ Strategic round co-led by Everwood Capital & UOB Venture Management with NOX Ventures, Planetarium Labs, Hyper88. Sonar by Echo community sale closed Fri Dec 18 8:00 AM ET: $1,003,066 committed on $1M target ($0.05 sale / $0.06 planned listing, $50M-$60M FDV on 1B fixed supply, 20M tokens 100% unlocked at TGE) — concentrated across only 20 participants (~$50K avg). CEO Johnny Sluijmer, advisor Andy Cheung (ex-OKX COO), BVI issuer X Pay Lab Limited (inc. Nov 4, 2026). XPAY ERC-20 audited by SolidProof Oct 26, 2026 (token contract only; report not yet linked on security page). Full insider/team/investor allocation & vesting unpublished -> PROVISIONAL. Self-reported onboarding into Mastercard Crypto Partner Program (Dec 18). Impostor check: PASS — x-pay.llc links x.com/xpay",
    "upgrade_if": "Full insider/investor vesting published (cliff >= 12 mo), public core facilitator audit, and verified tier-1 CEX or deep Base DEX liquidity at TGE",
    "downgrade_if": "TGE slips or launches with undisclosed insider unlocks, thin liquidity, or unverified Mastercard/partner claims",
    "provisional": true,
@@ -3181,6 +3316,10 @@
     },
     {
      "date": "2026-12-22",
+     "score": 48
+    },
+    {
+     "date": "2026-12-23",
      "score": 48
     }
    ]
@@ -3449,6 +3588,10 @@
     },
     {
      "date": "2026-12-22",
+     "score": 43
+    },
+    {
+     "date": "2026-12-23",
      "score": 43
     }
    ],
@@ -3735,6 +3878,10 @@
     {
      "date": "2026-12-22",
      "score": 29
+    },
+    {
+     "date": "2026-12-23",
+     "score": 29
     }
    ],
    "milestones": [
@@ -3849,15 +3996,6 @@
  ],
  "deadlines": [
   {
-   "project": "TermiX",
-   "title": "TermiX Kaito campaign closes Tue Dec 22",
-   "date": "2026-12-22T23:59:00-05:00",
-   "all_day": true,
-   "type": "campaign",
-   "theme": "AI",
-   "url": "https://www.agent.family"
-  },
-  {
    "project": "Axis Robotics",
    "title": "Weekly AXIS reward settlement (Season 2, hub.axisrobotics.ai) Sat Dec 26 5:00 AM ET (expected weekly)",
    "date": "2026-12-26T05:00:00-05:00",
@@ -3922,6 +4060,14 @@
    "type": "security",
    "theme": "AI",
    "url": "https://www.agent.family"
+  },
+  {
+   "project": "Bitcoin Quantum",
+   "title": "Mainnet launch targeted for Q1 2027 after Quarkslab external audit (no exact date; testnet v0.6.0 live)",
+   "date": null,
+   "type": "mainnet",
+   "theme": "Quantum",
+   "url": "https://bitcoinquantum.com"
   }
  ],
  "rejections": [
@@ -3951,6 +4097,13 @@
   }
  ],
  "prelaunch_updates": [
+  {
+   "project": "Bitcoin Quantum",
+   "theme": "Quantum",
+   "note": "NEW WATCH 61: Dilithium5 (ML-DSA-87) Bitcoin fork by BTQ Technologies (NASDAQ: BTQ); Quarkslab audit complete, targeting Q1 2027 mainnet (testnet v0.6.0 live).",
+   "date": "2026-12-23",
+   "url": "https://bitcoinquantum.com"
+  },
   {
    "project": "GenLayer",
    "theme": "AI",
@@ -4022,65 +4175,58 @@
    "at": "2026-12-20T05:50:00-05:00",
    "text": "Added at WATCH 63. Official: ALLOX TGE no earlier than Q1 2027 after reviewing market conditions with partners and backers. Live AI portfolio app, CertiK audit, published tokenomics (team 12-month cliff).",
    "url": "https://x.com/alloxdotai/status/2134602395145449859"
-  },
-  {
-   "project": "X Pay",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-19T04:04:58-05:00",
-   "text": "Official X Article: updated MiCA white paper with updated tokenomics, allocation and vesting planned for Dec 27 or 28, 2026; final TGE schedule via official channels. 48 PROVISIONAL holds.",
-   "url": "https://x.com/xpayllc/status/2134213389589328120"
   }
  ],
  "digest": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "top3": [
    {
-    "name": "AntSeed (ANTS)",
-    "why": "HIGH PRIORITY 81 holds. Published weekly ANTS emission breakdown (5M/wk scheduled, 9% reaching circulation today; first halving Apr 6, 2028) and hosted Colony X Space.",
-    "url": "https://antseed.com",
-    "website": "https://antseed.com",
-    "logo": "logos/antseed.png"
-   },
-   {
     "name": "GenLayer (GEN)",
-    "why": "WATCH 69 holds. Collective Memory migrating to GenLayer (live X Space Dec 22 10:30 AM ET) and launched onchain AI formal verification test across 180 Wasm runtime bricks.",
+    "why": "Score 69→71 WATCH (+2 Liquidity). Upbit listed GEN (BTC & USDT markets) live today Dec 23 4:30 AM ET (18:30 KST); still needs a public core audit to cross HIGH PRIORITY.",
     "url": "https://www.genlayer.com",
     "website": "https://www.genlayer.com",
     "logo": "logos/genlayer.png"
    },
    {
-    "name": "Quantus (QTC)",
-    "why": "WATCH 65 holds. QTC went live on gmgn.ai (Solana via Sunrise/NEAR Intents, bridging to Quantus wallet for post-quantum privacy); still awaiting a tier-1 CEX or external audit.",
-    "url": "https://www.quantus.com",
-    "website": "https://www.quantus.com",
-    "logo": "logos/quantus.png"
+    "name": "Bitcoin Quantum (BTQ)",
+    "why": "NEW WATCH 61 (Quantum). Built by NASDAQ-listed BTQ Technologies; Dilithium5 (ML-DSA-87) Bitcoin fork completed Quarkslab external audit and targets Q1 2027 mainnet.",
+    "url": "https://bitcoinquantum.com",
+    "website": "https://bitcoinquantum.com",
+    "logo": "logos/bitcoin-quantum.png"
+   },
+   {
+    "name": "NeoSoul (DNA)",
+    "why": "Score 58→59 WATCH (+1 Liquidity). Upbit listed DNA (BTC & USDT markets) live today Dec 23 4:30 AM ET (18:30 KST), alongside NeoTrade Cards Chrome extension with Renaiss.",
+    "url": "https://neosoul.ai",
+    "website": "https://neosoul.ai",
+    "logo": "logos/neosoul.png"
    }
   ],
   "ai": [
-   "AntSeed (81 HIGH): published ANTS emission breakdown (5M/wk scheduled, 9% circulating today; first halving Apr 6, 2028) and hosted Colony X Space.",
-   "GenLayer (69 WATCH): Collective Memory migrating to GenLayer (live X Space today 10:30 AM ET); testing onchain AI formal verification across 180 Wasm runtime bricks.",
-   "Teneo Protocol (51 PROVISIONAL): confirmed >20% of $TENEO set aside for community rewards, Epoch 1 snapshot done, pre-TGE Epoch live; Axis Robotics (57) testing dual-agent hardware sorting; TermiX (29 PROVISIONAL) Kaito campaign closes TODAY (Tue Dec 22).",
-   "Rejected: Quadra (QUADRA, 41) — Base onchain app/launchpad listed on KCEX Dec 22, but solo pseudonymous founder, no VCs, zero independent audit, manual treasury buybacks."
+   "GenLayer (69→71 WATCH) & NeoSoul (58→59 WATCH): Upbit listed both GEN and DNA (BTC & USDT markets) live today Dec 23 4:30 AM ET (18:30 KST). GenLayer still lacks a public core audit; NeoSoul still lacks an audit and second named co-founder.",
+   "AntSeed (81 HIGH): AIP-7 went live for fair staking-weighted rewards distribution; TensorFold builder @ashxhart joined as core contributor with sponsorship (X Space Dec 23 9:00 AM ET).",
+   "AlloX (63 WATCH) partnered with Renaiss for onchain PSA-graded collectibles; X Pay (48 PROVISIONAL) launched in Grok Build for x402 payments on Base/BNB Chain ahead of Sun Dec 27 / Mon Dec 28 MiCA tokenomics.",
+   "Axis Robotics (57 WATCH): Weekly AXIS settlement deadline Sat Dec 26 5:00 AM ET (within 72h). TermiX Kaito campaign closed yesterday (Dec 22). Radar: 0G Labs crossed 1T AI tokens on 0G Compute; Orbio.so (launched Aug 31 on Robinhood Chain, outside 2-week window) trending on CoinGecko."
   ],
   "quantum": [
-   "Quantus (65 WATCH): QTC live on gmgn.ai (Solana via Sunrise/NEAR Intents, bridging to Quantus wallet); Verona (66 WATCH) detailed Rasetti ML-DSA-65 signed session tokens; Quip Network (62 WATCH) FIPS audit results still pending.",
-   "Rejected: InterLink (ITL/ITLG, 38) — added to CertiK's Post-Quantum Migration Tracker (Dec 21), but no PQ signatures live on mainnet (Devnet planned Jan 2027), no PQ core audit, and dual-token mobile mining model; Edgenet (unscored, hard red flag auto-reject — pump.fun meme launchpad).",
-   "Radar: QMS Network opened public RPC testing on Testnet 2 (hybrid ML-DSA-44 + Ed25519; no token); Soqucoin released Core 2.7.0 (atomic swaps from block 131,000); Bitrue listed FHE (Mind Network) and NAORIS (Naoris remains rejected — @NaorisProtocol still suspended)."
+   "NEW WATCH — Bitcoin Quantum (BTQ, 61): BTQ Technologies' (NASDAQ: BTQ) Dilithium5 (ML-DSA-87) Bitcoin fork completed external security audit by Quarkslab (Airbus subsidiary) and targets Q1 2027 mainnet (21M cap, 1-min blocks, 8 MB weight).",
+   "Verona (66 WATCH): Rasetti went live on Verona mainnet Dec 22 — ML-DSA-65 signed session tokens for Verona apps.",
+   "Quantus (65 WATCH) published live Roadmap and highlighted formally verified ZK circuits alongside Anthropic's ML-DSA proof; Quip Network (62 WATCH) FIPS audit results still pending.",
+   "Radar: United Stables (U) completed quantum-resistant transfer tests on BNB Chain testnet (Dec 23); Quantum Chain ($Q, mainnet Dec 2024) signed MoU with AUDC on quantum-secure stablecoins (Dec 23)."
   ]
  },
  "report": {
-  "updated": "2026-12-22T07:38:49-05:00",
-  "intro": "Morning sweep for Tuesday, Dec 22, 2026 (ET). No new HIGH PRIORITY alerts or verdict changes across the 15-project watchlist. Three items evaluated and rejected today: Quadra (41, AI), InterLink (38, Quantum), and Edgenet (hard red flag auto-reject, Quantum). Next 72h deadline: TermiX Kaito campaign closes TODAY, Tue Dec 22.",
+  "updated": "2026-12-23T07:45:00-05:00",
+  "intro": "Morning sweep for Wednesday, Dec 23, 2026 (ET). 0 new HIGH PRIORITY alerts (0 of 3 daily cap). Two watchlist liquidity upgrades on today's Upbit BTC/USDT listings (GenLayer 69→71 WATCH, NeoSoul 58→59 WATCH) and one new Quantum watchlist addition: Bitcoin Quantum (BTQ, 61 WATCH, Q1 2027 mainnet target after Quarkslab audit).",
   "snapshots": "Prices: CoinGecko, refreshed hourly by the desk (each row shows its own Updated time). Research: official sites, whitepapers, and X accounts, Kraken Launch, Sonar by Echo, GitHub, and independent outlets.",
   "disclaimer": "The Oracle never connects wallets, signs, or trades. Scores measure disclosure and evidence, not price.",
   "takeaways": [
-   "No verdict or score changes across all 15 watchlist projects (2 HIGH, 13 WATCH; 0 of 3 HIGH PRIORITY alerts used).",
-   "AntSeed (81 HIGH) detailed its weekly ANTS emission flow (9% of 5M/wk reaching circulation today); GenLayer (69) added Collective Memory migration and Wasm formal-verification benchmarks.",
-   "Quantus (65) listed on gmgn.ai via Sunrise/NEAR Intents; Teneo (51 PROVISIONAL) confirmed >20% community reward allocation and Epoch 1 snapshot completion.",
-   "Rejected today: Quadra (QUADRA, AI, 41), InterLink (ITL/ITLG, Quantum, 38), and Edgenet (Quantum, hard red flag auto-reject). Deadline today (Tue Dec 22): TermiX Kaito campaign closes."
+   "GenLayer (69→71) and NeoSoul (58→59) both gained tier-1 Korean liquidity on Upbit (BTC & USDT markets live Dec 23 4:30 AM ET); both remain WATCH pending core audits.",
+   "Bitcoin Quantum (61 WATCH) expands Quantum niche coverage: NASDAQ-listed BTQ Technologies' Dilithium5 Bitcoin fork cleared Quarkslab external audit and targets Q1 2027 mainnet.",
+   "Verona shipped Rasetti (ML-DSA-65 session tokens) to mainnet; AntSeed shipped AIP-7 staking-weighted rewards.",
+   "Next 72h deadline: Axis Robotics weekly AXIS reward settlement Sat Dec 26 5:00 AM ET (X Pay MiCA tokenomics follows Sun Dec 27 / Mon Dec 28)."
   ]
  },
- "sweep": "sweeps/2026-12-22.md",
- "prices_updated": "2026-12-23T03:07:22-05:00"
+ "sweep": "sweeps/2026-12-23.md",
+ "prices_updated": "2026-12-23T07:39:13-05:00"
 }
