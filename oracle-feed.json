@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-23T07:45:01-05:00",
+ "generated_at": "2026-12-24T07:32:43-05:00",
  "updated": "2026-12-23T07:45:01-05:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-12-23T07:45:00-05:00",
-  "next_scan": "2026-12-24T07:30:00-05:00",
+  "last_scan": "2026-12-24T07:32:43-05:00",
+  "next_scan": "2026-12-25T07:30:00-05:00",
   "alerts_used_today": 0,
   "alert_cap": 3,
-  "x_reads_left_today": 993,
+  "x_reads_left_today": 986,
   "activity": [
-   "Re-checked all 15 watchlist projects + added 1 new Quantum WATCH (Bitcoin Quantum, 61); 0 of 3 HIGH PRIORITY alerts used",
-   "GenLayer (69→71 WATCH) & NeoSoul (58→59 WATCH): Upbit listed both GEN and DNA (BTC & USDT markets) live today Dec 23 4:30 AM ET (18:30 KST)",
-   "NEW WATCH: Bitcoin Quantum (BTQ, 61, Quantum) — BTQ Technologies (NASDAQ: BTQ) Dilithium5 Bitcoin fork completed Quarkslab audit; targets Q1 2027 mainnet",
-   "Verona (66 WATCH): Rasetti ML-DSA-65 signed session tokens live on mainnet; AntSeed (81 HIGH): AIP-7 staking-weighted rewards live + TensorFold core contributor",
-   "Quantus (65 WATCH) published live Roadmap; X Pay (48 PROV) live in Grok Build for x402 payments ahead of Dec 27/28 MiCA tokenomics"
+   "Re-checked all 16 watchlist projects across AI and Quantum niches; 0 new HIGH PRIORITY alerts (0 of 3 daily cap) and 0 verdict/score changes",
+   "GenLayer (71 WATCH): Season 2 / The Chamber staking tiers live (Dec 23); confirmed GEN live on Upbit BTC/USDT",
+   "Quip Network (62 WATCH): free Quantum Echoes reveals through Jan 31 (Dec 23); third-party FIPS audit results still pending",
+   "Quantum radar: Brale launched Nx (ML-DSA-87 stablecoin clearing, no token); ZKsync Era activated PQ proofs; X Layer added PQ verification",
+   "AI triage: Ozak AI (OZ) auto-REJECT (website presale, delayed undated TGE, paid-PR heavy); Shbeeb Coin & NeuralBlock logged as experimental PoW-AI radar"
   ],
   "note": "Airdrop Bot (Tue Dec 22, 8:17 AM CT = 9:17 AM ET check): today's sign-in is not counted. The wallet shows connected on the points page, but the account is still locked behind the Quip Account Passphrase and wallet sign-in approval. Daily sign-ins are logged through Dec 10, and none from Dec 11 to Dec 22. 30 Quip Activity Points, activity rank #25,759 (was #25,753 on Dec 21). Weekly points, streak and cutoff aren't shown. Unlocking is still pending. Paper swaps (+1, up to 5/day) need a v1.0.0+ Base account; this account is on Ethereum, and they aren't started. Historical Quests 381 QP (ended Nov 2) remain separate, reward to be announced. No new campaigns. No verified token entitlement or rollover. Keep the daily login going once the account is unlocked."
  },
- "snapshot_note": "Sweep Dec 23 · 2 HIGH · 14 WATCH (NEW: Bitcoin Quantum 61) · GenLayer 69→71 & NeoSoul 58→59 on Upbit listing · Verona Rasetti live · AntSeed AIP-7",
+ "snapshot_note": "Sweep Dec 24 · 2 HIGH · 14 WATCH · 0 new alerts / 0 verdict changes · Next 72h: Axis Robotics Sat Dec 26 5 AM ET, X Pay MiCA tokenomics Sun Dec 27/28",
  "alerts_used_today": 0,
  "alert_cap": 3,
  "alerts": [
@@ -208,11 +208,11 @@
    "website": "https://antseed.com",
    "logo": "logos/antseed.png",
    "cg_id": "antseed",
-   "price": 0.372114,
-   "market_cap": 15819786,
-   "volume_24h": 536398,
-   "price_updated": "2026-12-23T21:07:10-05:00",
-   "last_update": "2026-12-23T21:07:10-05:00",
+   "price": 0.420035,
+   "market_cap": 17957110,
+   "volume_24h": 2056965,
+   "price_updated": "2026-12-24T07:32:47-05:00",
+   "last_update": "2026-12-24T07:32:47-05:00",
    "chain": "Base (chain ID 8453)",
    "dex_route": "Uniswap V3 / Aerodrome Slipstream (Base)",
    "contract": "0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263",
@@ -351,11 +351,11 @@
    "upgrade_if": "Official post-mortem on the Dec 11-13 block-production delay, a public audit of the core chain, and Korean-listing volume holding",
    "downgrade_if": "Another chain stall/exchange wallet pause, insider unlock/selling evidence, an exploit, a delisting, or price round-tripping below ~$0.03 on fading volume",
    "provisional": false,
-   "price": 0.02906397,
-   "market_cap": 52315154,
-   "volume_24h": 2093690,
-   "price_updated": "2026-12-23T21:07:10-05:00",
-   "last_update": "2026-12-23T21:07:10-05:00",
+   "price": 0.03141779,
+   "market_cap": 56552017,
+   "volume_24h": 23726113,
+   "price_updated": "2026-12-24T07:32:47-05:00",
+   "last_update": "2026-12-24T07:32:47-05:00",
    "cg_id": "ritual",
    "niche": "AI",
    "official_links": [
@@ -666,11 +666,11 @@
    "downgrade_if": "Heavy post-TGE dumping on thin volume, insider/airdrop unlock overhang, claim-portal phishing incidents, or a mainnet slip",
    "provisional": false,
    "cg_id": "genlayer",
-   "price": 0.02941566,
-   "market_cap": 19803796,
-   "volume_24h": 52111724,
-   "price_updated": "2026-12-23T21:07:10-05:00",
-   "last_update": "2026-12-23T21:07:10-05:00",
+   "price": 0.02811715,
+   "market_cap": 18929589,
+   "volume_24h": 47980007,
+   "price_updated": "2026-12-24T07:32:47-05:00",
+   "last_update": "2026-12-24T07:32:47-05:00",
    "niche": "AI",
    "official_links": [
     "https://www.genlayer.com",
@@ -954,11 +954,11 @@
    "upgrade_if": "Upbit/KRW volume holds and deepens, validator-key migration ships, or a public audit of the v32 PQ code",
    "downgrade_if": "Volume fades back to ~$0.2M/day after the listing pop, upgrade bugs, or the classical-key path stays the default",
    "provisional": false,
-   "price": 0.084028,
-   "market_cap": 10602812,
-   "volume_24h": 436687,
-   "price_updated": "2026-12-23T21:07:10-05:00",
-   "last_update": "2026-12-23T21:07:10-05:00",
+   "price": 0.085116,
+   "market_cap": 10740097,
+   "volume_24h": 270970,
+   "price_updated": "2026-12-24T07:32:47-05:00",
+   "last_update": "2026-12-24T07:32:47-05:00",
    "cg_id": "verona",
    "niche": "Quantum",
    "official_links": [
@@ -1248,11 +1248,11 @@
    "upgrade_if": "Audit published or a tier-1 CEX listing; volume holding well above pre-Dec 2 levels",
    "downgrade_if": "Premine unlock pressure or mining centralisation",
    "provisional": false,
-   "price": 15.67,
-   "market_cap": 6534797,
-   "volume_24h": 562219,
-   "price_updated": "2026-12-23T21:07:10-05:00",
-   "last_update": "2026-12-23T21:07:10-05:00",
+   "price": 17.02,
+   "market_cap": 7111991,
+   "volume_24h": 645787,
+   "price_updated": "2026-12-24T07:32:47-05:00",
+   "last_update": "2026-12-24T07:32:47-05:00",
    "cg_id": "quantus",
    "niche": "Quantum",
    "official_links": [
@@ -1634,11 +1634,11 @@
    "cg_id": "pieverse",
    "chain": "BNB Smart Chain & Ethereum",
    "contract": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-   "price": 4.04,
-   "market_cap": 1117513771,
-   "volume_24h": 19375975,
-   "price_updated": "2026-12-23T21:07:10-05:00",
-   "last_update": "2026-12-23T21:07:10-05:00",
+   "price": 4.06,
+   "market_cap": 1121250579,
+   "volume_24h": 12940497,
+   "price_updated": "2026-12-24T07:32:47-05:00",
+   "last_update": "2026-12-24T07:32:47-05:00",
    "next_milestone": "Deferred insider/foundation unlock tranches resume Sun Feb 14, 2027 (Pieverse Foundation, Dec 14); PawPilot First Flight paper-trading campaign live",
    "milestone_date": "2027-02-14T23:59:00-05:00",
    "dex_route": "PancakeSwap Infinity CLMM (BSC)",
@@ -2275,11 +2275,11 @@
    "upgrade_if": "Named team and an audit",
    "downgrade_if": "Revenue claims fail independent checks",
    "provisional": false,
-   "price": 0.142778,
-   "market_cap": 18561194,
-   "volume_24h": 13174535,
-   "price_updated": "2026-12-23T21:07:10-05:00",
-   "last_update": "2026-12-23T21:07:10-05:00",
+   "price": 0.127937,
+   "market_cap": 16631770,
+   "volume_24h": 8799650,
+   "price_updated": "2026-12-24T07:32:47-05:00",
+   "last_update": "2026-12-24T07:32:47-05:00",
    "cg_id": "neosoul",
    "niche": "AI",
    "official_links": [
@@ -2569,11 +2569,11 @@
    "upgrade_if": "Independent confirmation of who sold and a named team",
    "downgrade_if": "Evidence the sellers were insiders",
    "provisional": false,
-   "price": 0.065411,
-   "market_cap": 10792743,
-   "volume_24h": 11136868,
-   "price_updated": "2026-12-23T21:07:10-05:00",
-   "last_update": "2026-12-23T21:07:10-05:00",
+   "price": 0.067882,
+   "market_cap": 11200596,
+   "volume_24h": 10341743,
+   "price_updated": "2026-12-24T07:32:47-05:00",
+   "last_update": "2026-12-24T07:32:47-05:00",
    "cg_id": "axis-robotics",
    "niche": "AI",
    "official_links": [
@@ -3633,7 +3633,7 @@
     "red_flag_pool": 2
    },
    "website": "https://www.agent.family",
-   "next_milestone": "Official (Sat Dec 12): all verified Dec 6 claims reimbursed 100% (self-reported); Quant still suspended. Kaito campaign to Tue Dec 22; TGE date unpublished",
+   "next_milestone": "Official (Sat Dec 12): all verified Dec 6 claims reimbursed 100% (self-reported); Quant still suspended. x402 Christmas Challenge on BNB Chain Dec 25 – Jan 8 (1M TP); TGE date unpublished",
    "milestone_date": null,
    "dex_route": "",
    "chain": "BNB Chain (product)",
@@ -4072,6 +4072,14 @@
  ],
  "rejections": [
   {
+   "name": "Ozak AI (OZ)",
+   "theme": "AI",
+   "score": "unscored",
+   "reason": "Auto-REJECT (hard red flag: website presale with paid PR/KOL marketing): $7.65M website community sale with zero VC backing, TGE pushed to Q1 2027 with no tier-1 exchange announced, and active fake-presale phishing emails targeting buyers.",
+   "at": "2026-12-24T07:32:43-05:00",
+   "link": "https://docs.ozak.ai/token"
+  },
+  {
    "name": "Quadra (QUADRA)",
    "theme": "AI",
    "score": 41,
@@ -4097,6 +4105,38 @@
   }
  ],
  "prelaunch_updates": [
+  {
+   "project": "GenLayer",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-23T07:55:14-05:00",
+   "text": "Season 2 / The Chamber staking tiers live on Portal (Staking Points + tier multiplier until mainnet) alongside Upbit BTC/USDT listing. 71 WATCH holds.",
+   "url": "https://x.com/GenLayer"
+  },
+  {
+   "project": "Quip Network",
+   "theme": "Quantum",
+   "source_type": "official",
+   "at": "2026-12-23T16:56:49-05:00",
+   "text": "Gas + QVRF fees waived for Quantum Echoes reveals through Jan 31; third-party FIPS audit results still pending. 62 WATCH holds.",
+   "url": "https://x.com/quipnetwork"
+  },
+  {
+   "project": "TermiX",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-24T07:00:02-05:00",
+   "text": "Kaito campaign ended Dec 22; launched x402 Christmas Challenge on BNB Chain (Dec 25 – Jan 8, 1M TP prize pool). 29 PROVISIONAL holds.",
+   "url": "https://x.com/termix_ai"
+  },
+  {
+   "project": "Dataline",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-24T04:13:04-05:00",
+   "text": "Holiday teaser '$DAT.status: coming_soon'; Uniswap CCA sale date and tokenomics remain unpublished. 43 PROVISIONAL holds.",
+   "url": "https://x.com/DatalineAI"
+  },
   {
    "project": "Bitcoin Quantum",
    "theme": "Quantum",
@@ -4159,74 +4199,57 @@
    "at": "2026-12-21T02:59:28-05:00",
    "text": "Self-announced approval of XPAY Enterprise Payments Agent and x402 Connector for the IBM Marketplace; updated MiCA white paper with full tokenomics still due Dec 27/28. 48 PROVISIONAL holds.",
    "url": "https://x.com/xpayllc/status/2134921682905116885"
-  },
-  {
-   "project": "Axis Robotics",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-20T22:00:07-05:00",
-   "text": "Axis Open Ecosystem external robot training platform went live: external GPU compute providers can train robot policies on Axis-defined tasks for independent evaluation. 57 WATCH holds.",
-   "url": "https://x.com/axisrobotics/status/2134846345827832289"
-  },
-  {
-   "project": "AlloX",
-   "theme": "AI",
-   "source_type": "official",
-   "at": "2026-12-20T05:50:00-05:00",
-   "text": "Added at WATCH 63. Official: ALLOX TGE no earlier than Q1 2027 after reviewing market conditions with partners and backers. Live AI portfolio app, CertiK audit, published tokenomics (team 12-month cliff).",
-   "url": "https://x.com/alloxdotai/status/2134602395145449859"
   }
  ],
  "digest": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "top3": [
    {
     "name": "GenLayer (GEN)",
-    "why": "Score 69→71 WATCH (+2 Liquidity). Upbit listed GEN (BTC & USDT markets) live today Dec 23 4:30 AM ET (18:30 KST); still needs a public core audit to cross HIGH PRIORITY.",
+    "why": "Score 71 WATCH. Season 2 / The Chamber staking tiers went live (Dec 23) following yesterday's Upbit BTC/USDT spot listing; still needs a public core audit to cross HIGH PRIORITY.",
     "url": "https://www.genlayer.com",
     "website": "https://www.genlayer.com",
     "logo": "logos/genlayer.png"
    },
    {
     "name": "Bitcoin Quantum (BTQ)",
-    "why": "NEW WATCH 61 (Quantum). Built by NASDAQ-listed BTQ Technologies; Dilithium5 (ML-DSA-87) Bitcoin fork completed Quarkslab external audit and targets Q1 2027 mainnet.",
+    "why": "Score 61 WATCH (Quantum). Built by NASDAQ-listed BTQ Technologies; Dilithium5 (ML-DSA-87) Bitcoin fork completed Quarkslab external audit and targets Q1 2027 mainnet.",
     "url": "https://bitcoinquantum.com",
     "website": "https://bitcoinquantum.com",
     "logo": "logos/bitcoin-quantum.png"
    },
    {
-    "name": "NeoSoul (DNA)",
-    "why": "Score 58→59 WATCH (+1 Liquidity). Upbit listed DNA (BTC & USDT markets) live today Dec 23 4:30 AM ET (18:30 KST), alongside NeoTrade Cards Chrome extension with Renaiss.",
-    "url": "https://neosoul.ai",
-    "website": "https://neosoul.ai",
-    "logo": "logos/neosoul.png"
+    "name": "X Pay (XPAY)",
+    "why": "Score 48 WATCH (PROVISIONAL). Live in Grok Build for x402 payments on Base/BNB Chain; updated MiCA white paper with full XPAY tokenomics and vesting planned Sun Dec 27 / Mon Dec 28.",
+    "url": "https://x-pay.llc",
+    "website": "https://x-pay.llc",
+    "logo": "logos/x-pay.png"
    }
   ],
   "ai": [
-   "GenLayer (69→71 WATCH) & NeoSoul (58→59 WATCH): Upbit listed both GEN and DNA (BTC & USDT markets) live today Dec 23 4:30 AM ET (18:30 KST). GenLayer still lacks a public core audit; NeoSoul still lacks an audit and second named co-founder.",
-   "AntSeed (81 HIGH): AIP-7 went live for fair staking-weighted rewards distribution; TensorFold builder @ashxhart joined as core contributor with sponsorship (X Space Dec 23 9:00 AM ET).",
-   "AlloX (63 WATCH) partnered with Renaiss for onchain PSA-graded collectibles; X Pay (48 PROVISIONAL) launched in Grok Build for x402 payments on Base/BNB Chain ahead of Sun Dec 27 / Mon Dec 28 MiCA tokenomics.",
-   "Axis Robotics (57 WATCH): Weekly AXIS settlement deadline Sat Dec 26 5:00 AM ET (within 72h). TermiX Kaito campaign closed yesterday (Dec 22). Radar: 0G Labs crossed 1T AI tokens on 0G Compute; Orbio.so (launched Aug 31 on Robinhood Chain, outside 2-week window) trending on CoinGecko."
+   "Quiet Christmas Eve across AI watchlist: 0 score or verdict changes. GenLayer (71 WATCH) launched Season 2 / The Chamber staking tiers (Dec 23) alongside its Upbit BTC/USDT listing.",
+   "Dataline (43 PROVISIONAL) teased '$DAT.status: coming_soon' (Dec 24) with no date or tokenomics yet; TermiX (29 PROVISIONAL) ended its Kaito campaign (Dec 22) and opened the x402 Christmas Challenge on BNB Chain (Dec 25 – Jan 8, 1M TP).",
+   "NeoSoul (59 WATCH) is sponsoring Beyond Crypto Cycles in KL (Sat Dec 26); Axis Robotics (57 WATCH) next weekly AXIS reward settlement is Sat Dec 26 5:00 AM ET.",
+   "Triage: Ozak AI ($OZ) auto-REJECT on hard red flags ($7.65M website presale, zero VC, TGE pushed to Q1 2027, fake-presale phishing active); CoinDesk-covered Bitcointalk PoW-for-AI experiments Shbeeb Coin and NeuralBlock logged as RADAR (anon devs, no audit/venues)."
   ],
   "quantum": [
-   "NEW WATCH — Bitcoin Quantum (BTQ, 61): BTQ Technologies' (NASDAQ: BTQ) Dilithium5 (ML-DSA-87) Bitcoin fork completed external security audit by Quarkslab (Airbus subsidiary) and targets Q1 2027 mainnet (21M cap, 1-min blocks, 8 MB weight).",
-   "Verona (66 WATCH): Rasetti went live on Verona mainnet Dec 22 — ML-DSA-65 signed session tokens for Verona apps.",
-   "Quantus (65 WATCH) published live Roadmap and highlighted formally verified ZK circuits alongside Anthropic's ML-DSA proof; Quip Network (62 WATCH) FIPS audit results still pending.",
-   "Radar: United Stables (U) completed quantum-resistant transfer tests on BNB Chain testnet (Dec 23); Quantum Chain ($Q, mainnet Dec 2024) signed MoU with AUDC on quantum-secure stablecoins (Dec 23)."
+   "Brale launched Nx (Dec 24), a post-quantum stablecoin clearing/settlement protocol using NIST ML-DSA-87 across 30 chains via the Brale API — explicitly no token and no validator incentives (RADAR).",
+   "Major-chain PQ progress (RADAR, existing chains): ZKsync Era activated Boojum & Airbender Prime post-quantum proofs on mainnet (default signing still ECDSA); OKX's X Layer added PQ signature verification to mainnet (Dec 23); ASI Alliance published its Dec 21 ML-DSA/ML-KEM paper for ASI Chain.",
+   "Quip Network (62 WATCH) waived gas + QVRF fees for Quantum Echoes reveals through Jan 31 (Dec 23); third-party FIPS audit results remain pending. Verona (66), Quantus (65), and Bitcoin Quantum (61) hold steady."
   ]
  },
  "report": {
-  "updated": "2026-12-23T07:45:00-05:00",
-  "intro": "Morning sweep for Wednesday, Dec 23, 2026 (ET). 0 new HIGH PRIORITY alerts (0 of 3 daily cap). Two watchlist liquidity upgrades on today's Upbit BTC/USDT listings (GenLayer 69→71 WATCH, NeoSoul 58→59 WATCH) and one new Quantum watchlist addition: Bitcoin Quantum (BTQ, 61 WATCH, Q1 2027 mainnet target after Quarkslab audit).",
+  "updated": "2026-12-24T07:32:43-05:00",
+  "intro": "Morning sweep for Thursday, Dec 24, 2026 (ET). Quiet Christmas Eve across both niches: 0 new HIGH PRIORITY alerts (0 of 3 daily cap), 0 verdict changes, and 0 score changes across all 16 watchlist projects. Logged 1 new AI rejection (Ozak AI) and 5 ecosystem radar items (Brale Nx, ZKsync Era PQ proofs, X Layer PQ verification, ASI Chain PQ paper, Shbeeb Coin / NeuralBlock).",
   "snapshots": "Prices: CoinGecko, refreshed hourly by the desk (each row shows its own Updated time). Research: official sites, whitepapers, and X accounts, Kraken Launch, Sonar by Echo, GitHub, and independent outlets.",
   "disclaimer": "The Oracle never connects wallets, signs, or trades. Scores measure disclosure and evidence, not price.",
   "takeaways": [
-   "GenLayer (69→71) and NeoSoul (58→59) both gained tier-1 Korean liquidity on Upbit (BTC & USDT markets live Dec 23 4:30 AM ET); both remain WATCH pending core audits.",
-   "Bitcoin Quantum (61 WATCH) expands Quantum niche coverage: NASDAQ-listed BTQ Technologies' Dilithium5 Bitcoin fork cleared Quarkslab external audit and targets Q1 2027 mainnet.",
-   "Verona shipped Rasetti (ML-DSA-65 session tokens) to mainnet; AntSeed shipped AIP-7 staking-weighted rewards.",
-   "Next 72h deadline: Axis Robotics weekly AXIS reward settlement Sat Dec 26 5:00 AM ET (X Pay MiCA tokenomics follows Sun Dec 27 / Mon Dec 28)."
+   "All 16 watchlist projects (2 HIGH PRIORITY, 14 WATCH) hold their scores and verdicts; GenLayer (71) opened Season 2 staking tiers and Quip Network (62) waived Quantum Echoes reveal fees through Jan 31.",
+   "Post-quantum infrastructure momentum continues without new investable tokens today: Brale Nx (ML-DSA-87 stablecoin clearing, no token), ZKsync Era PQ proofs, and X Layer PQ signature verification.",
+   "Ozak AI (OZ) auto-REJECT on website presale / paid-PR red flags; experimental Bitcointalk AI-PoW chains Shbeeb Coin and NeuralBlock logged as RADAR.",
+   "Next 72h deadlines: Axis Robotics weekly AXIS reward settlement Sat Dec 26 5:00 AM ET; X Pay updated MiCA white paper with full tokenomics planned Sun Dec 27 / Mon Dec 28."
   ]
  },
  "sweep": "sweeps/2026-12-23.md",
- "prices_updated": "2026-12-23T21:07:10-05:00"
+ "prices_updated": "2026-12-24T07:32:47-05:00"
 }
