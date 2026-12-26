@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-25T07:36:57-05:00",
- "updated": "2026-12-25T07:36:57-05:00",
+ "generated_at": "2026-12-26T07:35:00-05:00",
+ "updated": "2026-12-26T07:35:00-05:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-12-25T07:35:00-05:00",
-  "next_scan": "2026-12-26T07:30:00-05:00",
+  "last_scan": "2026-12-26T07:35:00-05:00",
+  "next_scan": "2026-12-27T07:30:00-05:00",
   "alerts_used_today": 0,
   "alert_cap": 3,
-  "x_reads_left_today": 991,
+  "x_reads_left_today": 989,
   "activity": [
-   "Re-checked all 16 watchlist projects across AI and Quantum niches on Christmas Day; 0 new HIGH PRIORITY alerts (0 of 3 daily cap) and 0 verdict/score changes",
-   "AntSeed (81 HIGH): record $145k paid AI usage week (+39% vs prior best epoch, Dec 24) and ANTS live on KyberNetwork (Dec 25)",
-   "GenLayer (71 WATCH): MEXC listed GEN in Assessment Zone (Dec 25) following Upbit BTC/USDT listing; public core audit still needed for HIGH",
-   "Quantus (65 WATCH): QTC tradable on Backpack Onchain (Solana via Sunrise / NEAR Intents, Dec 24); Teneo (51 PROVISIONAL): Kraken Launch allocations finalized ($3.1M+ pledged, Dec 24)",
-   "Quantum radar (existing chains): Injective submitted IIP-729 for Frontier ML-DSA-65 testnet (Dec 24); IoTeX merged five PQ proposals (IIP-63–67) targeting Mar 2027 mainnet; Algorand demoed ML-DSA/Falcon on FNet"
+   "Re-checked all 16 watchlist projects + scanned AI and Quantum niches; 0 new HIGH PRIORITY alerts (0 of 3 daily cap) and 0 verdict changes on existing items",
+   "NEW WATCH (PROVISIONAL): VPERP (VPERP — Quantum, pre-launch, Score 31) — native post-quantum L1 perp DEX (VCore) with live public testnet (Dec 18), CertiK PQC Tracker listing, and Mainnet Closed Alpha targeted Jan 2027; tokenomics unpublished & $15M round investors undisclosed",
+   "AntSeed (81 HIGH): Epoch 36 burn destroyed 1,511,769 ANTS (~$906k; 22.62M burned to date) and x402 USDC top-ups went live on Base (Dec 25)",
+   "X Pay (48 PROVISIONAL): SDK live on npm (Dec 26); updated MiCA white paper with full XPAY tokenomics/vesting due Sun Dec 27 / Mon Dec 28 (<48h)",
+   "REJECT: ColdSeal (CSEAL — Quantum) — devnet-only Solana perp test with micro-cap token (~81 holders) and post-quantum keys not yet integrated; Quantum radar: Sei Labs Axion Rust client hit ~265k TPS with PQC across 40 validators"
   ],
   "note": "Airdrop Bot (Thu Dec 24, 8:13 AM CT = 9:13 AM ET check): today's sign-in is not counted. The account is still locked behind the Quip Account Passphrase. The accounts page showed Connect Wallet and Create New Account, with no passphrase prompt today. Daily sign-ins are logged through Dec 10, and none from Dec 11 to Dec 24. 30 Quip Activity Points, activity rank #25,779 (was #25,768 on Dec 23). Weekly points, streak and gap aren't shown. The leaderboard's rank 50 is at 17,128 QP, and no airdrop cutoff is stated. Unlocking is still pending. Paper swaps (+1, up to 5/day) need a v1.0.0+ Base account; this account is on Ethereum, and they aren't started. Historical Quests 381 QP (ended Nov 2) remain separate, reward to be announced. No new campaigns. No verified token entitlement or rollover. Keep the daily login going once the account is unlocked."
  },
- "snapshot_note": "Sweep Dec 25 · 2 HIGH · 14 WATCH · 0 new alerts / 0 verdict changes · Next 72h: Axis Robotics Sat Dec 26 5 AM ET, X Pay MiCA tokenomics Sun Dec 27/28",
+ "snapshot_note": "Sweep Dec 26 · 2 HIGH · 15 WATCH · 0 new alerts · +1 WATCH (PROVISIONAL): VPERP (31, Quantum) · Next 72h: X Pay MiCA tokenomics Sun Dec 27/28",
  "alerts_used_today": 0,
  "alert_cap": 3,
  "alerts": [
@@ -208,11 +208,11 @@
    "website": "https://antseed.com",
    "logo": "logos/antseed.png",
    "cg_id": "antseed",
-   "price": 0.62279,
-   "market_cap": 26663267,
-   "volume_24h": 3165230,
-   "price_updated": "2026-12-25T07:34:42-05:00",
-   "last_update": "2026-12-25T07:34:42-05:00",
+   "price": 0.507742,
+   "market_cap": 21781577,
+   "volume_24h": 2909177,
+   "price_updated": "2026-12-26T07:34:47-05:00",
+   "last_update": "2026-12-26T07:34:47-05:00",
    "chain": "Base (chain ID 8453)",
    "dex_route": "Uniswap V3 / Aerodrome Slipstream (Base)",
    "contract": "0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263",
@@ -262,7 +262,7 @@
     "https://antseed.com/blog/ants-transparency-disclosure/",
     "https://www.coingecko.com/en/coins/antseed"
    ],
-   "notes": "Dec 22–23: AIP-7 live on AntSeed (staking-weighted rewards fairness); @ashxhart (TensorFold) joined as core contributor with long-term sponsorship; X Space Dec 23 9:00 AM ET. Dec 20: crossed 50,000 total active users; Dec 21: paid usage on Mac Colony starting soon (phased rollout beginning with 20 M5 Ultra Mac Studios). Dec 18: Added at HIGH PRIORITY 81. Peer-to-peer AI inference marketplace on Base (USDC settlement, open-source GPL-3.0 repo Antseed/antseed with 212 stars and active commits). Co-founded by Amos Meiri (14 yrs in crypto, ex-Colu CEO); $2.4M round led by Spark Capital (with Collider, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice.ai) + $3.35M follow-on Foundation OTC ($5.75M total, both 12m lock-up + 24m linear vest). Public Sherlock audit finalized Dec 3 across 12 core contracts (all findings resolved/acknowledged). Spot live on Kraken Dec 8 + Bitvavo + Base DEXs; 1.04B hard cap, weekly epoch emissions, EU MiCA whitepaper. Impostor check PASS (Base contract 0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263 matches docs and CoinGecko; @Antseed linked from antseed.com). Key risk: modest 24h volume (~$367K total, ~$62K Kraken) and small ~$10.8M mcap. Dec 19: hit a new daily inference volume record of $19,242 on Dec 18; 4 free models (Qwen3.5 2B/9B, Qwen3.8 27B, GLM-5.3 Flash) running on Macs via Colony. 81 HIGH holds. Dec  Dec 24–25: record $145k paid AI usage week (+39% vs prior best epoch) and ANTS live on KyberNetwork.",
+   "notes": "Dec 25: Epoch 36 burn destroyed 1,511,769 ANTS (~$906,363; 1.5M unused rewards + 11,769 bought with $7,280 network fees; 22.62M ANTS burned to date) and x402 autonomous USDC top-ups went live on Base. Dec 22–23: AIP-7 live on AntSeed (staking-weighted rewards fairness); @ashxhart (TensorFold) joined as core contributor with long-term sponsorship; X Space Dec 23 9:00 AM ET. Dec 20: crossed 50,000 total active users; Dec 21: paid usage on Mac Colony starting soon (phased rollout beginning with 20 M5 Ultra Mac Studios). Dec 18: Added at HIGH PRIORITY 81. Peer-to-peer AI inference marketplace on Base (USDC settlement, open-source GPL-3.0 repo Antseed/antseed with 212 stars and active commits). Co-founded by Amos Meiri (14 yrs in crypto, ex-Colu CEO); $2.4M round led by Spark Capital (with Collider, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice.ai) + $3.35M follow-on Foundation OTC ($5.75M total, both 12m lock-up + 24m linear vest). Public Sherlock audit finalized Dec 3 across 12 core contracts (all findings resolved/acknowledged). Spot live on Kraken Dec 8 + Bitvavo + Base DEXs; 1.04B hard cap, weekly epoch emissions, EU MiCA whitepaper. Impostor check PASS (Base contract 0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263 matches docs and CoinGecko; @Antseed linked from antseed.com). Key risk: modest 24h volume (~$367K total, ~$62K Kraken) and small ~$10.8M mcap. Dec 19: hit a new daily inference volume record of $19,242 on Dec 18; 4 free models (Qwen3.5 2B/9B, Qwen3.8 27B, GLM-5.3 Flash) running on Macs via Colony. 81 HIGH holds. Dec  Dec 24–25: record $145k paid AI usage week (+39% vs prior best epoch) and ANTS live on KyberNetwork.",
    "upgrade_if": "Sustained multi-million daily volume across tier-1 CEXs and growing settled USDC inference volume on Base.",
    "downgrade_if": "Material security incident, undisclosed Foundation OTC dumps, or stalled provider/buyer usage.",
    "score_history": [
@@ -355,11 +355,11 @@
    "upgrade_if": "Official post-mortem on the Dec 11-13 block-production delay, a public audit of the core chain, and Korean-listing volume holding",
    "downgrade_if": "Another chain stall/exchange wallet pause, insider unlock/selling evidence, an exploit, a delisting, or price round-tripping below ~$0.03 on fading volume",
    "provisional": false,
-   "price": 0.03086478,
-   "market_cap": 55556602,
-   "volume_24h": 10269023,
-   "price_updated": "2026-12-25T07:34:42-05:00",
-   "last_update": "2026-12-25T07:34:42-05:00",
+   "price": 0.02915127,
+   "market_cap": 52472289,
+   "volume_24h": 3074107,
+   "price_updated": "2026-12-26T07:34:47-05:00",
+   "last_update": "2026-12-26T07:34:47-05:00",
    "cg_id": "ritual",
    "niche": "AI",
    "official_links": [
@@ -674,11 +674,11 @@
    "downgrade_if": "Heavy post-TGE dumping on thin volume, insider/airdrop unlock overhang, claim-portal phishing incidents, or a mainnet slip",
    "provisional": false,
    "cg_id": "genlayer",
-   "price": 0.02597915,
-   "market_cap": 17490206,
-   "volume_24h": 31206464,
-   "price_updated": "2026-12-25T07:34:42-05:00",
-   "last_update": "2026-12-25T07:34:42-05:00",
+   "price": 0.02493106,
+   "market_cap": 16785196,
+   "volume_24h": 36703345,
+   "price_updated": "2026-12-26T07:34:47-05:00",
+   "last_update": "2026-12-26T07:34:47-05:00",
    "niche": "AI",
    "official_links": [
     "https://www.genlayer.com",
@@ -966,11 +966,11 @@
    "upgrade_if": "Upbit/KRW volume holds and deepens, validator-key migration ships, or a public audit of the v32 PQ code",
    "downgrade_if": "Volume fades back to ~$0.2M/day after the listing pop, upgrade bugs, or the classical-key path stays the default",
    "provisional": false,
-   "price": 0.083237,
-   "market_cap": 10503060,
-   "volume_24h": 309371,
-   "price_updated": "2026-12-25T07:34:42-05:00",
-   "last_update": "2026-12-25T07:34:42-05:00",
+   "price": 0.082799,
+   "market_cap": 10447773,
+   "volume_24h": 239549,
+   "price_updated": "2026-12-26T07:34:47-05:00",
+   "last_update": "2026-12-26T07:34:47-05:00",
    "cg_id": "verona",
    "niche": "Quantum",
    "official_links": [
@@ -1264,11 +1264,11 @@
    "upgrade_if": "Audit published or a tier-1 CEX listing; volume holding well above pre-Dec 2 levels",
    "downgrade_if": "Premine unlock pressure or mining centralisation",
    "provisional": false,
-   "price": 19.44,
-   "market_cap": 8162152,
-   "volume_24h": 552099,
-   "price_updated": "2026-12-25T07:34:42-05:00",
-   "last_update": "2026-12-25T07:34:42-05:00",
+   "price": 17.67,
+   "market_cap": 7449726,
+   "volume_24h": 259986,
+   "price_updated": "2026-12-26T07:34:47-05:00",
+   "last_update": "2026-12-26T07:34:47-05:00",
    "cg_id": "quantus",
    "niche": "Quantum",
    "official_links": [
@@ -1552,7 +1552,7 @@
    "market_cap": null,
    "volume_24h": null,
    "price_updated": null,
-   "last_update": "2026-12-20T07:37:48-05:00",
+   "last_update": "2026-12-26T07:35:00-05:00",
    "chain": "BNB Chain, Base, Ethereum (multi-chain app)",
    "dex_route": "",
    "next_milestone": "ALLOX TGE no earlier than Q1 2027 (official, Sun Dec 20; delayed for market conditions); claim portal next",
@@ -1593,7 +1593,7 @@
     "https://www.rootdata.com/projects/detail/allox?k=NDk3",
     "https://www.coingecko.com/en/coins/allox"
    ],
-   "notes": "Dec 22: Partnered with Renaiss to bring onchain PSA-graded collectibles to AlloX. Dec 21: partnered with GenLayer for onchain verification of AI-built portfolios. TGE remains no earlier than Q1 2027. Dec 20 NEW WATCH 63. AI-powered capital-allocation platform that turns market narratives into diversified, risk-managed on-chain portfolios (live since Feb 2026 on BNB Chain, Base, Ethereum; non-custodial). Named team on RootData: Mihai Nicusor (CEO/founder), Razvan Ion (CTO), Teki Kolaneci (COO). YZi Labs EASY Residency Season 5 (Nov 28); RootData lists Big Brain Holdings; $5M strategic investment is self-reported via press release. CertiK audit (Apr 7, 2026; 13 findings, 0 critical, 11 resolved, 2 acknowledged) plus CertiK penetration test; Skynet A. Tokenomics published: 1B fixed supply, 15.0% unlocked at TGE; team 12% with 0% at TGE, 12-month cliff, 36-month vest; investors 12% with 2% at TGE, 12-month cliff, 24-month vest. Sonar community sale closed Oct 19, 2026 ($0.065 / $65M FDV base plan). Sun Dec 20 5:50 AM ET: official post says the ALLOX TGE will take place no earlier than Q1 2027, citing market conditions. No trading venue announced yet. Impostor check: PASS - allox.ai links x.com/alloxdotai; CoinGecko preview listing 'allox' homepage allox.ai and X all",
+   "notes": "Dec 26: Prove Your Portfolio Season 3 went live (BNB Chain & Ethereum, crypto + stocks, Gems rewards); TGE remains Q1 2027+. Dec 22: Partnered with Renaiss to bring onchain PSA-graded collectibles to AlloX. Dec 21: partnered with GenLayer for onchain verification of AI-built portfolios. TGE remains no earlier than Q1 2027. Dec 20 NEW WATCH 63. AI-powered capital-allocation platform that turns market narratives into diversified, risk-managed on-chain portfolios (live since Feb 2026 on BNB Chain, Base, Ethereum; non-custodial). Named team on RootData: Mihai Nicusor (CEO/founder), Razvan Ion (CTO), Teki Kolaneci (COO). YZi Labs EASY Residency Season 5 (Nov 28); RootData lists Big Brain Holdings; $5M strategic investment is self-reported via press release. CertiK audit (Apr 7, 2026; 13 findings, 0 critical, 11 resolved, 2 acknowledged) plus CertiK penetration test; Skynet A. Tokenomics published: 1B fixed supply, 15.0% unlocked at TGE; team 12% with 0% at TGE, 12-month cliff, 36-month vest; investors 12% with 2% at TGE, 12-month cliff, 24-month vest. Sonar community sale closed Oct 19, 2026 ($0.065 / $65M FDV base plan). Sun Dec 20 5:50 AM ET: official post says the ALLOX TGE will take place no earlier than Q1 2027, citing market conditions. No trading venue announced yet. Impostor check: PASS - allox.ai links x.com/alloxdotai; CoinGecko preview listing 'allox' homepage allox.ai and X all",
    "upgrade_if": "Confirmed TGE date with tier-1 CEX or deep DEX liquidity, and independent confirmation of backers beyond the residency and press release",
    "downgrade_if": "Further TGE delays, tokenomics changes that raise insider unlocks, or security incident",
    "milestones": [
@@ -1658,11 +1658,11 @@
    "cg_id": "pieverse",
    "chain": "BNB Smart Chain & Ethereum",
    "contract": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-   "price": 4.03,
-   "market_cap": 1114878446,
-   "volume_24h": 19775589,
-   "price_updated": "2026-12-25T07:34:42-05:00",
-   "last_update": "2026-12-25T07:34:42-05:00",
+   "price": 4.14,
+   "market_cap": 1145367331,
+   "volume_24h": 9942910,
+   "price_updated": "2026-12-26T07:34:47-05:00",
+   "last_update": "2026-12-26T07:34:47-05:00",
    "next_milestone": "Deferred insider/foundation unlock tranches resume Sun Feb 14, 2027 (Pieverse Foundation, Dec 14); PawPilot First Flight paper-trading campaign live",
    "milestone_date": "2027-02-14T23:59:00-05:00",
    "dex_route": "PancakeSwap Infinity CLMM (BSC)",
@@ -2307,15 +2307,15 @@
     "https://blog.kraken.com/product/asset-listings/dna-is-available-for-trading",
     "https://x.com/NeoSoulAI/status/2121140607477481762"
    ],
-   "notes": "Dec 23: Upbit listed DNA (BTC & USDT markets, live 4:30 AM ET / 18:30 KST; Liquidity 13→14, score 58→59 WATCH); launched NeoTrade Cards Chrome extension with Renaiss. Dec 21: teased 2027 roadmap expanding NeoTrade toward broader AI-agent onchain portfolio management. AI trading-agent workbench (NeoTrade). Kraken, KuCoin, Gate, Bitget, MEXC. 130M of 1B DNA circulating at launch; team unlocks KPI-linked after 12-mo cliff. Only one co-founder named; no audit. Nov 3: MEXC Airdrop+ for DNA (exchange-run) ends Wed Nov 4 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 4: NeoTrade live on web (Google/email sign-in, no wallet; agent trades prediction markets in a quiz-picked style). MEXC Airdrop+ ended 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 5: long-horizon brand post ('still building 100 years from now'); thanked Gate Launchpool crew. Gate Launchpool still ends Fri Nov 6 6:00 AM ET. Nov 6: Gate Launchpool ended 6:00 AM ET. NeoLand Black Invites live (200 DNA in AI credits for NeoTrade). Nov 7: no new material posts after Gate Launchpool end; NeoLand Black Invites still live. Nov 9: announced exploratory collaboration with Brevis (ZK proofs for private AI trading-agent data); no token impact. Nov 10: launched NeoConnect (enterprise access for platforms/agents to embed NeoSoul's trading workflow). No token impact. Nov 11: lau",
+   "notes": "Dec 26: Highlighted as one of the fastest-growing dApps on BNB Chain this week, teasing GM1 launch soon; sponsoring Beyond Crypto Cycles in KL today. Dec 23: Upbit listed DNA (BTC & USDT markets, live 4:30 AM ET / 18:30 KST; Liquidity 13→14, score 58→59 WATCH); launched NeoTrade Cards Chrome extension with Renaiss. Dec 21: teased 2027 roadmap expanding NeoTrade toward broader AI-agent onchain portfolio management. AI trading-agent workbench (NeoTrade). Kraken, KuCoin, Gate, Bitget, MEXC. 130M of 1B DNA circulating at launch; team unlocks KPI-linked after 12-mo cliff. Only one co-founder named; no audit. Nov 3: MEXC Airdrop+ for DNA (exchange-run) ends Wed Nov 4 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 4: NeoTrade live on web (Google/email sign-in, no wallet; agent trades prediction markets in a quiz-picked style). MEXC Airdrop+ ended 6:00 AM ET; Gate Launchpool ends Fri Nov 6 6:00 AM ET. Nov 5: long-horizon brand post ('still building 100 years from now'); thanked Gate Launchpool crew. Gate Launchpool still ends Fri Nov 6 6:00 AM ET. Nov 6: Gate Launchpool ended 6:00 AM ET. NeoLand Black Invites live (200 DNA in AI credits for NeoTrade). Nov 7: no new material posts after Gate Launchpool end; NeoLand Black Invites still live. Nov 9: announced exploratory collaboration with Brevis (ZK proofs for private AI trading-agent data); no token impact. Nov 10: launched NeoConnect (enterprise access for platforms/agents to embed NeoSoul's trading workflow). No token impact. Nov 11: lau",
    "upgrade_if": "Named team and an audit",
    "downgrade_if": "Revenue claims fail independent checks",
    "provisional": false,
-   "price": 0.132738,
-   "market_cap": 17255893,
-   "volume_24h": 12454547,
-   "price_updated": "2026-12-25T07:34:42-05:00",
-   "last_update": "2026-12-25T07:34:42-05:00",
+   "price": 0.138333,
+   "market_cap": 17960043,
+   "volume_24h": 5529743,
+   "price_updated": "2026-12-26T07:34:47-05:00",
+   "last_update": "2026-12-26T07:34:47-05:00",
    "cg_id": "neosoul",
    "niche": "AI",
    "official_links": [
@@ -2609,11 +2609,11 @@
    "upgrade_if": "Independent confirmation of who sold and a named team",
    "downgrade_if": "Evidence the sellers were insiders",
    "provisional": false,
-   "price": 0.07011,
-   "market_cap": 11568211,
-   "volume_24h": 8271811,
-   "price_updated": "2026-12-25T07:34:42-05:00",
-   "last_update": "2026-12-25T07:34:42-05:00",
+   "price": 0.068955,
+   "market_cap": 11376737,
+   "volume_24h": 1872328,
+   "price_updated": "2026-12-26T07:34:47-05:00",
+   "last_update": "2026-12-26T07:34:47-05:00",
    "cg_id": "axis-robotics",
    "niche": "AI",
    "official_links": [
@@ -3331,7 +3331,7 @@
     "https://x.com/xpayllc",
     "https://x.com/mikewchan/status/2133986037697249378"
    ],
-   "notes": "Dec 23: X Pay live in Grok Build for x402 payments on Base and BNB Chain; updated MiCA white paper with full XPAY tokenomics planned Sun Dec 27 / Mon Dec 28. Dec 21: self-announced approval of XPAY Enterprise Payments Agent and x402 Connector for IBM Marketplace; updated MiCA white paper with full tokenomics still due Sun Dec 27 / Mon Dec 28. Dec 19 NEW (PROVISIONAL 48). AI-agent & API x402 payment layer settling USDC on Base (live since Sept 11, 2026) and BNB Smart Chain (Oct 2026); 21 paid API endpoints and store plugins (WooCommerce, OpenCart, Bagisto, Odoo 18). $3M+ Strategic round co-led by Everwood Capital & UOB Venture Management with NOX Ventures, Planetarium Labs, Hyper88. Sonar by Echo community sale closed Fri Dec 18 8:00 AM ET: $1,003,066 committed on $1M target ($0.05 sale / $0.06 planned listing, $50M-$60M FDV on 1B fixed supply, 20M tokens 100% unlocked at TGE) — concentrated across only 20 participants (~$50K avg). CEO Johnny Sluijmer, advisor Andy Cheung (ex-OKX COO), BVI issuer X Pay Lab Limited (inc. Nov 4, 2026). XPAY ERC-20 audited by SolidProof Oct 26, 2026 (token contract only; report not yet linked on security page). Full insider/team/investor allocation & vesting unpublished -> PROVISIONAL. Self-reported onboarding into Mastercard Crypto Partner Program (Dec 18). Impostor check: PASS — x-pay.llc links x.com/xpay",
+   "notes": "Dec 26: X Pay SDK live on npm (single-API USDC payments); whitepaper page checked today—full MiCA tokenomics/allocation/vesting not yet posted (planned Sun Dec 27 / Mon Dec 28). Dec 23: X Pay live in Grok Build for x402 payments on Base and BNB Chain; updated MiCA white paper with full XPAY tokenomics planned Sun Dec 27 / Mon Dec 28. Dec 21: self-announced approval of XPAY Enterprise Payments Agent and x402 Connector for IBM Marketplace; updated MiCA white paper with full tokenomics still due Sun Dec 27 / Mon Dec 28. Dec 19 NEW (PROVISIONAL 48). AI-agent & API x402 payment layer settling USDC on Base (live since Sept 11, 2026) and BNB Smart Chain (Oct 2026); 21 paid API endpoints and store plugins (WooCommerce, OpenCart, Bagisto, Odoo 18). $3M+ Strategic round co-led by Everwood Capital & UOB Venture Management with NOX Ventures, Planetarium Labs, Hyper88. Sonar by Echo community sale closed Fri Dec 18 8:00 AM ET: $1,003,066 committed on $1M target ($0.05 sale / $0.06 planned listing, $50M-$60M FDV on 1B fixed supply, 20M tokens 100% unlocked at TGE) — concentrated across only 20 participants (~$50K avg). CEO Johnny Sluijmer, advisor Andy Cheung (ex-OKX COO), BVI issuer X Pay Lab Limited (inc. Nov 4, 2026). XPAY ERC-20 audited by SolidProof Oct 26, 2026 (token contract only; report not yet linked on security page). Full insider/team/investor allocation & vesting unpublished -> PROVISIONAL. Self-reported onboarding into Mastercard Crypto Partner Program (Dec 18). Impostor check: PASS — x-pay.llc links x.com/xpay",
    "upgrade_if": "Full insider/investor vesting published (cliff >= 12 mo), public core facilitator audit, and verified tier-1 CEX or deep Base DEX liquidity at TGE",
    "downgrade_if": "TGE slips or launches with undisclosed insider unlocks, thin liquidity, or unverified Mastercard/partner claims",
    "provisional": true,
@@ -3340,7 +3340,7 @@
    "volume_24h": null,
    "price_updated": null,
    "cg_id": "xpay",
-   "last_update": "2026-12-19T07:35:00-05:00",
+   "last_update": "2026-12-26T07:35:00-05:00",
    "milestones": [
     {
      "date": "2026-12-18",
@@ -3673,6 +3673,99 @@
     }
    ],
    "logo": "logos/dataline.png"
+  },
+  {
+   "name": "VPERP",
+   "ticker": "VPERP",
+   "theme": "Quantum",
+   "niche": "Quantum",
+   "stage": "pre-launch",
+   "score": 31,
+   "tier": "WATCH",
+   "verdict": "WATCH (PROVISIONAL)",
+   "provisional": true,
+   "breakdown": {
+    "team": 4,
+    "backers": 2,
+    "product": 9,
+    "audit": 0,
+    "consistency": 9,
+    "tokenomics": 0,
+    "liquidity": 0,
+    "red_flag_pool": 7
+   },
+   "website": "https://vperp.io",
+   "logo": "logos/vperp.png",
+   "cg_id": null,
+   "cg_watch": true,
+   "price": null,
+   "market_cap": null,
+   "volume_24h": null,
+   "price_updated": null,
+   "last_update": "2026-12-26T07:35:00-05:00",
+   "chain": "VCore L1 (native post-quantum Layer 1)",
+   "dex_route": null,
+   "contract": null,
+   "next_milestone": "Mainnet Closed Alpha targeted Jan 2027 (separate waitlist from public testnet); public security audit report & tokenomics disclosure pending",
+   "milestone_date": null,
+   "milestones": [
+    "2026-12-11: Added to CertiK Post-Quantum Cryptography Tracker (Prototype stage)",
+    "2026-12-18: Public testnet launched on VCore L1 (~30K testnet traders claimed by Dec 25)",
+    "2026-12-22: Announced $15M funding round (investors undisclosed)",
+    "2027-01: Mainnet Closed Alpha targeted (waitlist open)"
+   ],
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://vperp.io"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/vperp_io"
+    },
+    {
+     "label": "Docs",
+     "url": "https://docs.vperp.io"
+    },
+    {
+     "label": "Telegram",
+     "url": "https://t.me/vperp_io"
+    }
+   ],
+   "official_links": {
+    "site": "https://vperp.io",
+    "x": "https://x.com/vperp_io",
+    "docs": "https://docs.vperp.io",
+    "contract": null
+   },
+   "sources": [
+    {
+     "label": "VPERP Official Site",
+     "url": "https://vperp.io"
+    },
+    {
+     "label": "VPERP Docs (VCore)",
+     "url": "https://docs.vperp.io"
+    },
+    {
+     "label": "Dealroom ($15M round)",
+     "url": "https://dealroom.co/news/184209-vperp-raises-15m-for-post-quantum-perpetuals-chain/"
+    },
+    {
+     "label": "TheIndustrySpread ($15M analysis)",
+     "url": "https://theindustryspread.com/vperp-raises-15-million-for-perpetual-futures-venue/"
+    }
+   ],
+   "notes": "Dec 26: NEW WATCH (PROVISIONAL, 31). Native post-quantum L1 perpetual futures DEX (VCore Rust engine, onchain CLOB from order to settlement with NIST PQ signatures at genesis). Public testnet launched Dec 18 (~30K traders claimed), added to CertiK PQC Tracker (Dec 11, Prototype stage), Mainnet Closed Alpha targeted Jan 2027. Impostor check PASS (vperp.io links directly to @vperp_io and t.me/vperp_io; no token/contract yet). Key risks: tokenomics unpublished (PROVISIONAL), $15M round (Dec 22) has undisclosed investors and paid-PR-heavy coverage, only co-founder Marcus Wu named, no public GitHub or completed audit yet.",
+   "upgrade_if": "Published tokenomics + named institutional backers + public security audit report + mainnet launch",
+   "downgrade_if": "Mainnet delayed without public code/audit, undisclosed-investor raise disputed, or predatory tokenomics",
+   "score_history": [
+    {
+     "date": "2026-12-26",
+     "score": 31,
+     "verdict": "WATCH (PROVISIONAL)"
+    }
+   ]
   },
   {
    "name": "TermiX",
@@ -4061,8 +4154,8 @@
  "deadlines": [
   {
    "project": "Axis Robotics",
-   "title": "Weekly AXIS reward settlement (Season 2, hub.axisrobotics.ai) Sat Dec 26 5:00 AM ET (expected weekly)",
-   "date": "2026-12-26T05:00:00-05:00",
+   "title": "Weekly AXIS reward settlement (Season 2, hub.axisrobotics.ai) Sat Jan 2, 2027 5:00 AM ET (expected weekly)",
+   "date": "2027-01-02T05:00:00-05:00",
    "type": "settlement",
    "theme": "AI",
    "url": "https://axisrobotics.ai"
@@ -4132,9 +4225,23 @@
    "type": "mainnet",
    "theme": "Quantum",
    "url": "https://bitcoinquantum.com"
+  },
+  {
+   "project": "VPERP",
+   "date": null,
+   "what": "Mainnet Closed Alpha targeted Jan 2027 (separate waitlist from public testnet); tokenomics & audit reports pending",
+   "link": "https://vperp.io"
   }
  ],
  "rejections": [
+  {
+   "name": "ColdSeal (CSEAL)",
+   "theme": "Quantum",
+   "score": "unscored",
+   "reason": "Auto-REJECT (hard red flag: anon dev / micro-cap Solana token dressed as post-quantum infra): devnet-only sealed-order perp test program with ~81 holders; docs confirm nothing is deployed on mainnet and post-quantum keys are not integrated.",
+   "at": "2026-12-26T07:35:00-05:00",
+   "link": "https://coldseal.xyz/docs.html"
+  },
   {
    "name": "Ozak AI (OZ)",
    "theme": "AI",
@@ -4169,6 +4276,38 @@
   }
  ],
  "prelaunch_updates": [
+  {
+   "project": "VPERP",
+   "theme": "Quantum",
+   "source_type": "official",
+   "at": "2026-12-25T10:31:01-05:00",
+   "text": "NEW WATCH (PROVISIONAL, 31): Native PQ L1 perp DEX on public testnet (~30K traders claimed); Mainnet Closed Alpha waitlist open for Jan 2027. Tokenomics unpublished & $15M backers undisclosed.",
+   "url": "https://vperp.io"
+  },
+  {
+   "project": "AntSeed",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-25T12:11:05-05:00",
+   "text": "Epoch 36 burn destroyed 1,511,769 ANTS (~$906k; 22.62M burned to date) and x402 autonomous USDC top-ups went live on Base. 81 HIGH holds.",
+   "url": "https://x.com/Antseed"
+  },
+  {
+   "project": "X Pay",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-26T01:25:49-05:00",
+   "text": "X Pay SDK live on npm for single-API USDC payments; updated MiCA white paper with full XPAY tokenomics/vesting due Sun Dec 27 / Mon Dec 28 (<48h). 48 PROVISIONAL holds.",
+   "url": "https://x-pay.llc/whitepaper/"
+  },
+  {
+   "project": "AlloX",
+   "theme": "AI",
+   "source_type": "official",
+   "at": "2026-12-26T04:49:47-05:00",
+   "text": "Prove Your Portfolio Season 3 live on BNB Chain & Ethereum (crypto + stocks, Gems rewards); TGE remains Q1 2027+. 63 WATCH holds.",
+   "url": "https://www.allox.ai"
+  },
   {
    "project": "AntSeed",
    "theme": "AI",
@@ -4250,54 +4389,53 @@
   }
  ],
  "digest": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "top3": [
    {
     "name": "AntSeed (ANTS)",
-    "why": "Score 81 HIGH PRIORITY (AI). Posted its best week ever at $145k in paid AI usage (+39% vs prior best epoch, Dec 24) and went live on KyberNetwork (Dec 25).",
+    "why": "Score 81 HIGH PRIORITY (AI). Burned 1,511,769 ANTS (~$906k; 22.62M burned to date) in Epoch 36 and launched autonomous x402 USDC top-ups on Base (Dec 25).",
     "url": "https://antseed.com",
     "website": "https://antseed.com",
     "logo": "logos/antseed.png"
    },
    {
-    "name": "GenLayer (GEN)",
-    "why": "Score 71 WATCH (AI). MEXC listed GEN in Assessment Zone (Dec 25) after Upbit BTC/USDT and Season 2 / The Chamber staking tiers; still needs a public core audit for HIGH.",
-    "url": "https://www.genlayer.com",
-    "website": "https://www.genlayer.com",
-    "logo": "logos/genlayer.png"
+    "name": "VPERP (VPERP)",
+    "why": "NEW WATCH (PROVISIONAL, Score 31, Quantum). Native post-quantum L1 perp DEX (VCore) with live public testnet (~30K traders claimed), CertiK PQC Tracker listing, and Jan 2027 Mainnet Closed Alpha; tokenomics unpublished & $15M backers undisclosed.",
+    "url": "https://vperp.io",
+    "website": "https://vperp.io",
+    "logo": "logos/vperp.png"
    },
    {
     "name": "X Pay (XPAY)",
-    "why": "Score 48 WATCH (PROVISIONAL). Live in Grok Build for x402 payments; updated MiCA white paper with full XPAY tokenomics, allocation, and vesting planned Sun Dec 27 / Mon Dec 28.",
+    "why": "Score 48 WATCH (PROVISIONAL, AI). SDK live on npm (Dec 26); updated MiCA white paper with full XPAY tokenomics, allocation, and vesting planned Sun Dec 27 / Mon Dec 28 (<48h).",
     "url": "https://x-pay.llc",
     "website": "https://x-pay.llc",
     "logo": "logos/x-pay.png"
    }
   ],
   "ai": [
-   "Quiet Christmas Day across AI watchlist: 0 score or verdict changes. AntSeed (81 HIGH) reported a record $145k paid AI usage week (+39% vs prior best epoch, Dec 24) and went live on KyberNetwork (Dec 25).",
-   "GenLayer (71 WATCH) added a MEXC Assessment Zone spot listing (Dec 25) following its Upbit BTC/USDT debut; Teneo Protocol (51 PROVISIONAL) finalized Kraken Launch public sale allocations ($3.1M+ pledged for $2.5M target, Dec 24).",
-   "Upcoming 72h deadlines: Axis Robotics (57 WATCH) weekly AXIS reward settlement Sat Dec 26 5:00 AM ET; X Pay (48 PROVISIONAL) updated MiCA white paper with full XPAY tokenomics/vesting planned Sun Dec 27 / Mon Dec 28."
+   "No score or verdict changes across the AI watchlist. AntSeed (81 HIGH) burned 1,511,769 ANTS (~$906k; 22.62M total burned) in Epoch 36 and shipped x402 autonomous USDC top-ups on Base (Dec 25).",
+   "X Pay (48 PROVISIONAL) published its USDC payments SDK on npm (Dec 26); its updated MiCA white paper with full XPAY tokenomics & vesting is due Sun Dec 27 / Mon Dec 28 (<48h).",
+   "AlloX (63 WATCH) launched Prove Your Portfolio Season 3 (BNB Chain + Ethereum, Dec 26); NeoSoul (59 WATCH) teased GM1 launch soon; Axis Robotics (57 WATCH) completed Sat Dec 26 5:00 AM ET settlement (next: Sat Jan 2, 2027)."
   ],
   "quantum": [
-   "Quantus (65 WATCH) went tradable on Backpack Onchain (Dec 24, Solana via Sunrise / NEAR Intents, bridgeable to Quantus wallet for post-quantum privacy); Verona (66 WATCH) highlighted dual ML-DSA + SLH-DSA signature support (Dec 24).",
-   "Major-chain PQ progress (RADAR, existing chains): Injective submitted governance proposal IIP-729 (Dec 24) to launch Frontier, its first public ML-DSA-65 post-quantum testnet; IoTeX merged five PQ proposals (IIP-63–67) targeting hybrid mainnet consensus in Jan 2027 and PQ accounts by end of Mar 2027; Algorand demoed ML-DSA and Falcon signing on upgraded FNet testnet (Dec 25).",
-   "Quip Network (62 WATCH, FIPS audit pending) and Bitcoin Quantum (61 WATCH, Quarkslab audit complete, Q1 2027 mainnet target) hold steady."
+   "NEW WATCH (PROVISIONAL, 31): VPERP (vperp.io) — native post-quantum L1 perp DEX (VCore) with live public testnet since Dec 18, CertiK PQC Tracker listing, and Jan 2027 Mainnet Closed Alpha. Provisional due to unpublished tokenomics, undisclosed $15M backers, mostly undoxxed team, and pending audits.",
+   "Auto-REJECT: ColdSeal (CSEAL) — micro-cap Solana token (~81 holders) on a devnet-only test program with post-quantum keys not integrated.",
+   "Quantum radar (existing chain): Sei Labs tested its Axion Rust client across 40 validators in 5 regions, reaching ~265,000 TPS with post-quantum cryptography. Existing Quantum watchlist (Verona 66, Quantus 65, Quip 62, Bitcoin Quantum 61) holds steady."
   ]
  },
  "report": {
-  "updated": "2026-12-25T07:35:00-05:00",
-  "intro": "Daily ORACLE morning sweep for Friday, Dec 25, 2026 (7:35 AM ET). Quiet Christmas Day across both AI and Quantum / post-quantum crypto niches: 0 new HIGH PRIORITY alerts (0 of 3 daily cap) and 0 verdict or score changes across the 16-project watchlist. Key incremental updates: AntSeed (81 HIGH) hit a record $145k paid AI usage week and added KyberNetwork; GenLayer (71 WATCH) added a MEXC Assessment Zone listing; Quantus (65 WATCH) went live on Backpack Onchain; Teneo (51 PROVISIONAL) finalized Kraken Launch allocations. Existing-chain PQ radar: Injective IIP-729 Frontier testnet, IoTeX IIP-63–67 PQ roadmap, and Algorand FNet ML-DSA/Falcon demo. Research only, not financial advice.",
+  "updated": "2026-12-26T07:35:00-05:00",
+  "intro": "Daily ORACLE morning sweep for Saturday, Dec 26, 2026 (7:35 AM ET). 0 new HIGH PRIORITY alerts (0 of 3 daily cap) and 0 verdict changes on existing watchlist items. Added 1 new Quantum project as WATCH (PROVISIONAL): VPERP (Score 31, native post-quantum L1 perp DEX on public testnet ahead of Jan 2027 Mainnet Closed Alpha), and auto-rejected ColdSeal (CSEAL). Key updates: AntSeed (81 HIGH) burned 1.51M ANTS (~$906k) in Epoch 36 and shipped x402 Base USDC top-ups; X Pay (48 PROVISIONAL) launched its npm SDK ahead of its Sun Dec 27 / Mon Dec 28 MiCA tokenomics white paper. Research only, not financial advice.",
   "snapshots": "Prices: CoinGecko, refreshed hourly by the desk (each row shows its own Updated time). Research: official sites, whitepapers, and X accounts, Kraken Launch, Sonar by Echo, GitHub, and independent outlets.",
   "disclaimer": "The Oracle never connects wallets, signs, or trades. Scores measure disclosure and evidence, not price.",
   "takeaways": [
-   "0 new HIGH PRIORITY alerts (0/3 daily cap) and 0 verdict/score changes across all 16 watchlist projects.",
-   "AntSeed (81 HIGH) posted $145k in paid AI usage (+39% vs prior best epoch, Dec 24) and added KyberNetwork spot routing (Dec 25).",
-   "GenLayer (71 WATCH) listed on MEXC Assessment Zone (Dec 25); Quantus (65 WATCH) went tradable on Backpack Onchain (Dec 24); Teneo (51 PROVISIONAL) finalized Kraken Launch allocations (Dec 24).",
-   "Next 72h deadlines: Axis Robotics weekly AXIS reward settlement Sat Dec 26 5:00 AM ET; X Pay updated MiCA white paper (XPAY tokenomics/vesting) planned Sun Dec 27 / Mon Dec 28.",
-   "Quantum radar (existing chains, no new tokens): Injective IIP-729 Frontier ML-DSA-65 testnet, IoTeX IIP-63–67 PQ mainnet roadmap (Mar 2027), and Algorand FNet ML-DSA/Falcon signing demo."
+   "0 new HIGH PRIORITY alerts (0/3 daily cap) and 0 verdict/score changes across the 16 existing watchlist projects.",
+   "NEW WATCH (PROVISIONAL): VPERP (VPERP — Quantum, pre-launch, Score 31) — VCore post-quantum L1 perp DEX on public testnet; provisional pending tokenomics, named backers, and public audits.",
+   "Auto-REJECT: ColdSeal (CSEAL — Quantum) — devnet-only Solana perp test with micro-cap token (~81 holders) and PQ keys not yet integrated.",
+   "Next 72h deadline: X Pay (48 PROVISIONAL) updated MiCA white paper with full XPAY tokenomics/vesting planned Sun Dec 27 / Mon Dec 28."
   ]
  },
  "sweep": "sweeps/2026-12-23.md",
- "prices_updated": "2026-12-25T07:34:42-05:00"
+ "prices_updated": "2026-12-26T07:34:47-05:00"
 }
